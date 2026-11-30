@@ -271,6 +271,24 @@ const RailwaysCaseStudyCard = () => (
   </article>
 );
 
+
+const NidhiDeviMishraCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-image-link" aria-label="Read Nidhi Devi Mishra railway barrier negligence case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />27 Nov 2026</span></div>
+      <h3><Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation">Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence</Link></h3>
+      <p>Allahabad High Court examines Article 226 compensation, Article 21, sovereign immunity and the Railways' duty to maintain safe level-crossing barriers.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Nidhi Devi Mishra railway negligence case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const LatestPosts = () => {
   const [
     posts,
