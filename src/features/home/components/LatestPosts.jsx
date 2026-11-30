@@ -276,7 +276,7 @@ const RailwaysCaseStudyCard = () => (
 const NidhiDeviMishraCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-image-link" aria-label="Read Nidhi Devi Mishra railway barrier negligence case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/railway-barrier-negligence-case-study.png" alt="Nidhi Devi Mishra railway barrier negligence case study – Allahabad High Court awards ₹26.70 lakh compensation" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />27 Nov 2026</span></div>
