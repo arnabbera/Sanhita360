@@ -6,6 +6,7 @@ import {
 import {
   FaArrowRight,
   FaCalendarAlt,
+  FaGavel,
   FaNewspaper,
   FaTag,
   FaTwitter,
