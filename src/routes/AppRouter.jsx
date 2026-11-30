@@ -1,4 +1,5 @@
 import LitigationPage from "../features/public/services/pages/LitigationPage";
+import SearchMyCasesPage from "../features/public/searchMyCases/pages/SearchMyCasesPage";
 import QAPage from "../features/public/qa/QAPage";
 import RoyalEnfieldCaseStudyPage from "../features/public/caseStudies/RoyalEnfieldCaseStudyPage";
 import MakeMyTripOyoGoaCaseStudyPage from "../features/public/caseStudies/MakeMyTripOyoGoaCaseStudyPage";
@@ -7,6 +8,7 @@ import TrainWashroomWaterShortageCaseStudyPage from "../features/public/caseStud
 import BsnlLandlineDeficiencyCaseStudyPage from "../features/public/caseStudies/BsnlLandlineDeficiencyCaseStudyPage";
 import KashmirFloodVehicleInsuranceCaseStudyPage from "../features/public/caseStudies/KashmirFloodVehicleInsuranceCaseStudyPage";
 import CountryClubNoRefundCaseStudyPage from "../features/public/caseStudies/CountryClubNoRefundCaseStudyPage";
+import NidhiDeviMishraCaseStudyPage from "../features/public/caseStudies/NidhiDeviMishraCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
@@ -174,6 +176,7 @@ export default function AppRouter() {
         element={<AboutPage />}
       />
 
+      <Route path="/search-my-cases" element={<SearchMyCasesPage />} />
       <Route path="/qa" element={<QAPage />} />
       <Route path="/qa/:slug" element={<QAPage />} />
       <Route path="/case-studies/royal-enfield-interceptor-650-leh-breakdown" element={<RoyalEnfieldCaseStudyPage />} />
@@ -183,6 +186,7 @@ export default function AppRouter() {
       <Route path="/case-studies/bsnl-landline-non-functional-18-days-thrissur" element={<BsnlLandlineDeficiencyCaseStudyPage />} />
       <Route path="/case-studies/kashmir-flood-vehicle-insurance-claim-national-insurance" element={<KashmirFloodVehicleInsuranceCaseStudyPage />} />
       <Route path="/case-studies/country-club-no-refund-clause-ncdrc-90000-refund" element={<CountryClubNoRefundCaseStudyPage />} />
+      <Route path="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" element={<NidhiDeviMishraCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />

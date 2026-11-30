@@ -109,7 +109,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/royal-enfield-interceptor-650-leh-breakdown": {
     title: "Royal Enfield Interceptor 650 Leh Breakdown: Consumer Case Study | Sanhita360",
     description: "A reported consumer dispute involving an alleged unperformed ECU update before a Leh trip and a ₹1 lakh compensation order dated 4 November 2026.",
-    image: "/images/case-study/royal-enfield.png?v=20261115",
+    image: "/images/case-study/royal-enfield.png?v=20261118-ogfix",
   },
   "/case-studies/makemytrip-oyo-goa-hotel-cancellation": {
     title: "MakeMyTrip, OYO and Goa Hotel Cancellation: ₹42,000 Consumer Case Study | Sanhita360",
@@ -124,6 +124,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/country-club-no-refund-clause-ncdrc-90000-refund": {
     title: "Country Club No-Refund Clause Held Unfair: NCDRC Upholds ₹90,000 Refund | Sanhita360",
     description: "NCDRC dismisses Country Vacations' revision petition and upholds ₹90,000 refund with 6% interest and ₹5,000 costs for an unused holiday membership.",
+    image: "/images/case-study/country-club.png?v=20261118",
   },
   "/case-studies/kashmir-flood-vehicle-insurance-claim-national-insurance": {
     title: "Car Washed Away in Kashmir Floods: National Insurance Ordered to Pay ₹7.85 Lakh | Sanhita360",
