@@ -284,7 +284,7 @@ const NidhiDeviMishraCaseStudyCard = () => (
       <p>Allahabad High Court examines Article 226 compensation, Article 21, sovereign immunity and the Railways' duty to maintain safe level-crossing barriers.</p>
       <div className="ns-case-card-actions">
         <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
-        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Nidhi Devi Mishra railway negligence case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation?share=20261130")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Nidhi Devi Mishra railway negligence case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
       </div>
     </div>
   </article>
