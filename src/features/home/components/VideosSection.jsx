@@ -42,11 +42,17 @@ const videos = [
   {
     id: 3,
     title:
-      "Property Registration Process",
+      "Res Sub Judice vs Res Judicata: Section 10 vs Section 11 CPC | Daryao v. State of U.P. | LL.B Exam Question",
+    description:
+      "Understand the difference between res sub judice under Section 10 CPC, which stays the trial of a subsequently instituted suit in specified circumstances, and res judicata under Section 11 CPC, which bars re-litigation of an issue already finally decided. This Sanhita360 learning session also discusses the landmark decision in Daryao v. State of Uttar Pradesh and its relevance for LL.B examinations.",
     duration:
-      "20 Min",
+      "Watch on YouTube",
     category:
-      "Property Law",
+      "Civil Procedure Code (CPC)",
+    url:
+      "https://www.youtube.com/watch?v=HozC147TWLw&t=365s",
+    thumbnail:
+      "https://i.ytimg.com/vi/HozC147TWLw/hqdefault.jpg",
   },
 ];
 
