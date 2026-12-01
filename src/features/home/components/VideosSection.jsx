@@ -27,11 +27,17 @@ const videos = [
   {
     id: 2,
     title:
-      "Consumer Protection Act Explained",
+      "Can a Landlord Evict a Tenant? Legal Grounds of Eviction of a Tenant Under WBPTA, 1997 #eviction",
+    description:
+      "Understand the legal grounds on which a landlord may seek eviction of a tenant under the West Bengal Premises Tenancy Act, 1997 (WBPTA).",
     duration:
-      "24 Min",
+      "Watch on YouTube",
     category:
-      "Consumer Law",
+      "Tenancy & Property Law",
+    url:
+      "https://www.youtube.com/watch?v=j8YjO_T1m1o",
+    thumbnail:
+      "https://i.ytimg.com/vi/j8YjO_T1m1o/hqdefault.jpg",
   },
   {
     id: 3,
