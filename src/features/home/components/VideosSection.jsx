@@ -12,7 +12,7 @@ const videos = [
   {
     id: 1,
     title:
-      "Featured Law Learning Session",
+      "Can Property Be Transferred to an Unborn Child? Section 13 of Transfer of Property Act Explained",
     description:
       "Watch this Sanhita360 learning session on YouTube. The video opens at 09:24, the timestamp provided, so you can continue directly from the selected segment.",
     duration:
