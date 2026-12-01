@@ -12,11 +12,17 @@ const videos = [
   {
     id: 1,
     title:
-      "Introduction to Indian Constitution",
+      "Featured Law Learning Session",
+    description:
+      "Watch this Sanhita360 learning session on YouTube. The video opens at 09:24, the timestamp provided, so you can continue directly from the selected segment.",
     duration:
-      "18 Min",
+      "Watch on YouTube",
     category:
-      "Constitution",
+      "Law Learning",
+    url:
+      "https://www.youtube.com/watch?v=W0rcmNiKLbg&t=564s",
+    thumbnail:
+      "https://i.ytimg.com/vi/W0rcmNiKLbg/hqdefault.jpg",
   },
   {
     id: 2,
@@ -157,31 +163,36 @@ const VideosSection = () => {
                     "0 10px 25px rgba(0,0,0,.08)",
                 }}
               >
-                <div
+                <a
+                  href={video.url || "/videos"}
+                  target={video.url ? "_blank" : undefined}
+                  rel={video.url ? "noopener noreferrer" : undefined}
+                  aria-label={`Watch ${video.title}`}
                   style={{
-                    height:
-                      "220px",
-
-                    background:
-                      "linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb)",
-
-                    display:
-                      "flex",
-
-                    alignItems:
-                      "center",
-
-                    justifyContent:
-                      "center",
-
-                    color:
-                      "#ffffff",
+                    height: "220px",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    position: "relative",
+                    overflow: "hidden",
+                    background: "linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb)",
+                    color: "#ffffff",
+                    textDecoration: "none",
                   }}
                 >
+                  {video.thumbnail && (
+                    <img
+                      src={video.thumbnail}
+                      alt={video.title}
+                      loading="lazy"
+                      style={{ width: "100%", height: "100%", objectFit: "cover", position: "absolute", inset: 0 }}
+                    />
+                  )}
                   <FaPlayCircle
                     size={70}
+                    style={{ position: "relative", zIndex: 1, filter: "drop-shadow(0 2px 8px rgba(0,0,0,.7))" }}
                   />
-                </div>
+                </a>
 
                 <div
                   style={{
@@ -232,56 +243,60 @@ const VideosSection = () => {
                     }
                   </h3>
 
+                  {video.description && (
+                    <p style={{ color: "#475569", lineHeight: 1.65, marginTop: "10px" }}>
+                      {video.description}
+                    </p>
+                  )}
+
                   <p
                     style={{
-                      color:
-                        "#64748b",
-
-                      marginBottom:
-                        "25px",
+                      color: "#64748b",
+                      marginBottom: "25px",
                     }}
                   >
-                    Duration :{" "}
-                    {
-                      video.duration
-                    }
+                    {video.url ? video.duration : `Duration : ${video.duration}`}
                   </p>
 
-                  <Link
-                    to="/videos"
-                    style={{
-                      background:
-                        "#dc2626",
-
-                      color:
-                        "#ffffff",
-
-                      textDecoration:
-                        "none",
-
-                      padding:
-                        "12px 22px",
-
-                      borderRadius:
-                        "8px",
-
-                      display:
-                        "inline-flex",
-
-                      alignItems:
-                        "center",
-
-                      gap:
-                        "10px",
-
-                      fontWeight:
-                        600,
-                    }}
-                  >
-                    <FaYoutube />
-
-                    Watch Video
-                  </Link>
+                  {video.url ? (
+                    <a
+                      href={video.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        background: "#dc2626",
+                        color: "#ffffff",
+                        textDecoration: "none",
+                        padding: "12px 22px",
+                        borderRadius: "8px",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "10px",
+                        fontWeight: 600,
+                      }}
+                    >
+                      <FaYoutube />
+                      Watch on YouTube
+                    </a>
+                  ) : (
+                    <Link
+                      to="/videos"
+                      style={{
+                        background: "#dc2626",
+                        color: "#ffffff",
+                        textDecoration: "none",
+                        padding: "12px 22px",
+                        borderRadius: "8px",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "10px",
+                        fontWeight: 600,
+                      }}
+                    >
+                      <FaYoutube />
+                      Watch Video
+                    </Link>
+                  )}
                 </div>
               </div>
             ),
