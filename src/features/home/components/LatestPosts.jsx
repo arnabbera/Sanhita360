@@ -290,6 +290,23 @@ const NidhiDeviMishraCaseStudyCard = () => (
   </article>
 );
 
+const OdishaAutoFareOverchargeCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-image-link" aria-label="Read Odisha auto fare overcharge consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
+      <h3><Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability">₹22.82 Extra Auto Fare Costs Aggregator ₹20,000: Kalahandi Consumer Commission Holds Platform Liable</Link></h3>
+      <p>A reported consumer commission order on app-based fare overcharging, platform responsibility and grievance redressal.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹22.82 Extra Auto Fare Costs Aggregator ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/odisha-auto-fare-overcharge-platform-liability")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Odisha auto fare overcharge case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const LatestPosts = () => {
   const [
     posts,
@@ -487,6 +504,7 @@ const LatestPosts = () => {
             </div>
             <div className="ns-post-grid">
               <NidhiDeviMishraCaseStudyCard />
+              <OdishaAutoFareOverchargeCaseStudyCard />
               <CaseStudyCard />
               <MakeMyTripOyoCaseStudyCard />
               <RailwaysCaseStudyCard />
