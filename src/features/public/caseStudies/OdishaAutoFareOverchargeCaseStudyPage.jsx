@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { FaArrowLeft, FaExternalLinkAlt, FaGavel, FaNewspaper, FaShieldAlt } from "react-icons/fa";
-import Footer from "../../../shared/layouts/Footer";
+import Header from "../../home/components/Header";
+import Footer from "../../home/components/Footer";
+import SEO from "../../../shared/seo/SEO";
 
 const sources = [
   { name: "The Times of India — 1 December 2026", note: "Original report identifying the passenger, fare discrepancy and Commission's directions.", url: "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-passenger-pays-rs-100-for-auto-ride-showing-rs-77-18-on-app-aggregator-ignores-complaint-consumer-commission-holds-platform-liable-for-drivers-overcharge-orders-rs-20000-compensation-and-costs/amp_articleshow/136336938.cms" },
@@ -12,6 +14,9 @@ const sources = [
 
 export default function OdishaAutoFareOverchargeCaseStudyPage() {
   return <>
+    <>
+    <SEO title="Odisha Auto Fare Overcharge: Consumer Commission Awards ₹20,000 | Sanhita360" description="Kalahandi Consumer Commission reportedly holds an app-based ride aggregator liable after an auto driver collected ₹22.82 above the displayed fare. Case study and news references." />
+    <Header />
     <main className="oaf-case">
       <header className="oaf-hero"><div className="oaf-wrap">
         <Link className="oaf-back" to="/#case-studies"><FaArrowLeft /> Back to Case Studies</Link>
@@ -95,5 +100,6 @@ export default function OdishaAutoFareOverchargeCaseStudyPage() {
     <style>{`
       .oaf-case{color:#172033;background:#fff;min-height:100vh}.oaf-wrap{width:min(100% - 36px,1080px);margin:0 auto}.oaf-hero{background:linear-gradient(135deg,#101d36,#17456c);color:#fff;padding:48px 0 56px}.oaf-back,.oaf-back-bottom{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700}.oaf-back{color:#dbeafe;margin-bottom:26px}.oaf-kicker{display:flex;gap:9px;align-items:center;color:#93c5fd;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.oaf-hero h1{font-size:clamp(30px,5vw,46px);line-height:1.15;max-width:940px;margin:18px 0}.oaf-lead{font-size:18px;line-height:1.7;color:#dbeafe;max-width:850px}.oaf-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.oaf-facts span{border:1px solid #55708f;border-radius:8px;padding:9px 12px;font-size:13px;color:#eff6ff}.oaf-article{padding:36px 0 70px;font-size:16px;line-height:1.8}.oaf-article section{margin:40px 0}.oaf-article label{color:#2563eb;text-transform:uppercase;font-size:12px;font-weight:900;letter-spacing:.09em}.oaf-article h2{font-size:clamp(25px,3vw,32px);line-height:1.25;color:#10243f;margin:8px 0 16px}.oaf-article h3{font-size:20px;color:#173e67;margin:24px 0 8px}.oaf-article p,.oaf-article li{color:#475569}.oaf-notice{display:flex;gap:14px;padding:18px;border:1px solid #fcd34d;background:#fffbeb;border-radius:12px;color:#92400e}.oaf-notice p{margin:0;color:#78350f}.oaf-notice svg{flex-shrink:0;margin-top:5px}.oaf-callout{padding:18px;border-left:4px solid #2563eb;background:#eff6ff;border-radius:0 10px 10px 0;color:#1e3a8a}.oaf-table-wrap{overflow-x:auto;margin:18px 0}.oaf-table-wrap table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}.oaf-table-wrap th{background:#132b4b;color:#fff;text-align:left}.oaf-table-wrap th,.oaf-table-wrap td{padding:12px 14px;border:1px solid #dbe3ed;vertical-align:top}.oaf-table-wrap tbody tr:nth-child(even){background:#f8fafc}.oaf-sources{display:grid;gap:12px}.oaf-sources a{display:flex;align-items:center;gap:14px;padding:16px;border:1px solid #dbe3ed;border-radius:10px;text-decoration:none;color:#173e67}.oaf-sources a>svg:first-child{font-size:20px;color:#2563eb;flex-shrink:0}.oaf-sources a span{display:grid;gap:3px;flex:1}.oaf-sources small{color:#64748b;line-height:1.5}.oaf-sources a>svg:last-child{font-size:13px;color:#64748b}.oaf-conclusion{padding:24px;border-radius:14px;background:#f8fafc;border:1px solid #dbe3ed}.oaf-disclaimer{padding:16px;border-top:1px solid #e2e8f0;color:#64748b;font-size:13px}.oaf-back-bottom{margin-top:20px;color:#2563eb}@media(max-width:700px){.oaf-hero{padding:36px 0}.oaf-wrap{width:min(100% - 28px,1080px)}.oaf-article{font-size:15px}.oaf-facts{display:grid}.oaf-table-wrap table{font-size:12px}.oaf-table-wrap th,.oaf-table-wrap td{padding:9px}}
     `}</style>
+    </>
   </>;
 }
