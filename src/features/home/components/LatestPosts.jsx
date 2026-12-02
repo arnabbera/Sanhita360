@@ -307,6 +307,23 @@ const OdishaAutoFareOverchargeCaseStudyCard = () => (
   </article>
 );
 
+const ChandigarhCafeSodaMrpCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-image-link" aria-label="Read Chandigarh cafe soda MRP consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />23 Nov 2026</span></div>
+      <h3><Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case">₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000</Link></h3>
+      <p>Vikas Sangar's consumer complaint over two sealed soda bottles, an excess MRP charge of ₹58 and the Commission's reported compensation order.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Chandigarh cafe soda MRP case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const LatestPosts = () => {
   const [
     posts,
@@ -505,6 +522,7 @@ const LatestPosts = () => {
             <div className="ns-post-grid">
               <NidhiDeviMishraCaseStudyCard />
               <OdishaAutoFareOverchargeCaseStudyCard />
+              <ChandigarhCafeSodaMrpCaseStudyCard />
               <CaseStudyCard />
               <MakeMyTripOyoCaseStudyCard />
               <RailwaysCaseStudyCard />
