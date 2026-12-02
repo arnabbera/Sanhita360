@@ -327,7 +327,7 @@ const OdishaAutoFareOverchargeCaseStudyCard = () => (
 const ChandigarhCafeSodaMrpCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-image-link" aria-label="Read Chandigarh cafe soda MRP consumer case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/chandigarh-cafe-soda-over-mrp-consumer-case-study.png" alt="Chandigarh cafe soda MRP case study: ₹49 charged for ₹20 soda and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />23 Nov 2026</span></div>
