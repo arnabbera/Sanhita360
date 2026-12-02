@@ -41,6 +41,27 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/odisha-auto-fare-overcharge-platform-liability": {
+    title: "₹22.82 Extra Auto Fare: Consumer Commission Orders ₹20,000 Against Ride Aggregator | Sanhita360",
+    description: "Kalahandi District Consumer Commission reportedly orders a ride aggregator to pay ₹20,000 after an auto driver collected ₹100 against an app fare of ₹77.18.",
+    image: "/images/case-study/odisha-auto-fare-overcharge-platform-liability.png?v=20261202",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case": {
+    title: "₹49 Charged for ₹20 Soda: Chandigarh Consumer Commission Orders ₹20,000 | Sanhita360",
+    description: "Chandigarh District Consumer Commission reportedly orders a cafe to refund the excess MRP charge with interest and pay ₹20,000 in compensation and costs.",
+    image: "/images/case-study/chandigarh-cafe-soda-over-mrp-consumer-case-study.png?v=20261202",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation": {
+    title: "Three Passengers Miss Canada Flight After Bus Delay: ₹2.33 Lakh Award | Sanhita360",
+    description: "A consumer commission reportedly awards ₹2.03 lakh airfare loss, ₹20,000 compensation and ₹10,000 costs after an Amritsar–Delhi bus delay.",
+    image: "/images/case-study/amritsar-delhi-bus-delay-missed-canada-flight-compensation.png?v=20261202",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation": {
     title: "Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh Compensation for Railway Barrier Negligence | Sanhita360",
     description: "Allahabad High Court awards ₹26.70 lakh for a railway level-crossing barrier accident. Read the ruling on Article 226, Article 21, sovereign immunity and just compensation.",
