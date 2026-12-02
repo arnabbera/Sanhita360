@@ -276,7 +276,7 @@ const RailwaysCaseStudyCard = () => (
 const AmritsarDelhiBusDelayCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-image-link" aria-label="Read Amritsar Delhi bus delay consumer case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/amritsar-delhi-bus-delay-missed-canada-flight-compensation.png" alt="Three passengers miss Canada flight after Amritsar to Delhi bus delay — consumer commission awards ₹2.33 lakh" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
