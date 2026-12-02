@@ -284,7 +284,7 @@ const AmritsarDelhiBusDelayCaseStudyCard = () => (
       <p>A delayed Amritsar–Delhi bus caused three passengers to miss their international flight. The consumer commission reportedly awarded ₹2.03 lakh for replacement airfare, ₹20,000 compensation and ₹10,000 costs.</p>
       <div className="ns-case-card-actions">
         <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
-        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Three Passengers Miss Canada Flight After Bus Delay: ₹2.33 Lakh Consumer Award — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Amritsar Delhi bus delay case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Three Passengers Miss Canada Flight After Bus Delay: ₹2.33 Lakh Consumer Award — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation?share=20261202")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Amritsar Delhi bus delay case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
       </div>
     </div>
   </article>
@@ -318,7 +318,7 @@ const OdishaAutoFareOverchargeCaseStudyCard = () => (
       <p>A reported consumer commission order on app-based fare overcharging, platform responsibility and grievance redressal.</p>
       <div className="ns-case-card-actions">
         <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
-        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹22.82 Extra Auto Fare Costs Aggregator ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/odisha-auto-fare-overcharge-platform-liability")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Odisha auto fare overcharge case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹22.82 Extra Auto Fare Costs Aggregator ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/odisha-auto-fare-overcharge-platform-liability?share=20261202")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Odisha auto fare overcharge case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
       </div>
     </div>
   </article>
@@ -335,7 +335,7 @@ const ChandigarhCafeSodaMrpCaseStudyCard = () => (
       <p>Vikas Sangar's consumer complaint over two sealed soda bottles, an excess MRP charge of ₹58 and the Commission's reported compensation order.</p>
       <div className="ns-case-card-actions">
         <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
-        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Chandigarh cafe soda MRP case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case?share=20261202")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Chandigarh cafe soda MRP case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
       </div>
     </div>
   </article>
