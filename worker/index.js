@@ -41,6 +41,13 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation": {
+    title: "Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh Compensation for Railway Barrier Negligence | Sanhita360",
+    description: "Allahabad High Court awards ₹26.70 lakh for a railway level-crossing barrier accident. Read the ruling on Article 226, Article 21, sovereign immunity and just compensation.",
+    image: "/images/case-study/railway-barrier-negligence-case-study.png?v=20261130",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/legal-remedies/verify-property-title-avoid-fraud-before-buying-home": {
     title: "How to Verify Property Title and Avoid Fraud Before You Buy Your Dream Home | Sanhita360",
     description: "Check title deeds, hidden mortgages, CERSAI, possession and building approvals before committing your savings to a property purchase.",

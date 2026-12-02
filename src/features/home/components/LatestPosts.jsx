@@ -273,6 +273,23 @@ const RailwaysCaseStudyCard = () => (
 );
 
 
+const AmritsarDelhiBusDelayCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-image-link" aria-label="Read Amritsar Delhi bus delay consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
+      <h3><Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation">Three Passengers Miss Canada Flight After Bus Delay: ₹2.33 Lakh Consumer Award</Link></h3>
+      <p>A delayed Amritsar–Delhi bus caused three passengers to miss their international flight. The consumer commission reportedly awarded ₹2.03 lakh for replacement airfare, ₹20,000 compensation and ₹10,000 costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Three Passengers Miss Canada Flight After Bus Delay: ₹2.33 Lakh Consumer Award — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Amritsar Delhi bus delay case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const NidhiDeviMishraCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-image-link" aria-label="Read Nidhi Devi Mishra railway barrier negligence case study">
@@ -284,7 +301,41 @@ const NidhiDeviMishraCaseStudyCard = () => (
       <p>Allahabad High Court examines Article 226 compensation, Article 21, sovereign immunity and the Railways' duty to maintain safe level-crossing barriers.</p>
       <div className="ns-case-card-actions">
         <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
-        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Nidhi Devi Mishra railway negligence case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh for Railway Barrier Negligence — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation?share=20261130")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Nidhi Devi Mishra railway negligence case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
+const OdishaAutoFareOverchargeCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-image-link" aria-label="Read Odisha auto fare overcharge consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
+      <h3><Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability">₹22.82 Extra Auto Fare Costs Aggregator ₹20,000: Kalahandi Consumer Commission Holds Platform Liable</Link></h3>
+      <p>A reported consumer commission order on app-based fare overcharging, platform responsibility and grievance redressal.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹22.82 Extra Auto Fare Costs Aggregator ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/odisha-auto-fare-overcharge-platform-liability")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Odisha auto fare overcharge case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
+const ChandigarhCafeSodaMrpCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-image-link" aria-label="Read Chandigarh cafe soda MRP consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />23 Nov 2026</span></div>
+      <h3><Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case">₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000</Link></h3>
+      <p>Vikas Sangar's consumer complaint over two sealed soda bottles, an excess MRP charge of ₹58 and the Commission's reported compensation order.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹49 Charged for a ₹20 Soda: Chandigarh Consumer Commission Orders Cafe to Pay ₹20,000 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Chandigarh cafe soda MRP case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
       </div>
     </div>
   </article>
@@ -486,6 +537,10 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <AmritsarDelhiBusDelayCaseStudyCard />
+              <NidhiDeviMishraCaseStudyCard />
+              <OdishaAutoFareOverchargeCaseStudyCard />
+              <ChandigarhCafeSodaMrpCaseStudyCard />
               <CaseStudyCard />
               <MakeMyTripOyoCaseStudyCard />
               <RailwaysCaseStudyCard />
