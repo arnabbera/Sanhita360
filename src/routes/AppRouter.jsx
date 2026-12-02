@@ -11,6 +11,7 @@ import CountryClubNoRefundCaseStudyPage from "../features/public/caseStudies/Cou
 import NidhiDeviMishraCaseStudyPage from "../features/public/caseStudies/NidhiDeviMishraCaseStudyPage";
 import OdishaAutoFareOverchargeCaseStudyPage from "../features/public/caseStudies/OdishaAutoFareOverchargeCaseStudyPage";
 import ChandigarhCafeSodaMrpCaseStudyPage from "../features/public/caseStudies/ChandigarhCafeSodaMrpCaseStudyPage";
+import AmritsarDelhiBusDelayCaseStudyPage from "../features/public/caseStudies/AmritsarDelhiBusDelayCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
@@ -191,6 +192,7 @@ export default function AppRouter() {
       <Route path="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" element={<NidhiDeviMishraCaseStudyPage />} />
       <Route path="/case-studies/odisha-auto-fare-overcharge-platform-liability" element={<OdishaAutoFareOverchargeCaseStudyPage />} />
       <Route path="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" element={<ChandigarhCafeSodaMrpCaseStudyPage />} />
+      <Route path="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" element={<AmritsarDelhiBusDelayCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />
