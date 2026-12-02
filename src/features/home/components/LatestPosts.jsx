@@ -310,7 +310,7 @@ const NidhiDeviMishraCaseStudyCard = () => (
 const OdishaAutoFareOverchargeCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-image-link" aria-label="Read Odisha auto fare overcharge consumer case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/odisha-auto-fare-overcharge-platform-liability.png" alt="Odisha auto fare overcharge case study: app fare ₹77.18, ₹100 charged and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
