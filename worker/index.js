@@ -62,6 +62,13 @@ const LEGAL_UPDATE_SOCIAL_META = {
     imageWidth: 1200,
     imageHeight: 675,
   },
+  "/case-studies/amazon-iphone-15-soap-delivery-refund": {
+    title: "Amazon and Appario Ordered to Refund ₹79,900 After iPhone Delivery Dispute | Sanhita360",
+    description: "Ranga Reddy District Consumer Commission reportedly orders Amazon India and Appario Retail to refund ₹79,900 with 9% interest after a buyer received soap bars instead of an iPhone 15.",
+    image: "/images/case-study/amazon-iphone-15-soap-delivery-refund.png?v=20261205",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/fiitjee-coaching-fee-refund-faculty-exit": {
     title: "FIITJEE Ordered to Refund ₹3.25 Lakh: Coaching Fee and Faculty Exit Case | Sanhita360",
     description: "Ranga Reddy District Consumer Commission reportedly orders FIITJEE to refund ₹3,25,057 with 12% interest, ₹25,000 compensation and ₹10,000 litigation costs.",
