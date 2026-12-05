@@ -273,6 +273,23 @@ const RailwaysCaseStudyCard = () => (
 );
 
 
+const FiitjeeCoachingFeeRefundCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" className="ns-post-image-link" aria-label="Read FIITJEE coaching fee refund case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
+      <h3><Link to="/case-studies/fiitjee-coaching-fee-refund-faculty-exit">FIITJEE Ordered to Refund ₹3.25 Lakh After Promised Faculty Leave</Link></h3>
+      <p>Ranga Reddy Consumer Commission reportedly orders refund of advance coaching fees with 12% interest, ₹25,000 compensation and ₹10,000 litigation costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("FIITJEE Ordered to Refund ₹3.25 Lakh After Promised Faculty Leave — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/fiitjee-coaching-fee-refund-faculty-exit?share=20261205")}`} target="_blank" rel="noopener noreferrer" aria-label="Share FIITJEE coaching fee refund case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const AmritsarDelhiBusDelayCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-image-link" aria-label="Read Amritsar Delhi bus delay consumer case study">
@@ -537,6 +554,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <FiitjeeCoachingFeeRefundCaseStudyCard />
               <AmritsarDelhiBusDelayCaseStudyCard />
               <NidhiDeviMishraCaseStudyCard />
               <OdishaAutoFareOverchargeCaseStudyCard />
