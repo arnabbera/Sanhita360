@@ -62,6 +62,13 @@ const LEGAL_UPDATE_SOCIAL_META = {
     imageWidth: 1200,
     imageHeight: 675,
   },
+  "/case-studies/fiitjee-coaching-fee-refund-faculty-exit": {
+    title: "FIITJEE Ordered to Refund ₹3.25 Lakh: Coaching Fee and Faculty Exit Case | Sanhita360",
+    description: "Ranga Reddy District Consumer Commission reportedly orders FIITJEE to refund ₹3,25,057 with 12% interest, ₹25,000 compensation and ₹10,000 litigation costs.",
+    image: "/images/case-study/fiitjee-coaching-fee-refund-faculty-exit.png?v=20261205",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation": {
     title: "Nidhi Devi Mishra v. Union of India: ₹26.70 Lakh Compensation for Railway Barrier Negligence | Sanhita360",
     description: "Allahabad High Court awards ₹26.70 lakh for a railway level-crossing barrier accident. Read the ruling on Article 226, Article 21, sovereign immunity and just compensation.",
