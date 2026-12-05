@@ -152,6 +152,23 @@ const PostCard = ({ post }) => {
   );
 };
 
+const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-image-link" aria-label="Read Amazon iPhone 15 soap delivery consumer case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />04 Dec 2026</span></div>
+      <h3><Link to="/case-studies/amazon-iphone-15-soap-delivery-refund">Ordered iPhone 15, Received Soap Bars: Amazon and Appario Directed to Refund ₹79,900</Link></h3>
+      <p>Ranga Reddy Consumer Commission reportedly rejects OTP and X-ray scan defence and orders a joint refund with 9% interest and litigation costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Ordered iPhone 15, Received Soap Bars: Amazon and Appario Directed to Refund ₹79,900 — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/amazon-iphone-15-soap-delivery-refund")}`} target="_blank" rel="noopener noreferrer" aria-label="Tweet about Amazon iPhone 15 soap delivery case study"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const CaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/royal-enfield-interceptor-650-leh-breakdown" className="ns-post-image-link" aria-label="Read Royal Enfield Interceptor 650 consumer case study">
