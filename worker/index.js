@@ -65,7 +65,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/amazon-iphone-15-soap-delivery-refund": {
     title: "Amazon and Appario Ordered to Refund ₹79,900 After iPhone Delivery Dispute | Sanhita360",
     description: "Ranga Reddy District Consumer Commission reportedly orders Amazon India and Appario Retail to refund ₹79,900 with 9% interest after a buyer received soap bars instead of an iPhone 15.",
-    image: "/images/case-study/amazon-iphone-15-soap-delivery-refund.png?v=20261205",
+    image: "/images/case-study/hyderabad-man-orders-rs-79900-apple-iphone-15-on-amazon.png?v=20261207",
     imageWidth: 1200,
     imageHeight: 675,
   },
