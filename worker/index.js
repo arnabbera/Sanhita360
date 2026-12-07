@@ -41,6 +41,11 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/gwalior-memory-card-five-year-warranty": {
+    title: "Gwalior Consumer Commission: Defective 256GB Memory Card Warranty Case | Sanhita360",
+    description: "Gwalior District Consumer Commission reportedly directs Consistent Infosystems to replace a defective 256GB memory card or refund ₹1,499, with ₹1,000 compensation and ₹1,000 litigation costs.",
+  },
+
   "/case-studies/karnataka-senior-citizen-gift-deed-cancellation": {
     title: "Karnataka High Court Upholds Cancellation of Gift Deeds: Pension Does Not Remove Duty to Maintain Mother | Sanhita360",
     description: "NC: 2026:KHC:66484 — Karnataka High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act after daughters failed to maintain their mother.",
