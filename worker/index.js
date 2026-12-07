@@ -41,6 +41,11 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/karnataka-senior-citizen-gift-deed-cancellation": {
+    title: "Karnataka High Court Upholds Cancellation of Gift Deeds: Pension Does Not Remove Duty to Maintain Mother | Sanhita360",
+    description: "NC: 2026:KHC:66484 — Karnataka High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act after daughters failed to maintain their mother.",
+  },
+
   "/case-studies/odisha-auto-fare-overcharge-platform-liability": {
     title: "₹22.82 Extra Auto Fare: Consumer Commission Orders ₹20,000 Against Ride Aggregator | Sanhita360",
     description: "Kalahandi District Consumer Commission reportedly orders a ride aggregator to pay ₹20,000 after an auto driver collected ₹100 against an app fare of ₹77.18.",
