@@ -169,6 +169,23 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   </article>
 );
 
+const SeniorCitizenGiftDeedMaintenanceCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" className="ns-post-image-link" aria-label="Read Karnataka High Court senior citizen gift deed case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />30 Nov 2026</span></div>
+      <h3><Link to="/case-studies/karnataka-senior-citizen-gift-deed-cancellation">Gifted Flats Cancelled: Karnataka High Court Says Pension Does Not Remove Children’s Duty to Maintain Mother</Link></h3>
+      <p>High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act after donee daughters failed to show they cared for their mother.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Karnataka High Court: Gift Deeds Cancelled for Failure to Maintain Mother — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/karnataka-senior-citizen-gift-deed-cancellation")}`} target="_blank" rel="noopener noreferrer" aria-label="Share senior citizen gift deed case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-image-link" aria-label="Read Amazon iPhone 15 soap delivery consumer case study">
@@ -588,6 +605,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <SeniorCitizenGiftDeedMaintenanceCaseStudyCard />
               <PnbAuctionPropertyNoPossessionCaseStudyCard />
               <AmazonIphoneSoapDeliveryCaseStudyCard />
               <FiitjeeCoachingFeeRefundCaseStudyCard />
