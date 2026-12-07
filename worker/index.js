@@ -72,7 +72,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/fiitjee-coaching-fee-refund-faculty-exit": {
     title: "FIITJEE Ordered to Refund ₹3.25 Lakh: Coaching Fee and Faculty Exit Case | Sanhita360",
     description: "Ranga Reddy District Consumer Commission reportedly orders FIITJEE to refund ₹3,25,057 with 12% interest, ₹25,000 compensation and ₹10,000 litigation costs.",
-    image: "/images/case-study/fiitjee-coaching-fee-refund-faculty-exit.png?v=20261205",
+    image: "/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.png?v=20261207",
     imageWidth: 1200,
     imageHeight: 675,
   },
