@@ -169,6 +169,23 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   </article>
 );
 
+const GwaliorMemoryCardWarrantyCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/gwalior-memory-card-five-year-warranty" className="ns-post-image-link" aria-label="Read Gwalior memory card warranty case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
+      <h3><Link to="/case-studies/gwalior-memory-card-five-year-warranty">₹1,499 Memory Card Failed Despite 5-Year Warranty: Consumer Commission Orders Replacement or Refund</Link></h3>
+      <p>Gwalior Consumer Commission reportedly directs Consistent Infosystems to replace the defective 256GB card or refund ₹1,499, plus ₹2,000.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/gwalior-memory-card-five-year-warranty" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("₹1,499 Memory Card Failed Despite 5-Year Warranty — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/gwalior-memory-card-five-year-warranty")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Gwalior memory card warranty case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const SeniorCitizenGiftDeedMaintenanceCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" className="ns-post-image-link" aria-label="Read Karnataka High Court senior citizen gift deed case study">
@@ -605,6 +622,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <GwaliorMemoryCardWarrantyCaseStudyCard />
               <SeniorCitizenGiftDeedMaintenanceCaseStudyCard />
               <PnbAuctionPropertyNoPossessionCaseStudyCard />
               <AmazonIphoneSoapDeliveryCaseStudyCard />
