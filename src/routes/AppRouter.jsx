@@ -16,6 +16,7 @@ import FiitjeeCoachingFeeRefundCaseStudyPage from "../features/public/caseStudie
 import AmazonIphoneSoapDeliveryCaseStudyPage from "../features/public/caseStudies/AmazonIphoneSoapDeliveryCaseStudyPage";
 import PnbAuctionPropertyNoPossessionCaseStudyPage from "../features/public/caseStudies/PnbAuctionPropertyNoPossessionCaseStudyPage";
 import SeniorCitizenGiftDeedMaintenanceCaseStudyPage from "../features/public/caseStudies/SeniorCitizenGiftDeedMaintenanceCaseStudyPage";
+import GwaliorMemoryCardWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorMemoryCardWarrantyCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
@@ -201,6 +202,7 @@ export default function AppRouter() {
       <Route path="/case-studies/amazon-iphone-15-soap-delivery-refund" element={<AmazonIphoneSoapDeliveryCaseStudyPage />} />
       <Route path="/case-studies/pnb-auction-property-no-possession-refund" element={<PnbAuctionPropertyNoPossessionCaseStudyPage />} />
       <Route path="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" element={<SeniorCitizenGiftDeedMaintenanceCaseStudyPage />} />
+      <Route path="/case-studies/gwalior-memory-card-five-year-warranty" element={<GwaliorMemoryCardWarrantyCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />
