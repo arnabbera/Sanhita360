@@ -571,6 +571,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <AmazonIphoneSoapDeliveryCaseStudyCard />
               <FiitjeeCoachingFeeRefundCaseStudyCard />
               <AmritsarDelhiBusDelayCaseStudyCard />
               <NidhiDeviMishraCaseStudyCard />
