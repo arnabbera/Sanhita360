@@ -69,6 +69,13 @@ const LEGAL_UPDATE_SOCIAL_META = {
     imageWidth: 1200,
     imageHeight: 675,
   },
+  "/case-studies/pnb-auction-property-no-possession-refund": {
+    title: "PNB Ordered to Hand Over ₹74.5 Lakh Auction Property or Refund with Interest | Sanhita360",
+    description: "Chhattisgarh State Consumer Commission reportedly directs Punjab National Bank to deliver a Korba auction property or refund ₹74.5 lakh with interest, compensation and costs.",
+    image: "/images/case-study/pnb-auction-property-no-possession-refund.png?v=20261207",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/amazon-iphone-15-soap-delivery-refund": {
     title: "Amazon and Appario Ordered to Refund ₹79,900 After iPhone Delivery Dispute | Sanhita360",
     description: "Ranga Reddy District Consumer Commission reportedly orders Amazon India and Appario Retail to refund ₹79,900 with 9% interest after a buyer received soap bars instead of an iPhone 15.",
