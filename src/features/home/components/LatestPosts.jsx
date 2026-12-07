@@ -169,6 +169,23 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   </article>
 );
 
+const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months" className="ns-post-image-link" aria-label="Read Hyderabad Amazon delayed refund case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
+      <h3><Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months">Amazon Takes 9 Months to Refund ₹7,499: Hyderabad Consumer Commission Awards ₹5,000</Link></h3>
+      <p>Ranga Reddy Commission calls the prolonged refund delay an unfair trade practice and awards ₹3,000 compensation plus ₹2,000 costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href="https://twitter.com/intent/tweet?text=Amazon%20Takes%209%20Months%20to%20Refund%20%E2%82%B97%2C499%20%E2%80%94%20Sanhita360&url=https%3A%2F%2Fwww.sanhita360.com%2Fcase-studies%2Fhyderabad-amazon-delayed-refund-nine-months" target="_blank" rel="noopener noreferrer" aria-label="Share Hyderabad Amazon refund case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const DevchandDedhiaGiftDeedCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/devchand-dedhia-father-gift-deed-revoked" className="ns-post-image-link" aria-label="Read Bombay High Court senior citizen gift deed case study">
@@ -639,6 +656,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <HyderabadAmazonDelayedRefundCaseStudyCard />
               <DevchandDedhiaGiftDeedCaseStudyCard />
               <GwaliorMemoryCardWarrantyCaseStudyCard />
               <SeniorCitizenGiftDeedMaintenanceCaseStudyCard />
