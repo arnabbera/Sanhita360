@@ -152,6 +152,23 @@ const PostCard = ({ post }) => {
   );
 };
 
+const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/pnb-auction-property-no-possession-refund" className="ns-post-image-link" aria-label="Read PNB auction property possession case study">
+      <div className="ns-post-placeholder"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />30 Nov 2026</span></div>
+      <h3><Link to="/case-studies/pnb-auction-property-no-possession-refund">Paid ₹74.5 Lakh in PNB Auction, But No Possession: Consumer Commission Orders Handover or Refund</Link></h3>
+      <p>Chhattisgarh State Consumer Commission reportedly directs PNB to deliver a Korba property or refund ₹74.5 lakh with interest, ₹2 lakh compensation and costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/pnb-auction-property-no-possession-refund" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Paid ₹74.5 Lakh in PNB Auction, But No Possession — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/pnb-auction-property-no-possession-refund")}`} target="_blank" rel="noopener noreferrer" aria-label="Share PNB auction property case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-image-link" aria-label="Read Amazon iPhone 15 soap delivery consumer case study">
@@ -571,6 +588,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <PnbAuctionPropertyNoPossessionCaseStudyCard />
               <AmazonIphoneSoapDeliveryCaseStudyCard />
               <FiitjeeCoachingFeeRefundCaseStudyCard />
               <AmritsarDelhiBusDelayCaseStudyCard />
