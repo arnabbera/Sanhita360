@@ -293,7 +293,7 @@ const RailwaysCaseStudyCard = () => (
 const FiitjeeCoachingFeeRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" className="ns-post-image-link" aria-label="Read FIITJEE coaching fee refund case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.png" alt="FIITJEE coaching fee refund consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
