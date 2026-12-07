@@ -155,7 +155,7 @@ const PostCard = ({ post }) => {
 const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-image-link" aria-label="Read Amazon iPhone 15 soap delivery consumer case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/hyderabad-man-orders-rs-79900-apple-iphone-15-on-amazon.png" alt="Amazon iPhone 15 delivery dispute consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />04 Dec 2026</span></div>
