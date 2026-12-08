@@ -189,7 +189,7 @@ const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
 const DevchandDedhiaGiftDeedCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/devchand-dedhia-father-gift-deed-revoked" className="ns-post-image-link" aria-label="Read Bombay High Court senior citizen gift deed case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png" alt="86-year-old father gifts Malad flat to son — Bombay High Court revokes gift deed" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
