@@ -155,7 +155,7 @@ const PostCard = ({ post }) => {
 const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/pnb-auction-property-no-possession-refund" className="ns-post-image-link" aria-label="Read PNB auction property possession case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/Paid%20%E2%82%B974.5%20Lakh%20in%20PNB%20Auction%2C%20But%20No%20Possession.jpg" alt="Paid ₹74.5 lakh in PNB auction but no possession — consumer commission case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />30 Nov 2026</span></div>
