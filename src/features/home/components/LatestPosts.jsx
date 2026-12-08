@@ -206,7 +206,7 @@ const DevchandDedhiaGiftDeedCaseStudyCard = () => (
 const GwaliorMemoryCardWarrantyCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/gwalior-memory-card-five-year-warranty" className="ns-post-image-link" aria-label="Read Gwalior memory card warranty case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/%E2%82%B91499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.png" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
