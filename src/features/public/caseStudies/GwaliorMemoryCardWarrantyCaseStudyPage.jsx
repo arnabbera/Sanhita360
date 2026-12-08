@@ -22,6 +22,7 @@ export default function GwaliorMemoryCardWarrantyCaseStudyPage(){
     <Link className="pnb-back" to="/#case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="pnb-kicker"><FaGavel/> Consumer Protection · Defective Goods · Warranty</div>
     <h1>₹1,499 Memory Card Failed Despite Five-Year Warranty: Gwalior Consumer Commission Orders Replacement or Refund</h1>
+    <img className="pnb-case-thumbnail" src="/images/case-study/%E2%82%B91499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.png" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="eager"/>
     <p className="pnb-lead">A Gwalior consumer alleged that a 256GB memory card stopped reading and deleting data properly after limited use. After the company rejected his warranty replacement request and did not appear before the Commission, the consumer forum directed replacement or refund, along with compensation and litigation costs.</p>
     <div className="pnb-facts">
      <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Gwalior</span>
@@ -100,6 +101,7 @@ export default function GwaliorMemoryCardWarrantyCaseStudyPage(){
    .pnb-kicker{display:flex;gap:9px;align-items:center;color:#facc15;font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:13px}
    .pnb-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.13;max-width:950px;margin:18px 0}
    .pnb-lead{font-size:18px;line-height:1.7;color:#e2e8f0;max-width:900px}
+      .pnb-case-thumbnail{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:22px 0 24px;border:1px solid #ffffff35;box-shadow:0 14px 36px #02061755}
    .pnb-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
    .pnb-facts span{padding:12px 15px;background:#ffffff14;border:1px solid #ffffff30;border-radius:9px}
    .pnb-article{padding:36px 0 70px}.pnb-article section{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px 30px;margin:22px 0;box-shadow:0 6px 20px #0f172a08}
