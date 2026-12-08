@@ -172,7 +172,7 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
 const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months" className="ns-post-image-link" aria-label="Read Hyderabad Amazon delayed refund case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
