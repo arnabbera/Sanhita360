@@ -25,6 +25,7 @@ export default function DevchandDedhiaGiftDeedCaseStudyPage(){
     <Link className="pnb-back" to="/#case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="pnb-kicker"><FaGavel/> Senior Citizens · Gift Deed · Right to Residence</div>
     <h1>86-Year-Old Father Gifts Malad Flat to Son: Bombay High Court Revokes Gift Deed After Lifetime Residence Right Is Breached</h1>
+    <img className="pnb-case-thumbnail" src="/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png" alt="86-year-old father gifts Malad flat to son — Bombay High Court revokes gift deed" loading="eager"/>
     <p className="pnb-lead">The Bombay High Court held that where a senior citizen transfers a flat on the express condition that he may reside there throughout his lifetime, that right of residence carries with it the right to maintenance and basic amenities. After finding that the condition had not been honoured and that the father was living in an old-age home without alternative accommodation, the Court revoked the gift deed.</p>
     <div className="pnb-facts">
      <span><b>Court:</b> Bombay High Court</span>
@@ -125,6 +126,7 @@ export default function DevchandDedhiaGiftDeedCaseStudyPage(){
    .pnb-kicker{display:flex;gap:9px;align-items:center;color:#facc15;font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:13px}
    .pnb-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.13;max-width:950px;margin:18px 0}
    .pnb-lead{font-size:18px;line-height:1.7;color:#e2e8f0;max-width:900px}
+   .pnb-case-thumbnail{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:22px 0 24px;border:1px solid #ffffff35;box-shadow:0 14px 36px #02061755}
    .pnb-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
    .pnb-facts span{padding:12px 15px;background:#ffffff14;border:1px solid #ffffff30;border-radius:9px}
    .pnb-article{padding:36px 0 70px}.pnb-article section{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px 30px;margin:22px 0;box-shadow:0 6px 20px #0f172a08}
