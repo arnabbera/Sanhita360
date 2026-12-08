@@ -41,6 +41,16 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/hyderabad-amazon-delayed-refund-nine-months": {
+    title: "Amazon Refund Takes Nine Months: Hyderabad Consumer Commission Awards ₹5,000 | Sanhita360",
+    description: "Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 and awarded ₹3,000 compensation plus ₹2,000 litigation costs.",
+  },
+
+  "/case-studies/devchand-dedhia-father-gift-deed-revoked": {
+    title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Fathers Lifetime Residence | Sanhita360",
+    description: "Devchand Korshi Dedhia v. Shiban Devchand Dedhia: Bombay High Court revokes a gift deed under Section 23 of the Senior Citizens Act and orders return of the Malad flat.",
+  },
+
   "/case-studies/gwalior-memory-card-five-year-warranty": {
     title: "Gwalior Consumer Commission: Defective 256GB Memory Card Warranty Case | Sanhita360",
     description: "Gwalior District Consumer Commission reportedly directs Consistent Infosystems to replace a defective 256GB memory card or refund ₹1,499, with ₹1,000 compensation and ₹1,000 litigation costs.",
