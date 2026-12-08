@@ -223,7 +223,7 @@ const GwaliorMemoryCardWarrantyCaseStudyCard = () => (
 const SeniorCitizenGiftDeedMaintenanceCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" className="ns-post-image-link" aria-label="Read Karnataka High Court senior citizen gift deed case study">
-      <div className="ns-post-placeholder"><FaGavel /></div>
+      <img src="/images/case-study/Mother%20Gifts%20Flats%20Worth%20%E2%82%B945%20Lakh%20Each.png" alt="Mother gifts three flats worth ₹45 lakh each — Karnataka High Court senior citizen gift deed case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />30 Nov 2026</span></div>
