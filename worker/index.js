@@ -47,8 +47,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
   },
 
   "/case-studies/devchand-dedhia-father-gift-deed-revoked": {
-    title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Fathers Lifetime Residence | Sanhita360",
+    title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Father's Lifetime Residence | Sanhita360",
     description: "Devchand Korshi Dedhia v. Shiban Devchand Dedhia: Bombay High Court revokes a gift deed under Section 23 of the Senior Citizens Act and orders return of the Malad flat.",
+    image: "/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png?v=20261208",
+    imageWidth: 1200,
+    imageHeight: 675,
   },
 
   "/case-studies/gwalior-memory-card-five-year-warranty": {
