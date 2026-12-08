@@ -22,6 +22,7 @@ export default function HyderabadAmazonDelayedRefundCaseStudyPage(){
     <Link className="pnb-back" to="/#case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="pnb-kicker"><FaGavel/> Consumer Protection · E-Commerce · Delayed Refund</div>
     <h1>Amazon Refund Took Nine Months After Order Cancellation: Hyderabad Consumer Commission Awards ₹5,000</h1>
+    <img className="pnb-case-thumbnail" src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="eager"/>
     <p className="pnb-lead">A Hyderabad consumer cancelled a delayed sofa-cum-bed order worth ₹7,499. Although Amazon confirmed the cancellation and promised a refund, the money was reportedly credited only nine months later. The Ranga Reddy District Consumer Commission held the delay to be an unfair trade practice and awarded compensation and litigation costs.</p>
     <div className="pnb-facts">
      <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Ranga Reddy</span>
@@ -102,6 +103,7 @@ export default function HyderabadAmazonDelayedRefundCaseStudyPage(){
    .pnb-kicker{display:flex;gap:9px;align-items:center;color:#facc15;font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:13px}
    .pnb-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.13;max-width:950px;margin:18px 0}
    .pnb-lead{font-size:18px;line-height:1.7;color:#e2e8f0;max-width:900px}
+   .pnb-case-thumbnail{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:22px 0 24px;border:1px solid #ffffff35;box-shadow:0 14px 36px #02061755}
    .pnb-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
    .pnb-facts span{padding:12px 15px;background:#ffffff14;border:1px solid #ffffff30;border-radius:9px}
    .pnb-article{padding:36px 0 70px}.pnb-article section{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px 30px;margin:22px 0;box-shadow:0 6px 20px #0f172a08}
