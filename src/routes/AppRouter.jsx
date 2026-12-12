@@ -20,6 +20,7 @@ import GwaliorMemoryCardWarrantyCaseStudyPage from "../features/public/caseStudi
 import DevchandDedhiaGiftDeedCaseStudyPage from "../features/public/caseStudies/DevchandDedhiaGiftDeedCaseStudyPage";
 import HyderabadAmazonDelayedRefundCaseStudyPage from "../features/public/caseStudies/HyderabadAmazonDelayedRefundCaseStudyPage";
 import RohtakCourierDelayedCanadaShipmentCaseStudyPage from "../features/public/caseStudies/RohtakCourierDelayedCanadaShipmentCaseStudyPage";
+import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorOlaElectricBatteryWarrantyCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
@@ -192,6 +193,7 @@ export default function AppRouter() {
       <Route path="/qa/:slug" element={<QAPage />} />
       <Route path="/case-studies/royal-enfield-interceptor-650-leh-breakdown" element={<RoyalEnfieldCaseStudyPage />} />
       <Route path="/case-studies/rohtak-courier-delayed-canada-shipment-58400" element={<RohtakCourierDelayedCanadaShipmentCaseStudyPage />} />
+      <Route path="/case-studies/gwalior-ola-electric-scooter-battery-warranty" element={<GwaliorOlaElectricBatteryWarrantyCaseStudyPage />} />
       <Route path="/case-studies/makemytrip-oyo-goa-hotel-cancellation" element={<MakeMyTripOyoGoaCaseStudyPage />} />
       <Route path="/case-studies/railways-denied-confirmed-berths-compensation" element={<RailwaysDeniedConfirmedBerthsCaseStudyPage />} />
       <Route path="/case-studies/railway-washroom-water-shortage-shivamogga" element={<TrainWashroomWaterShortageCaseStudyPage />} />
