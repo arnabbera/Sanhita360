@@ -41,6 +41,13 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/gwalior-ola-electric-scooter-battery-warranty": {
+    title: "Ola Electric Scooter Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360",
+    description: "Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay.",
+    image: "https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/rohtak-courier-delayed-canada-shipment-58400": {
     title: "10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400 | Sanhita360",
     description: "Rohtak District Consumer Commission reportedly directs Brand House to pay ₹58,400 after a Canada-bound parcel arrived in 28 days instead of the promised 10–12 days. 9% interest applies to ₹48,400.",
