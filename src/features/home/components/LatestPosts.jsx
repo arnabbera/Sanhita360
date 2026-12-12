@@ -169,6 +169,23 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   </article>
 );
 
+const RohtakCourierDelayedCanadaShipmentCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/rohtak-courier-delayed-canada-shipment-58400" className="ns-post-image-link" aria-label="Read Rohtak delayed courier delivery case study">
+      <img src="https://static.toiimg.com/thumb/msid-136613153%2Cimgsize-1602519%2Cwidth-400%2Cheight-225%2Cresizemode-75/haryana-mans-10kg-laddus-reach-canada-after-28-days-courier-firm-ordered-to-pay-rs-58400-ai-image.jpg" alt="Desi ghee laddus sent to Canada in a delayed courier shipment" loading="lazy" />
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />12 Dec 2026</span></div>
+      <h3><Link to="/case-studies/rohtak-courier-delayed-canada-shipment-58400">10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400</Link></h3>
+      <p>Rohtak Consumer Commission reportedly holds Brand House liable after a Canada-bound parcel missed its promised 10–12-day delivery window.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/rohtak-courier-delayed-canada-shipment-58400" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("10 Kg Desi Ghee Laddus Reach Canada After 28 Days — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/rohtak-courier-delayed-canada-shipment-58400")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Rohtak courier delay case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months" className="ns-post-image-link" aria-label="Read Hyderabad Amazon delayed refund case study">
@@ -656,6 +673,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
               <HyderabadAmazonDelayedRefundCaseStudyCard />
               <DevchandDedhiaGiftDeedCaseStudyCard />
               <GwaliorMemoryCardWarrantyCaseStudyCard />
