@@ -6,6 +6,7 @@ import SEO from "../../../shared/seo/SEO";
 
 const sources = [
   { name: "The Times of India — Gwalior scooter battery failure and consumer order", url: "https://timesofindia.indiatimes.com/city/bhopal/gwalior-man-buys-ola-electric-scooter-for-rs-1-lakh-battery-fails-within-16-months-and-vehicle-stays-at-service-centre-for-6-months-consumer-commission-orders-company-to-replace-battery-within-45-days-and-pay-rs-5500-compensation/articleshow/136609390.cms", note: "Primary news report supplied for this case study; details the complaint, warranty, service-centre delay and reported directions." },
+  { name: "Dainik Jagran / Naidunia — Gwalior: Ola ordered to install new battery", url: "https://www.naidunia.com/madhya-pradesh/gwalior-electric-scooter-only-travel-50-km-on-single-charge-ola-ordered-to-install-new-battery-8482531", note: "Hindi report by Vikram Singh Tomar, published 10 December 2026; gives additional details and identifies the Commission President and Member." },
   { name: "Mint — ₹1 lakh Ola scooter develops issue within 16 months; no repair despite warranty", url: "https://www.livemint.com/money/1-lakh-worth-ola-scooter-develops-issue-within-16-months-no-repair-despite-warranty-commission-holds-company-guilty-11796997351992.html", note: "Further report on the purchase, battery range deterioration, Ola's defence and the Commission's reasoning." },
   { name: "MapMyTimes — Gwalior Consumer Panel Orders Ola to Replace Vendor's EV Battery", url: "https://mapmytimes.com/articles/gwalior-consumer-commission-orders-ola-electric-replace-battery-pay-5500-2026", note: "Additional report; states the reported order date and identifies the Gwalior Commission bench." },
   { name: "Fact News India — Gwalior vegetable seller's Ola scooter battery case", url: "https://factnewsindia.com/india/gwalior-vegetable-seller-buys-ola-electric-scooter-for-rs-1-lakh-battery-fails-within-16-months-and-vehicle-stays-at-service-centre-for-6-months-consumer-commission-orders-company-to-replace-battery/", note: "Further publication of the report, with substantially similar facts and relief." },
@@ -14,7 +15,7 @@ const sources = [
 ];
 
 export default function GwaliorOlaElectricBatteryWarrantyCaseStudyPage() {
-  const thumbnail = "/images/case-study/gwalior-ola-electric-scooter-battery-warranty-consumer-case.png";
+  const thumbnail = "https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg";
   return <>
     <SEO title="Ola Electric Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360" description="Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay." canonical="/case-studies/gwalior-ola-electric-scooter-battery-warranty" image={thumbnail} />
     <Header />
@@ -29,9 +30,9 @@ export default function GwaliorOlaElectricBatteryWarrantyCaseStudyPage() {
           <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Gwalior</span>
           <span><b>Order date:</b> 7 December 2026 (as reported)</span>
           <span><b>Complainant:</b> Brajesh Sharma, vegetable vendor</span>
-          <span><b>Opposite party:</b> Ola (company description varies across reports)</span>
+          <span><b>Opposite party:</b> Ola Technologies (as described in Naidunia)</span>
           <span><b>Purchase date:</b> 20 March 2024</span>
-          <span><b>Purchase price:</b> ₹1,00,588</span>
+          <span><b>Purchase price:</b> ₹1,00,588</span>\n          <span><b>Reported bench:</b> President Rajendra Prasad Sharma and Member Revati Raman Mishra (Naidunia)</span>
         </div>
       </div></header>
       <article className="pnb-wrap pnb-article">
@@ -59,7 +60,7 @@ export default function GwaliorOlaElectricBatteryWarrantyCaseStudyPage() {
 
         <section><label>Commission's decision</label><h2>Battery replacement ordered within 45 days</h2>
           <p>The Gwalior District Consumer Commission reportedly held that keeping the scooter at the service centre for months without resolving the battery fault amounted to deficiency in service. It directed the company to install a new battery and return the scooter in working condition within 45 days of the order.</p>
-          <p>The order is reported to have been passed on 7 December 2026. The bench composition and exact operative wording should be confirmed from the certified or signed order, which was not found in the publicly accessible reports reviewed.</p>
+          <p>The order is reported to have been passed on 7 December 2026. Naidunia identifies the bench as President Rajendra Prasad Sharma and Member Revati Raman Mishra. The exact operative wording should still be confirmed from the certified or signed order, which was not found in the publicly accessible reports reviewed.</p>
           <div className="pnb-table-wrap"><table><thead><tr><th>Relief reported</th><th>Amount / direction</th></tr></thead><tbody>
             <tr><td>Battery replacement</td><td>Install a new battery and return the scooter in working condition within 45 days</td></tr>
             <tr><td>Compensation for mental harassment</td><td>₹4,000</td></tr>
