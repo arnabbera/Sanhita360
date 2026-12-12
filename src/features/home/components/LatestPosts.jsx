@@ -169,6 +169,23 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   </article>
 );
 
+const GwaliorOlaElectricBatteryWarrantyCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/gwalior-ola-electric-scooter-battery-warranty" className="ns-post-image-link" aria-label="Read Gwalior Ola Electric battery warranty case study">
+      <img src="https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg" alt="Illustrative image of an electric scooter battery warranty consumer dispute" loading="lazy" />
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />12 Dec 2026</span></div>
+      <h3><Link to="/case-studies/gwalior-ola-electric-scooter-battery-warranty">Ola Scooter Battery Fails Within 16 Months: Consumer Commission Orders Replacement</Link></h3>
+      <p>Gwalior Consumer Commission reportedly directs Ola to replace a faulty battery within 45 days and pay ₹5,500 after a six-month service-centre delay.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/gwalior-ola-electric-scooter-battery-warranty" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Ola Scooter Battery Fails Within 16 Months — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/gwalior-ola-electric-scooter-battery-warranty")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Gwalior Ola Electric battery case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const RohtakCourierDelayedCanadaShipmentCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/rohtak-courier-delayed-canada-shipment-58400" className="ns-post-image-link" aria-label="Read Rohtak delayed courier delivery case study">
@@ -673,6 +690,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <GwaliorOlaElectricBatteryWarrantyCaseStudyCard />
               <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
               <HyderabadAmazonDelayedRefundCaseStudyCard />
               <DevchandDedhiaGiftDeedCaseStudyCard />
