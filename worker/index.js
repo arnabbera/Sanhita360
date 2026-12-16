@@ -1894,7 +1894,7 @@ export default {
         assetResponse,
         {
           ...legalUpdateMeta,
-          image: `${url.origin}${legalUpdateMeta.image}`,
+          image: new URL(legalUpdateMeta.image, url.origin).href,
           imageWidth: 1200,
           imageHeight: 675,
         },
