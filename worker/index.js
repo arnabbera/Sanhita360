@@ -1841,7 +1841,7 @@ export default {
       return rewriteCourseSocialMetadata(assetResponse, {
         title: "Consumer Protection & Consumer Dispute Legal Services | Sanhita360",
         description: "Legal guidance for defective goods, online shopping disputes, denied refunds, deficiency in services, unfair trade practices and consumer complaints under the Consumer Protection Act, 2019.",
-        image: `${url.origin}/images/Legal-services/consumer-protection.png`,
+        image: `${url.origin}/images/Legal-services/consumer-protection.png?v=20261218`,
         imageWidth: 1200,
         imageHeight: 675,
       }, canonicalUrl, socialUrl);
