@@ -40,6 +40,13 @@ export default function PropertyRegistrationPage() {
         </div>
         <div className="ns-service-card"><h2><FaFileAlt /> Documents to Keep Ready</h2><ul>{["Current title deed and earlier chain deeds", "Available mutation and land records", "Recent municipal or property-tax receipts", "Property schedule, sanctioned plan and approvals, where applicable", "Seller’s identity and authority documents", "Existing agreement, loan or mortgage papers, where applicable"].map((item) => <li key={item}><FaFileAlt />{item}</li>)}</ul><p>The final checklist depends on whether the property is a flat, house, land or another type of interest.</p></div>
         <div className="ns-service-card"><h2>How to Get Started</h2><ol><li>Share the property location, type and present stage of the purchase.</li><li>Discuss the available records and the support you require.</li><li>Confirm the scope, serviceability, professional fees and applicable government charges before proceeding.</li></ol></div>
+        <section id="free-consultation" className="ns-service-card ns-free-consultation" aria-labelledby="free-consultation-heading">
+          <h2 id="free-consultation-heading"><FaCheckCircle /> Free Initial Consultation</h2>
+          <p>If you are facing a legal challenge and looking for support, contact Sanhita360 for a free initial consultation. We will listen to your concerns, understand the facts and documents relating to your matter, and explain the possible legal remedies and practical next steps that may best suit your situation.</p>
+          <p>Share a brief summary of your issue first. After understanding the matter, we can discuss the appropriate route, the type of professional assistance that may be required and whether the matter falls within our service scope.</p>
+          <a className="ns-free-consultation-button" href={contact} target="_blank" rel="noopener noreferrer">Request Your Free Consultation <FaArrowRight /></a>
+          <small>This is an initial discussion to understand your matter and available options. It does not guarantee a particular outcome or create an advocate-client relationship. Any further paid services, professional representation or third-party costs will be discussed separately before you decide to proceed.</small>
+        </section>
         <div className="ns-service-card"><h2>Service Area</h2><p>Kolkata and serviceable areas of West Bengal. Please confirm availability for the property’s location and the relevant registration or mutation authority.</p></div>
       </article><aside>
         <div className="ns-service-cta"><h2>Planning a Property Purchase?</h2><p>Tell us where the property is located and whether you need searching, agreement, registration or mutation support.</p><a href={contact} target="_blank" rel="noopener noreferrer">Discuss Your Property Requirements <FaArrowRight /></a></div>
@@ -57,6 +64,10 @@ export default function PropertyRegistrationPage() {
         {copyStatus === "Please copy the link below" && <input aria-label="Page link to copy" readOnly value={shareUrl} onFocus={(event) => event.target.select()} style={{width:"100%"}} />}
       </section>
       <style>{`
+        .ns-free-consultation{scroll-margin-top:110px;border:1px solid #bfdbfe;background:linear-gradient(135deg,#eff6ff,#fff)}
+        .ns-free-consultation>p{color:#475569;line-height:1.8}
+        .ns-free-consultation-button{display:inline-flex;align-items:center;gap:9px;margin:8px 0 14px;padding:13px 18px;border-radius:10px;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:800}
+        .ns-free-consultation small{display:block;color:#64748b;line-height:1.65}
         .ns-property-share{padding:28px;margin-bottom:40px;border:1px solid #e2e8f0;border-radius:16px;background:#fff}
         .ns-property-share h2{margin:0 0 10px;color:#0f172a}.ns-property-share p{color:#64748b;line-height:1.6}
         .ns-property-share-actions{display:flex;flex-wrap:wrap;gap:12px}
