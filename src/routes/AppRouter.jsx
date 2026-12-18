@@ -19,6 +19,8 @@ import SeniorCitizenGiftDeedMaintenanceCaseStudyPage from "../features/public/ca
 import GwaliorMemoryCardWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorMemoryCardWarrantyCaseStudyPage";
 import DevchandDedhiaGiftDeedCaseStudyPage from "../features/public/caseStudies/DevchandDedhiaGiftDeedCaseStudyPage";
 import HyderabadAmazonDelayedRefundCaseStudyPage from "../features/public/caseStudies/HyderabadAmazonDelayedRefundCaseStudyPage";
+import RohtakCourierDelayedCanadaShipmentCaseStudyPage from "../features/public/caseStudies/RohtakCourierDelayedCanadaShipmentCaseStudyPage";
+import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorOlaElectricBatteryWarrantyCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
@@ -79,6 +81,7 @@ import ClaimPurchasePage from "../features/public/courses/pages/ClaimPurchasePag
 import LiveOnlineClassesPage from "../features/public/courses/pages/LiveOnlineClassesPage";
 
 import PropertyRegistrationPage from "../features/public/services/pages/PropertyRegistrationPage";
+import FreeConsultationPage from "../features/public/services/pages/FreeConsultationPage";
 import ConsumerProtectionPage from "../features/public/services/pages/ConsumerProtectionPage";
 import LegalServiceDetailsPage from "../features/public/services/pages/LegalServiceDetailsPage";
 
@@ -190,6 +193,8 @@ export default function AppRouter() {
       <Route path="/qa" element={<QAPage />} />
       <Route path="/qa/:slug" element={<QAPage />} />
       <Route path="/case-studies/royal-enfield-interceptor-650-leh-breakdown" element={<RoyalEnfieldCaseStudyPage />} />
+      <Route path="/case-studies/rohtak-courier-delayed-canada-shipment-58400" element={<RohtakCourierDelayedCanadaShipmentCaseStudyPage />} />
+      <Route path="/case-studies/gwalior-ola-electric-scooter-battery-warranty" element={<GwaliorOlaElectricBatteryWarrantyCaseStudyPage />} />
       <Route path="/case-studies/makemytrip-oyo-goa-hotel-cancellation" element={<MakeMyTripOyoGoaCaseStudyPage />} />
       <Route path="/case-studies/railways-denied-confirmed-berths-compensation" element={<RailwaysDeniedConfirmedBerthsCaseStudyPage />} />
       <Route path="/case-studies/railway-washroom-water-shortage-shivamogga" element={<TrainWashroomWaterShortageCaseStudyPage />} />
@@ -308,6 +313,7 @@ export default function AppRouter() {
 
       <Route path="/services/litigation" element={<LitigationPage />} />
       <Route path="/services/property-registration" element={<PropertyRegistrationPage />} />
+      <Route path="/services/free-consultation" element={<FreeConsultationPage />} />
       <Route path="/services/consumer-protection" element={<ConsumerProtectionPage />} />
       <Route
         path="/services/:serviceSlug"

@@ -41,15 +41,32 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/gwalior-ola-electric-scooter-battery-warranty": {
+    title: "Ola Electric Scooter Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360",
+    description: "Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay.",
+    image: "https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/case-studies/rohtak-courier-delayed-canada-shipment-58400": {
+    title: "10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400 | Sanhita360",
+    description: "Rohtak District Consumer Commission reportedly directs Brand House to pay ₹58,400 after a Canada-bound parcel arrived in 28 days instead of the promised 10–12 days. 9% interest applies to ₹48,400.",
+    image: "https://static.toiimg.com/thumb/msid-136613153%2Cimgsize-1602519%2Cwidth-400%2Cheight-225%2Cresizemode-75/haryana-mans-10kg-laddus-reach-canada-after-28-days-courier-firm-ordered-to-pay-rs-58400-ai-image.jpg",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/hyderabad-amazon-delayed-refund-nine-months": {
     title: "Amazon Refund Takes Nine Months: Hyderabad Consumer Commission Awards ₹5,000 | Sanhita360",
     description: "Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 and awarded ₹3,000 compensation plus ₹2,000 litigation costs.",
+    image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261216",
+    imageWidth: 1200,
+    imageHeight: 675,
   },
 
   "/case-studies/devchand-dedhia-father-gift-deed-revoked": {
     title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Father's Lifetime Residence | Sanhita360",
     description: "Devchand Korshi Dedhia v. Shiban Devchand Dedhia: Bombay High Court revokes a gift deed under Section 23 of the Senior Citizens Act and orders return of the Malad flat.",
-    image: "https://www.sanhita360.com/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png?v=20261208",
+    image: "/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png?v=20261213",
     imageWidth: 1200,
     imageHeight: 675,
   },
@@ -1880,7 +1897,7 @@ export default {
         assetResponse,
         {
           ...legalUpdateMeta,
-          image: `${url.origin}${legalUpdateMeta.image}`,
+          image: new URL(legalUpdateMeta.image, url.origin).href,
           imageWidth: 1200,
           imageHeight: 675,
         },
