@@ -61,7 +61,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
     image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218",
     imageWidth: 1200,
     imageHeight: 675,
-  },,
+  },
   "/case-studies/hyderabad-amazon-delayed-refund-nine-month": {
     title: "Amazon Refund Takes Nine Months: Hyderabad Consumer Commission Awards ₹5,000 | Sanhita360",
     description: "Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 and awarded ₹3,000 compensation plus ₹2,000 litigation costs.",
