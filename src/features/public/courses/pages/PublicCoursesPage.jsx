@@ -586,15 +586,20 @@ export default function PublicCoursesPage() {
 
                             <p>{pricing ? `${formatINR(pricing.amount)} per subject${pricing.remaining > 0 ? " introductory offer for the first 100 checkout reservations" : ""}` : "₹99 for the first 100 checkout reservations, then ₹299"} · Chapters, study materials and mock tests included.{certificationIncluded ? " Completion certificate available after meeting subject requirements." : " No completion certificate for this subject."}</p>
 
-                            <Link
-                              className="course-link"
-                              to={getCourseUrl(
-                                course,
-                              )}
-                            >
-                              View Subject
-                              <FaArrowRight />
-                            </Link>
+                            <div className="course-card-actions">
+                              <Link className="course-link" to={getCourseUrl(course)}>
+                                View Subject <FaArrowRight />
+                              </Link>
+                              <a
+                                className="course-tweet"
+                                href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(`Study ${course.title} with Sanhita360 — law lessons, study materials and mock tests.`)}&url=${encodeURIComponent(`https://www.sanhita360.com${getCourseUrl(course)}`)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`Share ${course.title} on X`}
+                              >
+                                <FaTwitter aria-hidden="true" /> Tweet
+                              </a>
+                            </div>
                           </div>
                         </article>
                       );
@@ -1041,6 +1046,40 @@ export default function PublicCoursesPage() {
               line-height: 1.65;
               -webkit-box-orient: vertical;
               -webkit-line-clamp: 4;
+            }
+
+            .course-card-actions {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 12px;
+              flex-wrap: wrap;
+              margin-top: 15px;
+            }
+
+            .course-card-actions .course-link {
+              margin-top: 0;
+            }
+
+            .course-tweet {
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              gap: 7px;
+              padding: 9px 13px;
+              border: 1px solid #cbd5e1;
+              border-radius: 8px;
+              color: #1d9bf0;
+              background: #fff;
+              font-size: 14px;
+              font-weight: 700;
+              text-decoration: none;
+              transition: background .2s ease, border-color .2s ease;
+            }
+
+            .course-tweet:hover {
+              background: #eff6ff;
+              border-color: #1d9bf0;
             }
 
             .course-link {
