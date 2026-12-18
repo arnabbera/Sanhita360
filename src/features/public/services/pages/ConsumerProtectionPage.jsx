@@ -71,7 +71,7 @@ export default function ConsumerProtectionPage() {
   };
   const contact = "https://wa.me/919830015487?text=" + encodeURIComponent("Hello Sanhita360, I need legal assistance with a consumer dispute. The issue concerns: ");
   return <>
-    <SEO title="Consumer Protection Act 2019: Consumer Rights & Complaint Guidance in Kolkata" description={description} canonical="/services/consumer-protection" image="/images/Legal-services/consumer-protection.png" keywords={["Consumer Protection Act 2019 Kolkata","consumer rights Kolkata","consumer complaint procedure West Bengal","consumer commission Kolkata","consumer dispute guidance","online shopping refund complaint India","deficiency in service consumer complaint","banking insurance consumer grievance"]} />
+    <SEO title="Consumer Protection Act 2019: Consumer Rights & Complaint Guidance in Kolkata" description={description} canonical="/services/consumer-protection" image="/images/Legal-services/consumer-protection.png?v=20261218" keywords={["Consumer Protection Act 2019 Kolkata","consumer rights Kolkata","consumer complaint procedure West Bengal","consumer commission Kolkata","consumer dispute guidance","online shopping refund complaint India","deficiency in service consumer complaint","banking insurance consumer grievance"]} />
     <Header />
     <main className="ns-service-page">
       <section className="ns-service-hero"><div className="ns-service-wrap">
