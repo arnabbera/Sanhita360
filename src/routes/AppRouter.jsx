@@ -212,6 +212,7 @@ export default function AppRouter() {
       <Route path="/case-studies/gwalior-memory-card-five-year-warranty" element={<GwaliorMemoryCardWarrantyCaseStudyPage />} />
       <Route path="/case-studies/devchand-dedhia-father-gift-deed-revoked" element={<DevchandDedhiaGiftDeedCaseStudyPage />} />
       <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-months" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
+      <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-month" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />
