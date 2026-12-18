@@ -68,7 +68,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
     image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218",
     imageWidth: 1200,
     imageHeight: 675,
-
+  },
   "/case-studies/devchand-dedhia-father-gift-deed-revoked": {
     title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Father's Lifetime Residence | Sanhita360",
     description: "Devchand Korshi Dedhia v. Shiban Devchand Dedhia: Bombay High Court revokes a gift deed under Section 23 of the Senior Citizens Act and orders return of the Malad flat.",
