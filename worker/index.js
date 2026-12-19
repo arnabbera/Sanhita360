@@ -41,6 +41,11 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/kolkata-builder-delayed-flat-possession-refund": {
+    title: "Kolkata Builder Ordered to Refund Homebuyers After Flat Construction Delay | Sanhita360",
+    description: "Kolkata consumer commission orders refund of ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs after delayed flat possession.",
+  },
+
   "/case-studies/gwalior-ola-electric-scooter-battery-warranty": {
     title: "Ola Electric Scooter Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360",
     description: "Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay.",
