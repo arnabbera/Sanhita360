@@ -126,7 +126,7 @@ const LatestUpdates = () => {
           </div>
 
           <Link
-            to="/legal-remedies"
+            to="/#legal-remedies"
             style={{
               textDecoration: "none",
               color: "#2563eb",
