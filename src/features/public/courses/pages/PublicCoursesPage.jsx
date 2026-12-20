@@ -95,7 +95,7 @@ const createStructuredData = (
     "Explore LL.B subjects, law notes, legal study materials and subject-wise learning resources from Sanhita360.",
 
   url:
-    `${SEO_CONFIG.siteUrl}/law-courses`,
+    `${SEO_CONFIG.siteUrl}/legal-study`,
 
   numberOfItems:
     courses.length,
@@ -308,7 +308,7 @@ export default function PublicCoursesPage() {
       <SEO
         title="Legal Study for LL.B Students & Study Materials"
         description="Explore core law subjects for LL.B students in India, with chapter-wise lessons, law notes, case references and mock tests. Start with free introductory lessons."
-        canonical="/law-courses"
+        canonical="/legal-study"
         image="/certificate-courses-hero.jpg"
         keywords={[
           "LLB subjects",
