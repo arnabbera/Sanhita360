@@ -148,7 +148,7 @@ const LatestUpdates = () => {
             gap: "30px",
           }}
         >
-          {legalRemediesUpdates.slice(0, 3).map((item) => (
+          {legalRemediesUpdates.map((item) => (
             <div
               key={item.id}
               style={{
