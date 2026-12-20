@@ -164,27 +164,31 @@ export const getPublishedCourses = async (options = {}) => {
 
   // Force the uploaded Human Rights thumbnail into catalogue data as well.
   // Firestore course records can override bundled course metadata in mergeCourses().
-  const humanRightsThumbnail = "/images/courses/Human-Rights-Law.jpeg";
-  courses = courses.map((course) =>
-    course.slug === "human-rights-law-and-practice"
+  const localThumbnailByCourse = {
+    "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+    "media-law": "/images/courses/Media-Law.jpeg",
+  };
+  courses = courses.map((course) => {
+    const thumbnail = localThumbnailByCourse[course.slug];
+    return thumbnail
       ? {
           ...course,
-          thumbnailUrl: humanRightsThumbnail,
-          desktopImageUrl: humanRightsThumbnail,
-          imageUrl: humanRightsThumbnail,
+          thumbnailUrl: thumbnail,
+          desktopImageUrl: thumbnail,
+          imageUrl: thumbnail,
           media: {
             ...(course.media || {}),
-            thumbnailUrl: humanRightsThumbnail,
-            desktopImageUrl: humanRightsThumbnail,
-            imageUrl: humanRightsThumbnail,
+            thumbnailUrl: thumbnail,
+            desktopImageUrl: thumbnail,
+            imageUrl: thumbnail,
           },
           seo: {
             ...(course.seo || {}),
-            ogImageUrl: humanRightsThumbnail,
+            ogImageUrl: thumbnail,
           },
         }
-      : course,
-  );
+      : course;
+  });
 
   return courses
     .filter((course) => course.slug !== "law-of-torts")
@@ -232,6 +236,7 @@ export const getCourseBySlug = async (slug) => {
   // Use the course thumbnail already stored in public/images/courses.
   const localThumbnailByCourse = {
     "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+    "media-law": "/images/courses/Media-Law.jpeg",
   };
   const localThumbnail = localThumbnailByCourse[resolvedSlug];
 
