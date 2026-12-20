@@ -152,6 +152,23 @@ const PostCard = ({ post }) => {
   );
 };
 
+const KolkataDelayedFlatPossessionCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/kolkata-builder-delayed-flat-possession-refund" className="ns-post-image-link" aria-label="Read Kolkata delayed flat possession case study">
+      <div className="ns-post-placeholder" role="img" aria-label="Kolkata apartment construction and homebuyer dispute"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />20 Dec 2026</span></div>
+      <h3><Link to="/case-studies/kolkata-builder-delayed-flat-possession-refund">Kolkata Builder Ordered to Refund Homebuyers After Failing to Complete Flat for Years</Link></h3>
+      <p>A developer’s failure to complete a booked Kolkata apartment within the agreed and extended deadline led to a reported refund order, compensation and litigation costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/kolkata-builder-delayed-flat-possession-refund" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Kolkata Builder Ordered to Refund Homebuyers After Failing to Complete Flat for Years — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/kolkata-builder-delayed-flat-possession-refund")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Kolkata delayed flat possession case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/pnb-auction-property-no-possession-refund" className="ns-post-image-link" aria-label="Read PNB auction property possession case study">
@@ -690,6 +707,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <KolkataDelayedFlatPossessionCaseStudyCard />
               <GwaliorOlaElectricBatteryWarrantyCaseStudyCard />
               <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
               <HyderabadAmazonDelayedRefundCaseStudyCard />
