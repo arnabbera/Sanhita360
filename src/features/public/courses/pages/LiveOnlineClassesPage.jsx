@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 import {
   FaArrowRight,
   FaBookOpen,
@@ -39,7 +38,6 @@ export default function LiveOnlineClassesPage() {
   const [courses, setCourses] = useState([]);
   const [loading, setLoading] = useState(true);
   const [copied, setCopied] = useState(false);
-  const [consumerCourseOpen, setConsumerCourseOpen] = useState(false);
 
   const handleCopyLink = async () => {
     try {
@@ -176,28 +174,9 @@ export default function LiveOnlineClassesPage() {
                     <span><FaBookOpen /> Drafting practice</span>
                     <span><FaLaptop /> Filing procedure</span>
                   </div>
-                  <button
-                    type="button"
-                    className="ns-live-course-details-toggle"
-                    aria-expanded={consumerCourseOpen}
-                    aria-controls="consumer-case-course-details"
-                    onClick={() => setConsumerCourseOpen((open) => !open)}
-                  >
-                    {consumerCourseOpen ? "Hide Course Details" : "View Course Details"}
-                    <FaArrowRight />
-                  </button>
-                  {consumerCourseOpen && (
-                    <div id="consumer-case-course-details" className="ns-live-course-details">
-                      <h4>What You Will Learn</h4>
-                      <ol>
-                        <li>Which types of cases may be eligible for remedies before a Consumer Commission.</li>
-                        <li>Where to file a consumer case and how to identify the appropriate Consumer Commission.</li>
-                        <li>How to file a consumer case, including the filing process.</li>
-                        <li>How to draft the consumer complaint and set out the facts, grounds and relief sought.</li>
-                        <li>How to plead and present the matter for admission before the Consumer Commission.</li>
-                      </ol>
-                    </div>
-                  )}
+                  <Link to="/online-classes/draft-and-file-consumer-case" className="ns-live-course-details-toggle">
+                    View Course Details <FaArrowRight />
+                  </Link>
                   <span className="ns-live-course-announcement">
                     Session date, time and joining details will be announced by Sanhita360.
                   </span>
@@ -276,12 +255,8 @@ export default function LiveOnlineClassesPage() {
         .ns-live-featured-course-art { min-height: 155px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; color: #fff; background: radial-gradient(circle at 75% 20%, #28628a, transparent 35%), linear-gradient(135deg, #071a32, #174d70); }
         .ns-live-featured-course-art svg { font-size: 2.5rem; color: #e7b45e; }
         .ns-live-featured-course-art span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-        .ns-live-course-details-toggle { display: inline-flex; align-items: center; gap: 9px; margin-top: 5px; padding: 11px 15px; border: 0; border-radius: 9px; color: #fff; background: #1558c8; font: inherit; font-weight: 800; cursor: pointer; }
+        .ns-live-course-details-toggle { display: inline-flex; text-decoration: none; align-items: center; gap: 9px; margin-top: 5px; padding: 11px 15px; border: 0; border-radius: 9px; color: #fff; background: #1558c8; font: inherit; font-weight: 800; cursor: pointer; }
         .ns-live-course-details-toggle:hover { background: #0e438f; }
-        .ns-live-course-details { margin-top: 17px; padding: 17px; border: 1px solid #dce5ef; border-radius: 11px; background: #f8fbff; }
-        .ns-live-course-details h4 { margin: 0 0 10px; color: #10243e; font-size: 1rem; }
-        .ns-live-course-details ol { margin: 0; padding-left: 21px; color: #52647a; line-height: 1.7; }
-        .ns-live-course-details li + li { margin-top: 8px; }
         .ns-live-course-announcement { display: block; margin-top: 15px; padding: 11px 12px; border-radius: 9px; color: #73500f; background: #fff6df; font-size: .82rem; line-height: 1.5; font-weight: 700; }
         .ns-live-course-card { overflow: hidden; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgba(7, 24, 47, .07); }
         .ns-live-course-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
