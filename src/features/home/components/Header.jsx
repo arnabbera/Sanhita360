@@ -6,6 +6,7 @@ const menuItems = [
   { to: "/", label: "Home" },
   { id: "legal-study", label: "Legal Study", links: [
     { to: "/legal-study", label: "Law Courses" },
+    { to: "/live-online-classes", label: "Online Class" },
   ] },
   { id: "resources", label: "Free Resources", links: [
     { to: "/qa", label: "Q&A" },
