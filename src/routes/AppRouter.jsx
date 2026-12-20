@@ -97,6 +97,7 @@ import MortgagedPropertyFraudPage from "../features/public/legal/pages/Mortgaged
 import TechStartupCompliancePage from "../features/public/legal/pages/TechStartupCompliancePage";
 import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Section200CrpcSection223BnssPage";
 import PoliceRefuseFIRPage from "../features/public/legal/pages/PoliceRefuseFIRPage";
+import FrozenBankAccountPage from "../features/public/legal/pages/FrozenBankAccountPage";
 
 // =========================================================
 // PUBLIC LAW NOTES
@@ -275,6 +276,7 @@ export default function AppRouter() {
       <Route path="/legal-remedies/west-bengal-tenant-eviction-section-6" element={<WestBengalTenantEvictionPage />} />
       <Route path="/legal-remedies/section-156-3-crpc-section-175-3-bnss" element={<Section175BnssPage />} />
       <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
+      <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
 
       {/* =====================================================
           PUBLIC SEO COURSE PAGES
