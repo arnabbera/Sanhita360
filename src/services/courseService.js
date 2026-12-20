@@ -162,6 +162,30 @@ export const getPublishedCourses = async (options = {}) => {
     });
   }
 
+  // Force the uploaded Human Rights thumbnail into catalogue data as well.
+  // Firestore course records can override bundled course metadata in mergeCourses().
+  const humanRightsThumbnail = "/images/courses/Human-Rights-Law.jpeg";
+  courses = courses.map((course) =>
+    course.slug === "human-rights-law-and-practice"
+      ? {
+          ...course,
+          thumbnailUrl: humanRightsThumbnail,
+          desktopImageUrl: humanRightsThumbnail,
+          imageUrl: humanRightsThumbnail,
+          media: {
+            ...(course.media || {}),
+            thumbnailUrl: humanRightsThumbnail,
+            desktopImageUrl: humanRightsThumbnail,
+            imageUrl: humanRightsThumbnail,
+          },
+          seo: {
+            ...(course.seo || {}),
+            ogImageUrl: humanRightsThumbnail,
+          },
+        }
+      : course,
+  );
+
   return courses
     .filter((course) => course.slug !== "law-of-torts")
     .filter((course) => course.status === "published" && course.deleted !== true)
