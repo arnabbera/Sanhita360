@@ -157,55 +157,7 @@ export default function LiveOnlineClassesPage() {
               {!loading && <span>{courses.length} courses</span>}
             </div>
 
-            <div className="ns-live-course-grid ns-live-featured-course-grid">
-              <article className="ns-live-course-card ns-live-featured-course">
-                <div className="ns-live-featured-course-art" role="img" aria-label="Consumer case drafting and filing course">
-                  <FaBookOpen />
-                  <span>Practical Legal Training</span>
-                </div>
-                <div className="ns-live-course-body">
-                  <span className="ns-live-request-badge"><FaVideo /> Online Class</span>
-                  <h3>How to Draft and File a Consumer Case</h3>
-                  <p>
-                    A practical learning session covering the preparation of a consumer complaint
-                    and the process of filing a case before the appropriate Consumer Commission.
-                  </p>
-                  <div className="ns-live-course-meta">
-                    <span><FaBookOpen /> Drafting practice</span>
-                    <span><FaComments /> Filing procedure</span>
-                  </div>
-                  <span className="ns-live-course-announcement">
-                    Class schedule and joining details will be announced on Sanhita360.
-                  </span>
-                </div>
-              </article>
-            </div>
 
-            {loading ? (
-              <p className="ns-live-status">Loading courses...</p>
-            ) : courses.length > 0 ? (
-              <div className="ns-live-course-grid">
-                {courses.map((course) => {
-                  const image = getCourseImage(course);
-                  const slug = course.slug || course.id;
-                  return (
-                    <article className="ns-live-course-card" key={course.id}>
-                      {image && <img src={image} alt={`${course.title} live online classes`} />}
-                      <div className="ns-live-course-body">
-                        <span className="ns-live-request-badge"><FaVideo /> Online Learning</span>
-                        <h3>{course.title}</h3>
-                        <p>{course.shortDescription || course.description}</p>
-                        <div className="ns-live-course-meta">
-                          <span><FaClock /> Weekend classes</span>
-                          <span><FaComments /> Interactive Q&amp;A</span>
-                        </div>
-                        <Link to={`/courses/${slug}`}>View Course &amp; Enroll <FaArrowRight /></Link>
-                      </div>
-                    </article>
-                  );
-                })}
-              </div>
-            ) : null}
           </div>
         </section>
       </main>
