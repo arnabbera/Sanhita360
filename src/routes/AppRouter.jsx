@@ -98,6 +98,7 @@ import TechStartupCompliancePage from "../features/public/legal/pages/TechStartu
 import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Section200CrpcSection223BnssPage";
 import PoliceRefuseFIRPage from "../features/public/legal/pages/PoliceRefuseFIRPage";
 import FrozenBankAccountPage from "../features/public/legal/pages/FrozenBankAccountPage";
+import LegalRemediesIndexPage from "../features/public/legal/pages/LegalRemediesIndexPage";
 
 // =========================================================
 // PUBLIC LAW NOTES
