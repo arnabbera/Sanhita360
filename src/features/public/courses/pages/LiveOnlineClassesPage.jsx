@@ -205,7 +205,7 @@ export default function LiveOnlineClassesPage() {
                   );
                 })}
               </div>
-            )}
+            ) : null}
           </div>
         </section>
       </main>
