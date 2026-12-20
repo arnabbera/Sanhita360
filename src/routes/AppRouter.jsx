@@ -20,6 +20,7 @@ import GwaliorMemoryCardWarrantyCaseStudyPage from "../features/public/caseStudi
 import DevchandDedhiaGiftDeedCaseStudyPage from "../features/public/caseStudies/DevchandDedhiaGiftDeedCaseStudyPage";
 import HyderabadAmazonDelayedRefundCaseStudyPage from "../features/public/caseStudies/HyderabadAmazonDelayedRefundCaseStudyPage";
 import KolkataDelayedFlatPossessionCaseStudyPage from "../features/public/caseStudies/KolkataDelayedFlatPossessionCaseStudyPage";
+import WestBengalBungalowNoConstructionCaseStudyPage from "../features/public/caseStudies/WestBengalBungalowNoConstructionCaseStudyPage";
 import RohtakCourierDelayedCanadaShipmentCaseStudyPage from "../features/public/caseStudies/RohtakCourierDelayedCanadaShipmentCaseStudyPage";
 import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorOlaElectricBatteryWarrantyCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
@@ -215,6 +216,7 @@ export default function AppRouter() {
       <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-months" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
       <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-month" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
       <Route path="/case-studies/kolkata-builder-delayed-flat-possession-refund" element={<KolkataDelayedFlatPossessionCaseStudyPage />} />
+      <Route path="/case-studies/west-bengal-bungalow-no-construction-refund" element={<WestBengalBungalowNoConstructionCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />
