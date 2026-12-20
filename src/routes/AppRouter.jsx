@@ -26,6 +26,7 @@ import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/c
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
+import BailApplicationAfterFIRPage from "../features/public/legal/pages/BailApplicationAfterFIRPage";
 import TortsFreeChapter from "../features/student/learning/pages/TortsFreeChapter";
 import { CriminalLawFreeLesson } from "../features/public/courses/components/CriminalLawEnrollment";
 import { useEffect } from "react";
@@ -273,6 +274,7 @@ export default function AppRouter() {
       <Route path="/legal-remedies/verify-property-title-avoid-fraud-before-buying-home" element={<PropertyTitleVerificationPage />} />
       <Route path="/legal-remedies/west-bengal-tenant-eviction-section-6" element={<WestBengalTenantEvictionPage />} />
       <Route path="/legal-remedies/section-156-3-crpc-section-175-3-bnss" element={<Section175BnssPage />} />
+      <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
 
       {/* =====================================================
           PUBLIC SEO COURSE PAGES
