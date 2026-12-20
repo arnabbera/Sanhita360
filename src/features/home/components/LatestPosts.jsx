@@ -718,6 +718,13 @@ const LatestPosts = () => {
             </div>
           )}
 
+        <section id="case-studies" className="ns-post-group">
+          <div className="ns-post-group-heading">
+            <h3>Case Studies</h3>
+            <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
+            <Link to="/case-studies" className="ns-posts-view-all">View All Case Studies <FaArrowRight /></Link>
+          </div>
+        </section>
       </div>
 
       <style>
