@@ -152,6 +152,23 @@ const PostCard = ({ post }) => {
   );
 };
 
+const WestBengalBungalowNoConstructionCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/west-bengal-bungalow-no-construction-refund" className="ns-post-image-link" aria-label="Read West Bengal bungalow non-construction case study">
+      <div className="ns-post-placeholder" role="img" aria-label="Unfinished bungalow construction and homebuyer refund dispute"><FaGavel /></div>
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />20 Dec 2026</span></div>
+      <h3><Link to="/case-studies/west-bengal-bungalow-no-construction-refund">No Bungalow After Four Years: Bengal Consumer Commission Orders ₹5.20 Lakh Refund with 9% Interest</Link></h3>
+      <p>A couple paid ₹5.20 lakh towards a ₹26 lakh bungalow, but construction had not begun even after four years. The reported order directs refund with 9% interest, ₹50,000 compensation and ₹10,000 costs.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/west-bengal-bungalow-no-construction-refund" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("No Bungalow After Four Years: Bengal Consumer Commission Orders Refund with 9% Interest — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/west-bengal-bungalow-no-construction-refund")}`} target="_blank" rel="noopener noreferrer" aria-label="Share West Bengal bungalow refund case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 const KolkataDelayedFlatPossessionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/kolkata-builder-delayed-flat-possession-refund" className="ns-post-image-link" aria-label="Read Kolkata delayed flat possession case study">
@@ -707,6 +724,7 @@ const LatestPosts = () => {
               <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
             </div>
             <div className="ns-post-grid">
+              <WestBengalBungalowNoConstructionCaseStudyCard />
               <KolkataDelayedFlatPossessionCaseStudyCard />
               <GwaliorOlaElectricBatteryWarrantyCaseStudyCard />
               <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
