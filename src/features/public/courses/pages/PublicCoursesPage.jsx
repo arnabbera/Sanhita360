@@ -416,7 +416,7 @@ export default function PublicCoursesPage() {
                 </span>
 
                 <h2>
-                  Explore Law Subjects
+                  Explore Law Courses
                 </h2>
               </div>
 
