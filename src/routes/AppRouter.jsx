@@ -99,6 +99,7 @@ import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Sec
 import PoliceRefuseFIRPage from "../features/public/legal/pages/PoliceRefuseFIRPage";
 import FrozenBankAccountPage from "../features/public/legal/pages/FrozenBankAccountPage";
 import LegalRemediesIndexPage from "../features/public/legal/pages/LegalRemediesIndexPage";
+import { CaseStudiesIndexPage } from "../features/home/components/LatestPosts";
 
 // =========================================================
 // PUBLIC LAW NOTES
@@ -196,6 +197,7 @@ export default function AppRouter() {
 
       <Route path="/search-my-cases" element={<SearchMyCasesPage />} />
       <Route path="/qa" element={<QAPage />} />
+      <Route path="/case-studies" element={<CaseStudiesIndexPage />} />
       <Route path="/qa/:slug" element={<QAPage />} />
       <Route path="/case-studies/royal-enfield-interceptor-650-leh-breakdown" element={<RoyalEnfieldCaseStudyPage />} />
       <Route path="/case-studies/rohtak-courier-delayed-canada-shipment-58400" element={<RohtakCourierDelayedCanadaShipmentCaseStudyPage />} />
