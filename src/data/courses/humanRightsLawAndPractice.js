@@ -14,6 +14,10 @@ export const humanRightsLawAndPracticeCourse = createCourseModel({
   description:
     "A structured eight-unit course covering human-rights theories, the International Bill of Human Rights, protection against inhuman wrongs, Indian constitutional remedies, the rights of women, children, persons with disabilities and indigenous peoples, and the Protection of Human Rights Act, 1993.",
   duration: "Self-paced",
+  imageUrl: "/images/courses/Human-Rights-Law.jpeg",
+  thumbnailUrl: "/images/courses/Human-Rights-Law.jpeg",
+  desktopImageUrl: "/images/courses/Human-Rights-Law.jpeg",
+  mobileImageUrl: "/images/courses/Human-Rights-Law.jpeg",
   courseType: "subject-course",
   accessType: "paid-enrollment",
   certificationAvailable: true,
@@ -37,6 +41,7 @@ export const humanRightsLawAndPracticeCourse = createCourseModel({
       "LLB human rights law course",
     ],
     canonicalUrl: "/courses/human-rights-law-and-practice",
+    ogImageUrl: "/images/courses/Human-Rights-Law.jpeg",
     robots: { index: false, follow: false },
     sitemap: { include: false },
   },
