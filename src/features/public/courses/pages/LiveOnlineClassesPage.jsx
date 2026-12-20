@@ -157,9 +157,33 @@ export default function LiveOnlineClassesPage() {
               {!loading && <span>{courses.length} courses</span>}
             </div>
 
+            <div className="ns-live-course-grid ns-live-featured-course-grid">
+              <article className="ns-live-course-card ns-live-featured-course">
+                <div className="ns-live-featured-course-art" role="img" aria-label="Consumer case drafting and filing course">
+                  <FaBookOpen />
+                  <span>Practical Legal Training</span>
+                </div>
+                <div className="ns-live-course-body">
+                  <span className="ns-live-request-badge"><FaVideo /> Online Class</span>
+                  <h3>How to Draft and File a Consumer Case</h3>
+                  <p>
+                    A practical learning session covering the preparation of a consumer complaint
+                    and the process of filing a case before the appropriate Consumer Commission.
+                  </p>
+                  <div className="ns-live-course-meta">
+                    <span><FaBookOpen /> Drafting practice</span>
+                    <span><FaComments /> Filing procedure</span>
+                  </div>
+                  <span className="ns-live-course-announcement">
+                    Class schedule and joining details will be announced on Sanhita360.
+                  </span>
+                </div>
+              </article>
+            </div>
+
             {loading ? (
               <p className="ns-live-status">Loading courses...</p>
-            ) : (
+            ) : courses.length > 0 ? (
               <div className="ns-live-course-grid">
                 {courses.map((course) => {
                   const image = getCourseImage(course);
@@ -249,6 +273,11 @@ export default function LiveOnlineClassesPage() {
         .ns-live-section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 28px; }
         .ns-live-section-heading > span { color: #65758b; font-weight: 700; }
         .ns-live-course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .ns-live-featured-course-grid { grid-template-columns: minmax(280px, 390px); margin-bottom: 26px; }
+        .ns-live-featured-course-art { min-height: 155px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; color: #fff; background: radial-gradient(circle at 75% 20%, #28628a, transparent 35%), linear-gradient(135deg, #071a32, #174d70); }
+        .ns-live-featured-course-art svg { font-size: 2.5rem; color: #e7b45e; }
+        .ns-live-featured-course-art span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+        .ns-live-course-announcement { display: block; margin-top: 15px; padding: 11px 12px; border-radius: 9px; color: #73500f; background: #fff6df; font-size: .82rem; line-height: 1.5; font-weight: 700; }
         .ns-live-course-card { overflow: hidden; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgba(7, 24, 47, .07); }
         .ns-live-course-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
         .ns-live-course-body { padding: 21px; }
