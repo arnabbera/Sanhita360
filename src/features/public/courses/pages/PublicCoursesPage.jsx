@@ -89,7 +89,7 @@ const createStructuredData = (
     "ItemList",
 
   name:
-    "Law Subjects and Study Materials",
+    "Legal Study and Study Materials",
 
   description:
     "Explore LL.B subjects, law notes, legal study materials and subject-wise learning resources from Sanhita360.",
@@ -306,7 +306,7 @@ export default function PublicCoursesPage() {
   return (
     <>
       <SEO
-        title="Law Subjects for LL.B Students & Study Materials"
+        title="Legal Study for LL.B Students & Study Materials"
         description="Explore core law subjects for LL.B students in India, with chapter-wise lessons, law notes, case references and mock tests. Start with free introductory lessons."
         canonical="/law-courses"
         image="/certificate-courses-hero.jpg"
@@ -339,7 +339,7 @@ export default function PublicCoursesPage() {
               </span>
 
               <h1>
-                Explore Law Subjects for Your LL.B Journey
+                Legal Study for Your LL.B Journey
               </h1>
 
               <p>
@@ -390,7 +390,7 @@ export default function PublicCoursesPage() {
 
             <h2>
               Learn Law Through Structured
-              Courses
+              Study
             </h2>
 
             <p>
