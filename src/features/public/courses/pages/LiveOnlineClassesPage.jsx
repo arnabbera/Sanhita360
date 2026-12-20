@@ -24,7 +24,7 @@ const LIVE_CLASSES_URL =
   "https://www.sanhita360.com/share/live-online-classes-card-v3";
 
 const SHARE_MESSAGE =
-  "Explore chapter-wise Live Online Law Classes from Sanhita360.";
+  "Join Sanhita360 regular online law classes, generally organised almost every weekend.";
 
 const getCourseImage = (course) =>
   course?.thumbnailUrl ||
@@ -72,7 +72,7 @@ export default function LiveOnlineClassesPage() {
     <>
       <SEO
         title="Live Online Law Classes | Sanhita360"
-        description="Request chapter-wise live online law classes with approximately eight interactive 45-minute sessions for your enrolled Sanhita360 course."
+        description="Join Sanhita360 regular online law classes, generally organised almost every weekend, for guided learning and discussion of legal subjects."
         canonical="/live-online-classes"
         image="/live-online-classes-og.jpg"
         keywords={[
@@ -91,17 +91,15 @@ export default function LiveOnlineClassesPage() {
           <div className="ns-live-container">
             <div className="ns-live-hero-copy">
               <span className="ns-live-eyebrow"><FaVideo /> Sanhita360 Legal Learning</span>
-              <h1>Live Online Classes</h1>
+              <h1>Regular Weekend Online Law Classes</h1>
               <p>
-                Get chapter-wise interactive guidance for any enrolled legal-studies course.
-                Live classes are arranged on request to help you understand difficult topics and
-                discuss your questions directly during class.
+                Sanhita360 organises regular online legal classes, generally almost every weekend. These sessions are part of our ongoing learning routine and are designed to help learners study important legal subjects, understand legal concepts and participate in guided discussions.
               </p>
               <div className="ns-live-hero-points">
-                <span><FaCheckCircle /> Approximately 8 classes</span>
-                <span><FaCheckCircle /> 45 minutes per class</span>
-                <span><FaCheckCircle /> One class for each chapter</span>
-                <span><FaCheckCircle /> Ask questions live</span>
+                <span><FaCheckCircle /> Regular weekend sessions</span>
+                <span><FaCheckCircle /> Ongoing legal learning</span>
+                <span><FaCheckCircle /> Subject-focused discussions</span>
+                <span><FaCheckCircle /> Interactive question and answer</span>
               </div>
 
               <div className="ns-live-share" aria-label="Share Live Online Classes">
@@ -125,29 +123,27 @@ export default function LiveOnlineClassesPage() {
 
         <section className="ns-live-how">
           <div className="ns-live-container">
-            <span className="ns-live-label">How It Works</span>
-            <h2>Personal Guidance Alongside Your Course</h2>
+            <span className="ns-live-label">Our Regular Class Schedule</span>
+            <h2>Learn Law With Us Almost Every Weekend</h2>
             <p className="ns-live-lead">
-              First enroll in the course you wish to study. If you need teacher-led support,
-              choose the Premium Live Plan or upgrade your existing enrollment. The live batch
-              and class schedule are then arranged on request.
+              Online legal classes are a regular part of Sanhita360’s learning activities. We generally organise a class almost every weekend. The subject, session details and joining instructions are communicated to learners ahead of each class. The exact day and time may vary depending on the weekly schedule.
             </p>
 
             <div className="ns-live-feature-grid">
-              <article><FaBookOpen /><h3>Chapter-wise Classes</h3><p>Each session follows the chapter sequence of your selected course.</p></article>
-              <article><FaClock /><h3>Focused 45-Minute Sessions</h3><p>Approximately eight focused classes, normally one for every chapter.</p></article>
-              <article><FaComments /><h3>Ask Your Questions</h3><p>Raise doubts and clarify legal concepts directly with the instructor during class.</p></article>
-              <article><FaLaptop /><h3>Attend Online</h3><p>Join through the protected Google Meet link shown in your student portal.</p></article>
+              <article><FaBookOpen /><h3>Regular Legal Learning</h3><p>Join our ongoing legal learning sessions organised almost every weekend.</p></article>
+              <article><FaClock /><h3>Weekend Schedule</h3><p>Classes are generally planned for weekends. The exact schedule is shared before each session.</p></article>
+              <article><FaComments /><h3>Interactive Discussion</h3><p>Discuss legal principles, ask questions and clarify doubts during the class.</p></article>
+              <article><FaLaptop /><h3>Attend Online</h3><p>Participate remotely using the online joining details shared for the scheduled class.</p></article>
             </div>
 
             <div className="ns-live-plan-note">
               <FaLock />
               <div>
-                <h3>Enrollment and Access</h3>
+                <h3>Class Updates and Joining Details</h3>
                 <p>
-                  Course enrollment is required. Live-class access is available for an additional
-                  ₹499, or together with course enrollment for ₹598 during the first 100 course checkout reservations and ₹798 afterward. Final price is confirmed at checkout.
-                  Meeting links are visible only to students with verified live-class access.
+                  Since these are regular weekend learning sessions, please check the Sanhita360
+                  website and official class announcements for the latest topic, date and time.
+                  Joining instructions are shared with registered participants before the class.
                 </p>
               </div>
             </div>
@@ -157,7 +153,7 @@ export default function LiveOnlineClassesPage() {
         <section className="ns-live-courses">
           <div className="ns-live-container">
             <div className="ns-live-section-heading">
-              <div><span className="ns-live-label">Available on Request</span><h2>Choose Your Course</h2></div>
+              <div><span className="ns-live-label">Explore the Subjects</span><h2>Explore Law Courses</h2></div>
               {!loading && <span>{courses.length} courses</span>}
             </div>
 
@@ -172,11 +168,11 @@ export default function LiveOnlineClassesPage() {
                     <article className="ns-live-course-card" key={course.id}>
                       {image && <img src={image} alt={`${course.title} live online classes`} />}
                       <div className="ns-live-course-body">
-                        <span className="ns-live-request-badge"><FaVideo /> Available on Request</span>
+                        <span className="ns-live-request-badge"><FaVideo /> Online Learning</span>
                         <h3>{course.title}</h3>
                         <p>{course.shortDescription || course.description}</p>
                         <div className="ns-live-course-meta">
-                          <span><FaClock /> Approx. 8 × 45 min</span>
+                          <span><FaClock /> Weekend classes</span>
                           <span><FaComments /> Interactive Q&amp;A</span>
                         </div>
                         <Link to={`/courses/${slug}`}>View Course &amp; Enroll <FaArrowRight /></Link>
