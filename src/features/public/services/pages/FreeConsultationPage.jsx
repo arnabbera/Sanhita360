@@ -18,6 +18,7 @@ export default function FreeConsultationPage() {
         <nav aria-label="Breadcrumb"><Link to="/">Home</Link><span>/</span><span>Legal Services</span><span>/</span><span>Free Consultation</span></nav>
         <p className="eyebrow">Sanhita360 · Initial Legal Guidance</p>
         <h1>Free Initial Legal Consultation</h1>
+        <img className="ns-free-consultation-image" src="/images/consultataion/consultation.png" alt="Sanhita360 free legal consultation meeting" loading="eager" />
         <p>If you are facing a legal challenge and looking for support, get in touch with Sanhita360. We will first understand your situation and then explain the possible legal remedies and practical next steps that may be appropriate for your matter.</p>
         <a className="ns-free-consultation-hero-cta" href={contactUrl} target="_blank" rel="noopener noreferrer"><FaWhatsapp /> Request a Free Consultation <FaArrowRight /></a>
       </div></section>
@@ -45,6 +46,7 @@ export default function FreeConsultationPage() {
     </main>
     <Footer />
     <style>{`
+      .ns-free-consultation-image{display:block;width:100%;max-width:960px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:22px 0 8px;box-shadow:0 14px 36px rgba(15,23,42,.16)}
       .ns-free-consultation-page .ns-free-consultation-hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:14px 19px;border-radius:10px;background:#16a34a;color:#fff;text-decoration:none;font-weight:800}
       .ns-free-consultation-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
       .ns-free-consultation-grid aside{position:sticky;top:100px}

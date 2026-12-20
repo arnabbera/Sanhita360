@@ -4,7 +4,7 @@ import Header from "../../home/components/Header";
 import Footer from "../../home/components/Footer";
 import SEO from "../../../shared/seo/SEO";
 
-const thumbnail = "https://static.toiimg.com/thumb/msid-136613153%2Cimgsize-1602519%2Cwidth-400%2Cheight-225%2Cresizemode-75/haryana-mans-10kg-laddus-reach-canada-after-28-days-courier-firm-ordered-to-pay-rs-58400-ai-image.jpg";
+const thumbnail = "/images/case-study/10KG%20desi%20ghee%20laddus%20reach%20canada.png";
 
 const sources = [
   { name: "The Times of India — 10 December 2026", url: "https://timesofindia.indiatimes.com/city/gurgaon/haryana-mans-10kg-desi-ghee-laddus-reach-canada-after-28-days-instead-of-promised-10-12-consumer-commission-orders-courier-firm-to-pay-rs-58400-with-9-interest/articleshow/136613025.cms", note: "Detailed report by Bagish Jha covering the shipment, evidence, ex parte proceedings, Commission's observations and monetary directions." },
@@ -25,7 +25,7 @@ export default function RohtakCourierDelayedCanadaShipmentCaseStudyPage() {
         <Link className="pnb-back" to="/#case-studies"><FaArrowLeft /> Back to Case Studies</Link>
         <div className="pnb-kicker"><FaGavel /> Consumer Protection · Courier Services · Deficiency in Service</div>
         <h1>10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Rohtak Consumer Commission Orders Courier Firm to Pay ₹58,400</h1>
-        <img className="pnb-case-thumbnail" src={thumbnail} alt="Illustrative image of desi ghee laddus sent to Canada in a delayed courier shipment; image credited to Times of India" loading="eager" />
+        <img className="pnb-case-thumbnail" src={thumbnail} alt="10 kg desi ghee laddus sent to Canada in a delayed courier shipment" loading="eager" />
         <p className="pnb-lead">A 21 kg parcel containing 10 kg of desi ghee laddus and winter clothes was delivered in Canada 28 days after dispatch, despite an assurance of delivery within 10–12 days. The District Consumer Disputes Redressal Commission, Rohtak, reportedly held the courier company liable for deficiency in service and directed payment of ₹58,400, with 9% annual interest on ₹48,400.</p>
         <div className="pnb-facts">
           <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Rohtak, Haryana</span>

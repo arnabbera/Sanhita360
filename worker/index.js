@@ -41,6 +41,11 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/case-studies/kolkata-builder-delayed-flat-possession-refund": {
+    title: "Kolkata Builder Ordered to Refund Homebuyers After Flat Construction Delay | Sanhita360",
+    description: "Kolkata consumer commission orders refund of ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs after delayed flat possession.",
+  },
+
   "/case-studies/gwalior-ola-electric-scooter-battery-warranty": {
     title: "Ola Electric Scooter Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360",
     description: "Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay.",
@@ -51,18 +56,24 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/rohtak-courier-delayed-canada-shipment-58400": {
     title: "10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400 | Sanhita360",
     description: "Rohtak District Consumer Commission reportedly directs Brand House to pay ₹58,400 after a Canada-bound parcel arrived in 28 days instead of the promised 10–12 days. 9% interest applies to ₹48,400.",
-    image: "https://static.toiimg.com/thumb/msid-136613153%2Cimgsize-1602519%2Cwidth-400%2Cheight-225%2Cresizemode-75/haryana-mans-10kg-laddus-reach-canada-after-28-days-courier-firm-ordered-to-pay-rs-58400-ai-image.jpg",
+    image: "/images/case-study/10KG%20desi%20ghee%20laddus%20reach%20canada.png?v=20261218",
     imageWidth: 1200,
     imageHeight: 675,
   },
   "/case-studies/hyderabad-amazon-delayed-refund-nine-months": {
     title: "Amazon Refund Takes Nine Months: Hyderabad Consumer Commission Awards ₹5,000 | Sanhita360",
     description: "Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 and awarded ₹3,000 compensation plus ₹2,000 litigation costs.",
-    image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261216",
+    image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218",
     imageWidth: 1200,
     imageHeight: 675,
   },
-
+  "/case-studies/hyderabad-amazon-delayed-refund-nine-month": {
+    title: "Amazon Refund Takes Nine Months: Hyderabad Consumer Commission Awards ₹5,000 | Sanhita360",
+    description: "Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 and awarded ₹3,000 compensation plus ₹2,000 litigation costs.",
+    image: "/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/devchand-dedhia-father-gift-deed-revoked": {
     title: "Bombay High Court Revokes Gift Deed After Son Fails to Honour Father's Lifetime Residence | Sanhita360",
     description: "Devchand Korshi Dedhia v. Shiban Devchand Dedhia: Bombay High Court revokes a gift deed under Section 23 of the Senior Citizens Act and orders return of the Malad flat.",
@@ -1835,7 +1846,7 @@ export default {
       return rewriteCourseSocialMetadata(assetResponse, {
         title: "Consumer Protection & Consumer Dispute Legal Services | Sanhita360",
         description: "Legal guidance for defective goods, online shopping disputes, denied refunds, deficiency in services, unfair trade practices and consumer complaints under the Consumer Protection Act, 2019.",
-        image: `${url.origin}/images/Legal-services/consumer-protection.png`,
+        image: `${url.origin}/images/Legal-services/consumer-protection.png?v=20261218`,
         imageWidth: 1200,
         imageHeight: 675,
       }, canonicalUrl, socialUrl);

@@ -15,7 +15,7 @@ const sources = [
 
 export default function HyderabadAmazonDelayedRefundCaseStudyPage(){
  return <>
-  <SEO title="Hyderabad Consumer Commission: Amazon Ordered to Pay for 9-Month Refund Delay | Sanhita360" description="A Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 for a cancelled sofa-cum-bed order and awarded ₹3,000 compensation plus ₹2,000 litigation costs."/>
+  <SEO title="Hyderabad Consumer Commission: Amazon Ordered to Pay for 9-Month Refund Delay | Sanhita360" description="A Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 for a cancelled sofa-cum-bed order and awarded ₹3,000 compensation plus ₹2,000 litigation costs." image="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218" />
   <Header/>
   <main className="pnb-case">
    <header className="pnb-hero"><div className="pnb-wrap">

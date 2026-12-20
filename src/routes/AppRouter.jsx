@@ -19,11 +19,14 @@ import SeniorCitizenGiftDeedMaintenanceCaseStudyPage from "../features/public/ca
 import GwaliorMemoryCardWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorMemoryCardWarrantyCaseStudyPage";
 import DevchandDedhiaGiftDeedCaseStudyPage from "../features/public/caseStudies/DevchandDedhiaGiftDeedCaseStudyPage";
 import HyderabadAmazonDelayedRefundCaseStudyPage from "../features/public/caseStudies/HyderabadAmazonDelayedRefundCaseStudyPage";
+import KolkataDelayedFlatPossessionCaseStudyPage from "../features/public/caseStudies/KolkataDelayedFlatPossessionCaseStudyPage";
+import WestBengalBungalowNoConstructionCaseStudyPage from "../features/public/caseStudies/WestBengalBungalowNoConstructionCaseStudyPage";
 import RohtakCourierDelayedCanadaShipmentCaseStudyPage from "../features/public/caseStudies/RohtakCourierDelayedCanadaShipmentCaseStudyPage";
 import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/caseStudies/GwaliorOlaElectricBatteryWarrantyCaseStudyPage";
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
+import BailApplicationAfterFIRPage from "../features/public/legal/pages/BailApplicationAfterFIRPage";
 import TortsFreeChapter from "../features/student/learning/pages/TortsFreeChapter";
 import { CriminalLawFreeLesson } from "../features/public/courses/components/CriminalLawEnrollment";
 import { useEffect } from "react";
@@ -94,6 +97,8 @@ import MortgagedPropertyFraudPage from "../features/public/legal/pages/Mortgaged
 import TechStartupCompliancePage from "../features/public/legal/pages/TechStartupCompliancePage";
 import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Section200CrpcSection223BnssPage";
 import PoliceRefuseFIRPage from "../features/public/legal/pages/PoliceRefuseFIRPage";
+import FrozenBankAccountPage from "../features/public/legal/pages/FrozenBankAccountPage";
+import LegalRemediesIndexPage from "../features/public/legal/pages/LegalRemediesIndexPage";
 
 // =========================================================
 // PUBLIC LAW NOTES
@@ -212,6 +217,9 @@ export default function AppRouter() {
       <Route path="/case-studies/gwalior-memory-card-five-year-warranty" element={<GwaliorMemoryCardWarrantyCaseStudyPage />} />
       <Route path="/case-studies/devchand-dedhia-father-gift-deed-revoked" element={<DevchandDedhiaGiftDeedCaseStudyPage />} />
       <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-months" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
+      <Route path="/case-studies/hyderabad-amazon-delayed-refund-nine-month" element={<HyderabadAmazonDelayedRefundCaseStudyPage />} />
+      <Route path="/case-studies/kolkata-builder-delayed-flat-possession-refund" element={<KolkataDelayedFlatPossessionCaseStudyPage />} />
+      <Route path="/case-studies/west-bengal-bungalow-no-construction-refund" element={<WestBengalBungalowNoConstructionCaseStudyPage />} />
       <Route path="/about/founder" element={<FounderPage />} />
 
       <Route path="/recognition" element={<RecognitionPage />} />
@@ -268,6 +276,8 @@ export default function AppRouter() {
       <Route path="/legal-remedies/verify-property-title-avoid-fraud-before-buying-home" element={<PropertyTitleVerificationPage />} />
       <Route path="/legal-remedies/west-bengal-tenant-eviction-section-6" element={<WestBengalTenantEvictionPage />} />
       <Route path="/legal-remedies/section-156-3-crpc-section-175-3-bnss" element={<Section175BnssPage />} />
+      <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
+      <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
 
       {/* =====================================================
           PUBLIC SEO COURSE PAGES
