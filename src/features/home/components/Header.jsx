@@ -4,7 +4,9 @@ import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 
 const menuItems = [
   { to: "/", label: "Home" },
-  { to: "/legal-study", label: "Legal Study" },
+  { id: "legal-study", label: "Legal Study", links: [
+    { to: "/legal-study", label: "Law Courses" },
+  ] },
   { id: "resources", label: "Free Resources", links: [
     { to: "/qa", label: "Q&A" },
     { to: "/#legal-article", label: "Legal Article" },
