@@ -82,6 +82,7 @@ import PublicCourseDetailsPage from "../features/public/courses/pages/PublicCour
 import GuestCheckoutPage from "../features/public/courses/pages/GuestCheckoutPage";
 import ClaimPurchasePage from "../features/public/courses/pages/ClaimPurchasePage";
 import LiveOnlineClassesPage from "../features/public/courses/pages/LiveOnlineClassesPage";
+import ConsumerCaseDraftingClassPage from "../features/public/courses/pages/ConsumerCaseDraftingClassPage";
 
 import PropertyRegistrationPage from "../features/public/services/pages/PropertyRegistrationPage";
 import FreeConsultationPage from "../features/public/services/pages/FreeConsultationPage";
@@ -303,6 +304,8 @@ export default function AppRouter() {
         path="/live-online-classes"
         element={<LiveOnlineClassesPage />}
       />
+
+      <Route path="/online-classes/draft-and-file-consumer-case" element={<ConsumerCaseDraftingClassPage />} />
 
       <Route
         path="/share/live-online-classes-card-v3"
