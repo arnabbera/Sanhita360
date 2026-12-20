@@ -1,8 +1,8 @@
 import { FaArrowLeft, FaBookOpen, FaGavel, FaShieldAlt } from "react-icons/fa";
 import { Link } from "react-router-dom";
-import Header from "../../home/components/Header";
-import Footer from "../../home/components/Footer";
-import SEO from "../../../shared/seo/SEO";
+import Header from "../../../home/components/Header";
+import Footer from "../../../home/components/Footer";
+import SEO from "../../../../shared/seo/SEO";
 
 const sections = [
   ["BNSS Section 173", "Information in cognizable cases — statutory provision for recording information relating to a cognizable offence."],
