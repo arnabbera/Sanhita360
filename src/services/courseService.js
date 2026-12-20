@@ -205,6 +205,31 @@ export const getCourseBySlug = async (slug) => {
   let course =
     storedCourse || bundledCourses.find((item) => item.slug === resolvedSlug) || null;
 
+  // Use the course thumbnail already stored in public/images/courses.
+  const localThumbnailByCourse = {
+    "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+  };
+  const localThumbnail = localThumbnailByCourse[resolvedSlug];
+
+  if (course && localThumbnail) {
+    course = {
+      ...course,
+      thumbnailUrl: localThumbnail,
+      desktopImageUrl: localThumbnail,
+      imageUrl: localThumbnail,
+      media: {
+        ...(course.media || {}),
+        thumbnailUrl: localThumbnail,
+        desktopImageUrl: localThumbnail,
+        imageUrl: localThumbnail,
+      },
+      seo: {
+        ...(course.seo || {}),
+        ogImageUrl: localThumbnail,
+      },
+    };
+  }
+
   // Reuse the established thumbnails on related standalone course pages.
   const thumbnailSourceByCourse = {
     "constitutional-law": "indian-constitutional-law-i",
