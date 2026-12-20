@@ -157,6 +157,30 @@ export default function LiveOnlineClassesPage() {
               {!loading && <span>{courses.length} courses</span>}
             </div>
 
+            <div className="ns-live-course-grid ns-live-featured-course-grid">
+              <article className="ns-live-course-card">
+                <div className="ns-live-featured-course-art">
+                  <FaBookOpen />
+                  <span>Practical Legal Learning</span>
+                </div>
+                <div className="ns-live-course-body">
+                  <span className="ns-live-request-badge"><FaCheckCircle /> Online Class</span>
+                  <h3>How to Draft and File a Consumer Case</h3>
+                  <p>
+                    A practical learning session covering the preparation of a consumer
+                    complaint and the process of filing it before the appropriate Consumer
+                    Commission.
+                  </p>
+                  <div className="ns-live-course-meta">
+                    <span><FaBookOpen /> Drafting practice</span>
+                    <span><FaLaptop /> Filing procedure</span>
+                  </div>
+                  <span className="ns-live-course-announcement">
+                    Session date, time and joining details will be announced by Sanhita360.
+                  </span>
+                </div>
+              </article>
+            </div>
 
           </div>
         </section>
