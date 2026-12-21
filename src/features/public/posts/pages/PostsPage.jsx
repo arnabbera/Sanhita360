@@ -81,12 +81,38 @@ const formatDate = (
   }
 };
 
-const getPostImage = (
-  post,
-) =>
-  post?.media?.desktop?.url ||
-  post?.seo?.ogImageUrl ||
-  "";
+const FREEDOM_FIGHTER_THUMBNAILS = [
+  { terms: ["alipore-bomb-case", "alipore bomb"], image: "/images/freedom-fighters/alipore-bomb-case.jpg" },
+  { terms: ["bagha-jatin", "bagha jatin", "jatindranath"], image: "/images/freedom-fighters/bagha-jatin.jpg" },
+  { terms: ["benoy-badal-dinesh", "writers-building", "writers building"], image: "/images/freedom-fighters/benoy-badal-dinesh-writers-building.jpg" },
+  { terms: ["bina-das", "bina das"], image: "/images/freedom-fighters/bina-das-indian-freedom-fighter.jpg" },
+  { terms: ["kanailal-dutta", "kanailal dutta"], image: "/images/freedom-fighters/kanailal-dutta-Indian-Independence.jpg" },
+  { terms: ["masterda-surya-sen", "surya-sen", "surya sen", "masterda"], image: "/images/freedom-fighters/masterda-surya-sen.jpg" },
+  { terms: ["prafulla-chandra-chaki", "prafulla chaki"], image: "/images/freedom-fighters/prafulla-chandra-chaki-1908.jpg" },
+  { terms: ["ullaskar-dutta", "ullaskar dutta"], image: "/images/freedom-fighters/ullaskar-dutta.jpg" },
+  { terms: ["netaji", "subhas-chandra-bose", "subhas chandra bose"], image: "/images/freedom-fighters/netaji-subhas-chandra-bose.jpeg" },
+  { terms: ["matangini-hazra", "matangini hazra", "gandhi buri"], image: "/images/freedom-fighters/Matangini-Hazra.jpg" },
+  { terms: ["15-august", "15 august", "independence day"], image: "/images/freedom-fighters/15-August-1947.jpeg" },
+];
+
+const getPostImage = (post) => {
+  if (isFreedomFighterPost(post)) {
+    const identity = [
+      post?.slug,
+      post?.title,
+      post?.excerpt,
+      ...(Array.isArray(post?.tags) ? post.tags : []),
+    ].filter(Boolean).join(" ").toLowerCase();
+
+    const matched = FREEDOM_FIGHTER_THUMBNAILS.find(({ terms }) =>
+      terms.some((term) => identity.includes(term)),
+    );
+
+    return matched?.image || "/images/freedom-fighters/indian_freedom-fighters.jpeg";
+  }
+
+  return post?.media?.desktop?.url || post?.seo?.ogImageUrl || "";
+};
 
 // =========================================================
 // PAGE
