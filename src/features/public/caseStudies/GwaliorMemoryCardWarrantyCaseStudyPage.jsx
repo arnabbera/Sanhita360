@@ -22,7 +22,7 @@ export default function GwaliorMemoryCardWarrantyCaseStudyPage(){
     <Link className="pnb-back" to="/#case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="pnb-kicker"><FaGavel/> Consumer Protection · Defective Goods · Warranty</div>
     <h1>₹1,499 Memory Card Failed Despite Five-Year Warranty: Gwalior Consumer Commission Orders Replacement or Refund</h1>
-    <img className="pnb-case-thumbnail" src="/images/case-study/%E2%82%B91499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.png" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="eager"/>
+    <img className="pnb-case-thumbnail" src="/images/case-study/1499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.jpeg" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="eager"/>
     <p className="pnb-lead">A Gwalior consumer alleged that a 256GB memory card stopped reading and deleting data properly after limited use. After the company rejected his warranty replacement request and did not appear before the Commission, the consumer forum directed replacement or refund, along with compensation and litigation costs.</p>
     <div className="pnb-facts">
      <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Gwalior</span>
