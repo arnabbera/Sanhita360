@@ -87,6 +87,14 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Gwalior District Consumer Commission reportedly directs Consistent Infosystems to replace a defective 256GB memory card or refund ₹1,499, with ₹1,000 compensation and ₹1,000 litigation costs.",
   },
 
+  "/legal-remedies/bail-application-after-fir-bnss": {
+    title: "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023 | Sanhita360",
+    description: "Understand the statutory provisions on arrest and bail after an FIR under the Bharatiya Nagarik Suraksha Sanhita, 2023, including regular bail, anticipatory bail and default bail.",
+    image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+
   "/case-studies/karnataka-senior-citizen-gift-deed-cancellation": {
     title: "Karnataka High Court Upholds Cancellation of Gift Deeds: Pension Does Not Remove Duty to Maintain Mother | Sanhita360",
     description: "NC: 2026:KHC:66484 — Karnataka High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act after daughters failed to maintain their mother.",
@@ -789,7 +797,12 @@ const loadPostSocialMeta = async (env, slug) => {
   };
 };
 
+const DEFAULT_SOCIAL_IMAGE = "/images/sanhita360-about-thumbnail.webp";
+
 const rewriteCourseSocialMetadata = (response, metadata, canonicalUrl, socialUrl) => {
+  // Every page handled by this rewriter must have a crawlable image. Use the
+  // branded Sanhita360 share image only when a page-specific image is absent.
+  metadata = { ...metadata, image: metadata.image || DEFAULT_SOCIAL_IMAGE };
   const rewriter = new HTMLRewriter()
     .on("title", {
       element(element) {
@@ -2020,6 +2033,27 @@ export default {
       } catch (error) {
         console.error("Unable to prepare post social preview", error.message);
       }
+    }
+
+    // SPA pages otherwise return the generic index.html metadata to X and
+    // other crawlers. Provide a deterministic page title and a crawlable
+    // branded image for every remaining public HTML route.
+    if (assetResponse.headers.get("content-type")?.includes("text/html") &&
+        !/^\/(?:admin|student|login|register|auth)(?:\/|$)/.test(url.pathname)) {
+      const routeTitle = url.pathname.split("/").filter(Boolean)
+        .map((part) => decodeURIComponent(part).replace(/[-_]+/g, " "))
+        .map((part) => part.replace(/\b\w/g, (letter) => letter.toUpperCase()))
+        .join(" · ") || "Sanhita360";
+      const canonicalUrl = `${url.origin}${url.pathname}`;
+      return rewriteCourseSocialMetadata(
+        assetResponse,
+        {
+          title: `${routeTitle} | Sanhita360`,
+          description: "Explore legal awareness, Indian law resources, case studies and structured LL.B learning on Sanhita360.",
+        },
+        canonicalUrl,
+        url.searchParams.has("share") ? `${canonicalUrl}?share=${encodeURIComponent(url.searchParams.get("share"))}` : canonicalUrl,
+      );
     }
 
     return assetResponse;
