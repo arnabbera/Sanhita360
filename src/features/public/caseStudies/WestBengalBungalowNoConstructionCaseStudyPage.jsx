@@ -46,6 +46,7 @@ export default function WestBengalBungalowNoConstructionCaseStudyPage() {
         <div className="pnb-wrap">
           <Link className="pnb-back" to="/#case-studies"><FaArrowLeft /> Back to Case Studies</Link>
           <div className="pnb-kicker"><FaGavel /> Consumer Protection · Real Estate · Non-Construction</div>
+          <img className="pnb-case-thumbnail" src="/images/case-study/kolkata-bungalow-consumer-case.jpeg" alt="West Bengal bungalow consumer case study — builder failed to commence construction" />
           <h1>No Bungalow After Four Years: Bengal Consumer Commission Orders ₹5.20 Lakh Refund with 9% Interest</h1>
           <p className="pnb-lead">A West Bengal couple agreed to buy a self-contained bungalow for ₹26 lakh in 2018 and paid ₹5.20 lakh in advance. The agreed 36-month completion period passed, but construction had not even begun when they visited the site. After the developer ignored refund requests and a legal notice, the consumer commission directed repayment with interest, compensation and litigation costs.</p>
           <div className="pnb-facts">
@@ -151,6 +152,7 @@ export default function WestBengalBungalowNoConstructionCaseStudyPage() {
       .pnb-hero{padding:42px 0 48px;background:linear-gradient(135deg,#101f43,#163d69);color:#fff}
       .pnb-back{display:inline-flex;gap:9px;align-items:center;color:#dbeafe;text-decoration:none;font-weight:700;margin-bottom:25px}
       .pnb-kicker{display:flex;gap:9px;align-items:center;color:#facc15;font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:13px}
+      .pnb-case-thumbnail{display:block;width:min(100%,760px);max-height:390px;object-fit:cover;border-radius:16px;margin:22px 0 18px;box-shadow:0 16px 38px #0004}
       .pnb-hero h1{font-size:clamp(30px,4.5vw,48px);line-height:1.13;max-width:950px;margin:18px 0}
       .pnb-lead{font-size:18px;line-height:1.7;color:#e2e8f0;max-width:900px}
       .pnb-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
@@ -167,7 +169,7 @@ export default function WestBengalBungalowNoConstructionCaseStudyPage() {
       .pnb-table-wrap th{background:#eff6ff;color:#163b69}.pnb-sources ul{list-style:none;padding:0}
       .pnb-sources li{padding:14px 0;border-bottom:1px solid #e2e8f0}.pnb-sources li a{display:inline-flex;align-items:center;gap:8px;color:#1d4ed8;font-weight:800;text-decoration:none}
       .pnb-sources li p{margin:5px 0 0;font-size:14px;color:#64748b}
-      @media(max-width:650px){.pnb-facts{grid-template-columns:1fr}.pnb-article section{padding:21px 18px}.pnb-hero{padding:30px 0}.pnb-lead{font-size:16px}}
+      @media(max-width:650px){.pnb-case-thumbnail{max-height:240px}.pnb-facts{grid-template-columns:1fr}.pnb-article section{padding:21px 18px}.pnb-hero{padding:30px 0}.pnb-lead{font-size:16px}}
     `}</style>
   </>;
 }

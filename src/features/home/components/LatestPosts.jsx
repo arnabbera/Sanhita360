@@ -717,38 +717,14 @@ const LatestPosts = () => {
               ))}
             </div>
           )}
-        {!loading && !error && (
-          <section className="ns-post-group" id="case-studies">
-            <div className="ns-post-group-heading">
-              <h3>Case Studies</h3>
-              <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
-            </div>
-            <div className="ns-post-grid">
-              <WestBengalBungalowNoConstructionCaseStudyCard />
-              <KolkataDelayedFlatPossessionCaseStudyCard />
-              <GwaliorOlaElectricBatteryWarrantyCaseStudyCard />
-              <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
-              <HyderabadAmazonDelayedRefundCaseStudyCard />
-              <DevchandDedhiaGiftDeedCaseStudyCard />
-              <GwaliorMemoryCardWarrantyCaseStudyCard />
-              <SeniorCitizenGiftDeedMaintenanceCaseStudyCard />
-              <PnbAuctionPropertyNoPossessionCaseStudyCard />
-              <AmazonIphoneSoapDeliveryCaseStudyCard />
-              <FiitjeeCoachingFeeRefundCaseStudyCard />
-              <AmritsarDelhiBusDelayCaseStudyCard />
-              <NidhiDeviMishraCaseStudyCard />
-              <OdishaAutoFareOverchargeCaseStudyCard />
-              <ChandigarhCafeSodaMrpCaseStudyCard />
-              <CaseStudyCard />
-              <MakeMyTripOyoCaseStudyCard />
-              <RailwaysCaseStudyCard />
-              <TrainWashroomWaterCaseStudyCard />
-              <BsnlLandlineCaseStudyCard />
-              <CountryClubNoRefundCaseStudyCard />
-              <KashmirFloodInsuranceCaseStudyCard />
-            </div>
-          </section>
-        )}
+
+        <section id="case-studies" className="ns-post-group">
+          <div className="ns-post-group-heading">
+            <h3>Case Studies</h3>
+            <p>Real-world disputes and reported decisions, with practical legal lessons and consumer-awareness insights.</p>
+            <Link to="/case-studies" className="ns-posts-view-all">View All Case Studies <FaArrowRight /></Link>
+          </div>
+        </section>
       </div>
 
       <style>
@@ -1108,5 +1084,75 @@ const LatestPosts = () => {
     </section>
   );
 };
+
+
+export const CaseStudiesIndexPage = () => (
+  <main className="ns-latest-posts">
+    <div className="ns-latest-posts-container">
+      <div className="ns-latest-posts-heading">
+        <div>
+          <span className="ns-latest-posts-label"><FaGavel /> Consumer & Legal Case Studies</span>
+          <h1>Case Studies</h1>
+          <p>Explore reported disputes, court and consumer commission decisions, and practical legal lessons.</p>
+        </div>
+        <Link to="/#case-studies" className="ns-posts-view-all">Back to Homepage <FaArrowRight /></Link>
+      </div>
+      <section className="ns-post-group" aria-label="All case studies">
+        <div className="ns-post-grid">
+          <WestBengalBungalowNoConstructionCaseStudyCard />
+          <KolkataDelayedFlatPossessionCaseStudyCard />
+          <GwaliorOlaElectricBatteryWarrantyCaseStudyCard />
+          <RohtakCourierDelayedCanadaShipmentCaseStudyCard />
+          <HyderabadAmazonDelayedRefundCaseStudyCard />
+          <DevchandDedhiaGiftDeedCaseStudyCard />
+          <GwaliorMemoryCardWarrantyCaseStudyCard />
+          <SeniorCitizenGiftDeedMaintenanceCaseStudyCard />
+          <PnbAuctionPropertyNoPossessionCaseStudyCard />
+          <AmazonIphoneSoapDeliveryCaseStudyCard />
+          <FiitjeeCoachingFeeRefundCaseStudyCard />
+          <AmritsarDelhiBusDelayCaseStudyCard />
+          <NidhiDeviMishraCaseStudyCard />
+          <OdishaAutoFareOverchargeCaseStudyCard />
+          <ChandigarhCafeSodaMrpCaseStudyCard />
+          <CaseStudyCard />
+          <MakeMyTripOyoCaseStudyCard />
+          <RailwaysCaseStudyCard />
+          <TrainWashroomWaterCaseStudyCard />
+          <BsnlLandlineCaseStudyCard />
+          <CountryClubNoRefundCaseStudyCard />
+          <KashmirFloodInsuranceCaseStudyCard />
+        </div>
+      </section>
+    </div>
+    <style>{`
+      .ns-latest-posts,.ns-latest-posts *{box-sizing:border-box}
+      .ns-latest-posts{width:100%;min-height:70vh;padding:80px 20px;background:#fff}
+      .ns-latest-posts-container{width:100%;max-width:1280px;margin:0 auto}
+      .ns-latest-posts-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:38px}
+      .ns-latest-posts-label{display:inline-flex;align-items:center;gap:7px;margin-bottom:10px;color:#2563eb;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+      .ns-latest-posts-heading h1{margin:0 0 10px;color:#0f172a;font-size:clamp(30px,4vw,42px)}
+      .ns-latest-posts-heading p{max-width:700px;margin:0;color:#64748b;font-size:16px;line-height:1.7}
+      .ns-posts-view-all{display:inline-flex;flex-shrink:0;align-items:center;gap:8px;color:#2563eb;text-decoration:none;font-weight:700}
+      .ns-post-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+      .ns-post-group{scroll-margin-top:96px}
+      .ns-post-card{display:flex;min-width:0;overflow:hidden;flex-direction:column;border:1px solid #e2e8f0;border-radius:16px;background:#fff;box-shadow:0 8px 25px rgba(15,23,42,.07)}
+      .ns-post-image-link{display:block;width:100%;height:190px;overflow:hidden;background:#eff6ff}
+      .ns-post-image-link img{width:100%;height:100%;display:block;object-fit:cover}
+      .ns-post-placeholder{display:flex;width:100%;height:100%;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f172a,#1d4ed8);color:#fff;font-size:50px}
+      .ns-post-card-body{display:flex;flex:1;flex-direction:column;padding:20px}
+      .ns-post-meta{display:flex;flex-wrap:wrap;gap:8px 13px;margin-bottom:12px}
+      .ns-post-meta span{display:inline-flex;align-items:center;gap:5px;color:#64748b;font-size:11px;font-weight:600}
+      .ns-post-meta svg{color:#2563eb}
+      .ns-post-card h3{margin:0 0 11px;font-size:19px;line-height:1.4}
+      .ns-post-card h3 a{color:#0f172a;text-decoration:none}
+      .ns-post-card p{display:-webkit-box;overflow:hidden;margin:0 0 18px;color:#64748b;font-size:13px;line-height:1.65;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+      .ns-case-card-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:4px}
+      .ns-post-read-more{display:inline-flex;width:fit-content;align-items:center;gap:7px;margin-top:auto;color:#2563eb;text-decoration:none;font-size:12px;font-weight:800}
+      .ns-case-tweet{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border-radius:7px;background:#17202b;color:#fff;text-decoration:none;font-size:12px;font-weight:800}
+      @media(max-width:1050px){.ns-post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:700px){.ns-latest-posts{padding:55px 15px}.ns-latest-posts-heading{align-items:flex-start;flex-direction:column}.ns-post-grid{grid-template-columns:1fr}.ns-post-image-link{height:220px}}
+    `}</style>
+  </main>
+);
 
 export default LatestPosts;

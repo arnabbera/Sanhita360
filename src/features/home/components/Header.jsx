@@ -4,14 +4,17 @@ import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 
 const menuItems = [
   { to: "/", label: "Home" },
-  { to: "/law-courses", label: "Law Subjects" },
+  { id: "legal-study", label: "Legal Study", links: [
+    { to: "/legal-study", label: "Law Courses" },
+    { to: "/live-online-classes", label: "Online Class" },
+  ] },
   { id: "resources", label: "Free Resources", links: [
     { to: "/qa", label: "Q&A" },
     { to: "/#legal-article", label: "Legal Article" },
     { to: "/#legal-remedies", label: "Legal Remedies" },
     { to: "/#latest-videos", label: "Learning Videos" },
     { to: "/indian-independence", label: "Indian Independence" },
-    { to: "/#case-studies", label: "Case Study" },
+    { to: "/case-studies", label: "Case Studies" },
   ] },
   { id: "services", label: "Legal Services", links: [
     { to: "/services/property-registration", label: "Property Registration" },

@@ -82,6 +82,7 @@ import PublicCourseDetailsPage from "../features/public/courses/pages/PublicCour
 import GuestCheckoutPage from "../features/public/courses/pages/GuestCheckoutPage";
 import ClaimPurchasePage from "../features/public/courses/pages/ClaimPurchasePage";
 import LiveOnlineClassesPage from "../features/public/courses/pages/LiveOnlineClassesPage";
+import ConsumerCaseDraftingClassPage from "../features/public/courses/pages/ConsumerCaseDraftingClassPage";
 
 import PropertyRegistrationPage from "../features/public/services/pages/PropertyRegistrationPage";
 import FreeConsultationPage from "../features/public/services/pages/FreeConsultationPage";
@@ -99,6 +100,7 @@ import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Sec
 import PoliceRefuseFIRPage from "../features/public/legal/pages/PoliceRefuseFIRPage";
 import FrozenBankAccountPage from "../features/public/legal/pages/FrozenBankAccountPage";
 import LegalRemediesIndexPage from "../features/public/legal/pages/LegalRemediesIndexPage";
+import { CaseStudiesIndexPage } from "../features/home/components/LatestPosts";
 
 // =========================================================
 // PUBLIC LAW NOTES
@@ -196,6 +198,7 @@ export default function AppRouter() {
 
       <Route path="/search-my-cases" element={<SearchMyCasesPage />} />
       <Route path="/qa" element={<QAPage />} />
+      <Route path="/case-studies" element={<CaseStudiesIndexPage />} />
       <Route path="/qa/:slug" element={<QAPage />} />
       <Route path="/case-studies/royal-enfield-interceptor-650-leh-breakdown" element={<RoyalEnfieldCaseStudyPage />} />
       <Route path="/case-studies/rohtak-courier-delayed-canada-shipment-58400" element={<RohtakCourierDelayedCanadaShipmentCaseStudyPage />} />
@@ -283,14 +286,9 @@ export default function AppRouter() {
           PUBLIC SEO COURSE PAGES
       ====================================================== */}
 
-      <Route path="/llb-courses" element={<Navigate to="/law-courses" replace />} />
-
-      <Route
-        path="/law-courses"
-        element={
-          <PublicCoursesPage />
-        }
-      />
+      <Route path="/llb-courses" element={<Navigate to="/legal-study" replace />} />
+      <Route path="/law-courses" element={<Navigate to="/legal-study" replace />} />
+      <Route path="/legal-study" element={<PublicCoursesPage />} />
 
       <Route
         path="/courses/:courseSlug"
@@ -306,6 +304,8 @@ export default function AppRouter() {
         path="/live-online-classes"
         element={<LiveOnlineClassesPage />}
       />
+
+      <Route path="/online-classes/draft-and-file-consumer-case" element={<ConsumerCaseDraftingClassPage />} />
 
       <Route
         path="/share/live-online-classes-card-v3"

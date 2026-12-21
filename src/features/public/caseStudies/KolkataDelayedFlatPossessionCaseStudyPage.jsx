@@ -38,6 +38,7 @@ export default function KolkataDelayedFlatPossessionCaseStudyPage() {
       title="Kolkata Builder Ordered to Refund Homebuyer After Flat Construction Delay | Sanhita360"
       description="Kolkata consumer commission orders a developer to refund ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs, after delayed flat possession."
       canonical="/case-studies/kolkata-builder-delayed-flat-possession-refund"
+      image="/images/case-study/kolkata-builder-consumer-case.jpeg"
       keywords={["Kolkata builder flat delay case", "consumer commission Kolkata homebuyer refund", "delayed possession consumer complaint", "Consumer Protection Act 2019 real estate", "homebuyer rights India", "RERA section 18"]}
     />
     <Header />
@@ -60,6 +61,7 @@ export default function KolkataDelayedFlatPossessionCaseStudyPage() {
       </header>
 
       <article className="pnb-wrap pnb-article">
+        <figure className="pnb-cover"><img src="/images/case-study/kolkata-builder-consumer-case.jpeg" alt="Kolkata builder delayed flat possession consumer case study" /></figure>
         <div className="pnb-notice"><FaShieldAlt /><p><b>Source and accuracy note:</b> This case study is based on published reports by The Times of India and The Indian Express. The signed Commission order, case number, developer's name and project name were not available in the reports reviewed. The article therefore does not invent those particulars or present the media reports as a substitute for the certified order.</p></div>
 
         <section>
