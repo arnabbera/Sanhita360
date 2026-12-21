@@ -4,7 +4,7 @@ import Header from "../../home/components/Header";
 import Footer from "../../home/components/Footer";
 import SEO from "../../../shared/seo/SEO";
 
-const thumbnail = "/images/case-study/10KG%20desi%20ghee%20laddus%20reach%20canada.png";
+const thumbnail = "/images/case-study/10-kg-desi-ghee-laddus.jpeg";
 
 const sources = [
   { name: "The Times of India — 10 December 2026", url: "https://timesofindia.indiatimes.com/city/gurgaon/haryana-mans-10kg-desi-ghee-laddus-reach-canada-after-28-days-instead-of-promised-10-12-consumer-commission-orders-courier-firm-to-pay-rs-58400-with-9-interest/articleshow/136613025.cms", note: "Detailed report by Bagish Jha covering the shipment, evidence, ex parte proceedings, Commission's observations and monetary directions." },
