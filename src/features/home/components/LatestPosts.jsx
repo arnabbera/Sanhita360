@@ -206,7 +206,7 @@ const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
 const GwaliorOlaElectricBatteryWarrantyCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/gwalior-ola-electric-scooter-battery-warranty" className="ns-post-image-link" aria-label="Read Gwalior Ola Electric battery warranty case study">
-      <img src="https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg" alt="Illustrative image of an electric scooter battery warranty consumer dispute" loading="lazy" />
+      <img src="/images/case-study/ola-electric-scooter-battery-fails.jpeg?v=20261221" alt="Illustrative image of an electric scooter battery warranty consumer dispute" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />12 Dec 2026</span></div>
@@ -223,7 +223,7 @@ const GwaliorOlaElectricBatteryWarrantyCaseStudyCard = () => (
 const RohtakCourierDelayedCanadaShipmentCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/rohtak-courier-delayed-canada-shipment-58400" className="ns-post-image-link" aria-label="Read Rohtak delayed courier delivery case study">
-      <img src="https://static.toiimg.com/thumb/msid-136613153%2Cimgsize-1602519%2Cwidth-400%2Cheight-225%2Cresizemode-75/haryana-mans-10kg-laddus-reach-canada-after-28-days-courier-firm-ordered-to-pay-rs-58400-ai-image.jpg" alt="Desi ghee laddus sent to Canada in a delayed courier shipment" loading="lazy" />
+      <img src="/images/case-study/10-kg-desi-ghee-laddus.jpeg?v=20261221" alt="Desi ghee laddus sent to Canada in a delayed courier shipment" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />12 Dec 2026</span></div>
