@@ -16,14 +16,14 @@ const sources = [
 
 export default function SeniorCitizenGiftDeedMaintenanceCaseStudyPage() {
   return <>
-    <SEO title="Karnataka High Court: Gift Deeds Cancelled for Failure to Maintain Mother | Sanhita360" description="Sangeetha Singh N v State of Karnataka, NC 2026:KHC:66484: Karnataka High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act despite the mother's ₹40,000 pension." />
+    <SEO title="Karnataka High Court: Gift Deeds Cancelled for Failure to Maintain Mother | Sanhita360" description="Sangeetha Singh N v State of Karnataka, NC 2026:KHC:66484: Karnataka High Court upholds cancellation of gift deeds under Section 23 of the Senior Citizens Act despite the mother's ₹40,000 pension." image="/images/case-study/mother-gifts-flats-to-her-daughters.jpeg?v=20261221" />
     <Header />
     <main className="pnb-case">
       <header className="pnb-hero"><div className="pnb-wrap">
         <Link className="pnb-back" to="/#case-studies"><FaArrowLeft /> Back to Case Studies</Link>
         <div className="pnb-kicker"><FaGavel /> Senior Citizens · Gift Deed · Maintenance</div>
         <h1>Mother Gifts Flats Worth ₹45 Lakh Each: Karnataka High Court Upholds Cancellation After Daughters Fail to Maintain Her</h1>
-        <img className="pnb-case-thumbnail" src="/images/case-study/Mother%20Gifts%20Flats%20Worth%20%E2%82%B945%20Lakh%20Each.png" alt="Karnataka High Court senior citizen gift deed cancellation case study — mother gifts three flats worth ₹45 lakh each" loading="eager" />
+        <img className="pnb-case-thumbnail" src="/images/case-study/mother-gifts-flats-to-her-daughters.jpeg" alt="Karnataka High Court senior citizen gift deed cancellation case study — mother gifts three flats worth ₹45 lakh each" loading="eager" />
         <p className="pnb-lead">The Karnataka High Court held that a parent’s monthly pension does not, by itself, release children who have received property by gift from their responsibility to maintain the parent. The Court upheld the Senior Citizens Tribunal’s decision cancelling the gift transfers in this case.</p>
         <div className="pnb-facts">
           <span><b>Court:</b> Karnataka High Court, Bengaluru</span>
