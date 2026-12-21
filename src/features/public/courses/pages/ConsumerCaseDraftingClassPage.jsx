@@ -33,6 +33,7 @@ export default function ConsumerCaseDraftingClassPage() {
       <SEO
         title="How to Draft and File a Consumer Case | Sanhita360"
         description="Learn the basics of consumer remedies, where and how to file a consumer case, complaint drafting and pleading for admission."
+        image="/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg"
         canonical="/online-classes/draft-and-file-consumer-case"
         keywords={["consumer case drafting", "how to file consumer complaint", "consumer commission", "consumer case admission"]}
       />
@@ -44,6 +45,7 @@ export default function ConsumerCaseDraftingClassPage() {
             <span className="consumer-class-eyebrow"><FaBookOpen /> Sanhita360 Online Class</span>
             <h1>How to Draft and File a Consumer Case</h1>
             <p>A practical learning session on consumer remedies, filing before the appropriate Consumer Commission, drafting a complaint and presenting the matter for admission.</p>
+            <img className="consumer-class-thumbnail" src="/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg" alt="How to Draft and File a Consumer Case - Sanhita360 online class" />
           </div>
         </section>
         <section className="consumer-class-content">
@@ -75,6 +77,7 @@ export default function ConsumerCaseDraftingClassPage() {
         .consumer-class-eyebrow, .consumer-class-kicker { display: flex; align-items: center; gap: 9px; color: #dca64e; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
         .consumer-class-hero h1 { max-width: 850px; margin: 16px 0; font-size: clamp(2.3rem, 5vw, 4.1rem); line-height: 1.08; }
         .consumer-class-hero p { max-width: 780px; color: #dce7f0; font-size: 1.1rem; line-height: 1.8; }
+        .consumer-class-thumbnail { display: block; width: min(900px, 100%); height: auto; margin-top: 30px; border: 2px solid rgba(220,166,78,.75); border-radius: 16px; box-shadow: 0 18px 42px rgba(0,0,0,.28); }
         .consumer-class-content { padding: 66px 0 78px; }
         .consumer-class-content h2 { margin: 10px 0 28px; color: #0b1d35; font-size: clamp(1.8rem, 3vw, 2.5rem); }
         .consumer-class-topics { display: grid; gap: 16px; }
