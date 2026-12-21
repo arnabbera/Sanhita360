@@ -21,11 +21,11 @@ export const BAGHA_JATIN_POST = {
   updatedAt: "2026-10-01T00:00:00.000Z",
   media: {
     desktop: {
-      url: "/images/freedom-fighters/bagha-jatin-sanhita360.jpg",
+      url: "/images/freedom-fighters/bagha-jatin.jpg",
       alt: "Sanhita360 thumbnail incorporating an archival 1903 photograph of Bagha Jatin",
     },
     mobile: {
-      url: "/images/freedom-fighters/bagha-jatin-sanhita360.jpg",
+      url: "/images/freedom-fighters/bagha-jatin.jpg",
       alt: "Bagha Jatin, Jatindranath Mukherjee, 1879 to 1915",
     },
   },
@@ -84,7 +84,7 @@ Bagha Jatin is remembered for personal courage, but his work also reveals how th
     ogTitle: "Bagha Jatin: Jugantar and the Battle of Balasore",
     ogDescription:
       "Jatindranath Mukherjee's revolutionary organising and the September 1915 encounter at Balasore.",
-    ogImageUrl: "/images/freedom-fighters/bagha-jatin-sanhita360.jpg",
+    ogImageUrl: "/images/freedom-fighters/bagha-jatin.jpg",
     robots: { index: true, follow: true },
     sitemap: { include: true, priority: 0.8, changeFrequency: "monthly" },
   },
