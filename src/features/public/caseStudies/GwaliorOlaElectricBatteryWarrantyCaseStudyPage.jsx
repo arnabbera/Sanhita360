@@ -15,7 +15,7 @@ const sources = [
 ];
 
 export default function GwaliorOlaElectricBatteryWarrantyCaseStudyPage() {
-  const thumbnail = "/images/case-study/ola-electric-battery-failure.png";
+  const thumbnail = "https://static.toiimg.com/thumb/msid-136609518%2Cimgsize-233538%2Cwidth-400%2Cheight-225%2Cresizemode-75/ai-image-a-district-consumer-commission-in-gwalior-issued-an-order-against-an-electric-scooter-manufacturer-regarding-a-faulty-battery.jpg";
   return <>
     <SEO title="Ola Electric Battery Failure: Gwalior Consumer Commission Orders Replacement Within 45 Days | Sanhita360" description="Gwalior District Consumer Commission reportedly directs Ola to replace a faulty scooter battery within 45 days and pay ₹5,500 after a six-month service-centre delay." canonical="/case-studies/gwalior-ola-electric-scooter-battery-warranty" image={thumbnail} />
     <Header />
