@@ -15,14 +15,14 @@ const sources = [
 
 export default function HyderabadAmazonDelayedRefundCaseStudyPage(){
  return <>
-  <SEO title="Hyderabad Consumer Commission: Amazon Ordered to Pay for 9-Month Refund Delay | Sanhita360" description="A Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 for a cancelled sofa-cum-bed order and awarded ₹3,000 compensation plus ₹2,000 litigation costs." image="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png?v=20261218" />
+  <SEO title="Hyderabad Consumer Commission: Amazon Ordered to Pay for 9-Month Refund Delay | Sanhita360" description="A Ranga Reddy District Consumer Commission held Amazon Seller Services responsible for a nine-month delay in refunding ₹7,499 for a cancelled sofa-cum-bed order and awarded ₹3,000 compensation plus ₹2,000 litigation costs." image="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.jpeg?v=20261218" />
   <Header/>
   <main className="pnb-case">
    <header className="pnb-hero"><div className="pnb-wrap">
     <Link className="pnb-back" to="/#case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="pnb-kicker"><FaGavel/> Consumer Protection · E-Commerce · Delayed Refund</div>
     <h1>Amazon Refund Took Nine Months After Order Cancellation: Hyderabad Consumer Commission Awards ₹5,000</h1>
-    <img className="pnb-case-thumbnail" src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="eager"/>
+    <img className="pnb-case-thumbnail" src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.jpeg" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="eager"/>
     <p className="pnb-lead">A Hyderabad consumer cancelled a delayed sofa-cum-bed order worth ₹7,499. Although Amazon confirmed the cancellation and promised a refund, the money was reportedly credited only nine months later. The Ranga Reddy District Consumer Commission held the delay to be an unfair trade practice and awarded compensation and litigation costs.</p>
     <div className="pnb-facts">
      <span><b>Forum:</b> District Consumer Disputes Redressal Commission, Ranga Reddy</span>

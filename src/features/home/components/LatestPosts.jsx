@@ -189,7 +189,7 @@ const KolkataDelayedFlatPossessionCaseStudyCard = () => (
 const PnbAuctionPropertyNoPossessionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/pnb-auction-property-no-possession-refund" className="ns-post-image-link" aria-label="Read PNB auction property possession case study">
-      <img src="/images/case-study/Paid%20%E2%82%B974.5%20Lakh%20in%20PNB%20Auction%2C%20But%20No%20Possession.jpg" alt="Paid ₹74.5 lakh in PNB auction but no possession — consumer commission case study" loading="lazy" />
+      <img src="/images/case-study/Paid%2074.5%20Lakh%20in%20PNB%20Auction%20But%20No%20Possession.jpg" alt="Paid ₹74.5 lakh in PNB auction but no possession — consumer commission case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />30 Nov 2026</span></div>
@@ -240,7 +240,7 @@ const RohtakCourierDelayedCanadaShipmentCaseStudyCard = () => (
 const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/hyderabad-amazon-delayed-refund-nine-months" className="ns-post-image-link" aria-label="Read Hyderabad Amazon delayed refund case study">
-      <img src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.png" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="lazy" />
+      <img src="/images/case-study/Amazon%20refund%20took%209%20months%20-%20consumer%20awards%205K.jpeg" alt="Amazon refund took nine months — Hyderabad consumer commission awards ₹5,000" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
@@ -257,7 +257,7 @@ const HyderabadAmazonDelayedRefundCaseStudyCard = () => (
 const DevchandDedhiaGiftDeedCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/devchand-dedhia-father-gift-deed-revoked" className="ns-post-image-link" aria-label="Read Bombay High Court senior citizen gift deed case study">
-      <img src="/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.png" alt="86-year-old father gifts Malad flat to son — Bombay High Court revokes gift deed" loading="lazy" />
+      <img src="/images/case-study/86-Year-Old%20Father%20Gifts%20Malad%20Flat%20to%20Son%20Bombay%20High%20Court%20Revokes%20Gift%20Deed.jpeg" alt="86-year-old father gifts Malad flat to son — Bombay High Court revokes gift deed" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
@@ -274,7 +274,7 @@ const DevchandDedhiaGiftDeedCaseStudyCard = () => (
 const GwaliorMemoryCardWarrantyCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/gwalior-memory-card-five-year-warranty" className="ns-post-image-link" aria-label="Read Gwalior memory card warranty case study">
-      <img src="/images/case-study/%E2%82%B91499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.png" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="lazy" />
+      <img src="/images/case-study/1499%20Memory%20Card%20Failed%20Despite%20Five-Year%20Warranty.jpeg" alt="₹1,499 memory card failed despite five-year warranty — Gwalior consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
@@ -308,7 +308,7 @@ const SeniorCitizenGiftDeedMaintenanceCaseStudyCard = () => (
 const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amazon-iphone-15-soap-delivery-refund" className="ns-post-image-link" aria-label="Read Amazon iPhone 15 soap delivery consumer case study">
-      <img src="/images/case-study/hyderabad-man-orders-rs-79900-apple-iphone-15-on-amazon.png" alt="Amazon iPhone 15 delivery dispute consumer case study" loading="lazy" />
+      <img src="/images/case-study/hyderabad-man-orders-rs-79900-apple-iphone-15-on-amazon.jpeg?v=20261221" alt="Amazon iPhone 15 delivery dispute consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />04 Dec 2026</span></div>
@@ -325,7 +325,7 @@ const AmazonIphoneSoapDeliveryCaseStudyCard = () => (
 const CaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/royal-enfield-interceptor-650-leh-breakdown" className="ns-post-image-link" aria-label="Read Royal Enfield Interceptor 650 consumer case study">
-      <img src="/images/case-study/royal-enfield.png" alt="Royal Enfield Interceptor 650 Leh breakdown consumer case study" loading="lazy" />
+      <img src="/images/case-study/royal-enfield-consumer-case.jpeg" alt="Royal Enfield Interceptor 650 Leh breakdown consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />14 Nov 2026</span></div>
@@ -342,7 +342,7 @@ const CaseStudyCard = () => (
 const MakeMyTripOyoCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/makemytrip-oyo-goa-hotel-cancellation" className="ns-post-image-link" aria-label="Read MakeMyTrip and OYO Goa hotel cancellation case study">
-      <img src="/images/case-study/makemytrip-oyo.png" alt="MakeMyTrip and OYO Goa hotel cancellation consumer case study" loading="lazy" />
+      <img src="/images/case-study/makemytrip-oyo-consumer-case.jpeg" alt="MakeMyTrip and OYO Goa hotel cancellation consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />03 Nov 2023</span></div>
@@ -360,7 +360,7 @@ const MakeMyTripOyoCaseStudyCard = () => (
 const CountryClubNoRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/country-club-no-refund-clause-ncdrc-90000-refund" className="ns-post-image-link" aria-label="Read Country Club no-refund clause consumer case study">
-      <img src="/images/case-study/country-club.png" alt="Country Club no-refund clause NCDRC consumer case study" loading="lazy" />
+      <img src="/images/case-study/country-club-consumer-case.jpeg" alt="Country Club no-refund clause NCDRC consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />10 Nov 2026</span></div>
@@ -377,7 +377,7 @@ const CountryClubNoRefundCaseStudyCard = () => (
 const KashmirFloodInsuranceCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/kashmir-flood-vehicle-insurance-claim-national-insurance" className="ns-post-image-link" aria-label="Read Kashmir flood vehicle insurance consumer case study">
-      <img src="/images/case-study/vehicle-washed-away-in-kashmir-floods.png" alt="Vehicle washed away in Kashmir floods consumer case study" loading="lazy" />
+      <img src="/images/case-study/vehicle-washed-away-in-kashmir-floods.jpeg" alt="Vehicle washed away in Kashmir floods consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />11 Nov 2026</span></div>
@@ -394,7 +394,7 @@ const KashmirFloodInsuranceCaseStudyCard = () => (
 const BsnlLandlineCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/bsnl-landline-non-functional-18-days-thrissur" className="ns-post-image-link" aria-label="Read BSNL landline deficiency consumer case study">
-      <img src="/images/case-study/bsnl-liable-deficiancy-in-service.png" alt="BSNL held liable for landline service failure for 18 days" loading="lazy" />
+      <img src="/images/case-study/bsnl-liable-deficiancy-in-service.jpeg" alt="BSNL held liable for landline service failure for 18 days" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />9 Nov 2026</span></div>
@@ -411,7 +411,7 @@ const BsnlLandlineCaseStudyCard = () => (
 const TrainWashroomWaterCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/railway-washroom-water-shortage-shivamogga" className="ns-post-image-link" aria-label="Read Shivamogga train washroom water shortage consumer case study">
-      <img src="/images/case-study/no-water-in-train.png" alt="No water in train washrooms case study" loading="lazy" />
+      <img src="/images/case-study/no-water-in-train-consumer-case.jpeg" alt="No water in train washrooms case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />10 Nov 2026</span></div>
@@ -428,7 +428,7 @@ const TrainWashroomWaterCaseStudyCard = () => (
 const RailwaysCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/railways-denied-confirmed-berths-compensation" className="ns-post-image-link" aria-label="Read Indian Railways confirmed berth denial consumer case study">
-      <img src="/images/case-study/reservation-confirmation.png" alt="Indian Railways confirmed ticket but passengers denied reserved berths consumer case study" loading="lazy" />
+      <img src="/images/case-study/reservation-confirmation.jpeg" alt="Indian Railways confirmed ticket but passengers denied reserved berths consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />12 May 2026</span></div>
@@ -446,7 +446,7 @@ const RailwaysCaseStudyCard = () => (
 const FiitjeeCoachingFeeRefundCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" className="ns-post-image-link" aria-label="Read FIITJEE coaching fee refund case study">
-      <img src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.png" alt="FIITJEE coaching fee refund consumer case study" loading="lazy" />
+      <img src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.jpeg?v=20261221" alt="FIITJEE coaching fee refund consumer case study" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />19 Nov 2026</span></div>
@@ -463,7 +463,7 @@ const FiitjeeCoachingFeeRefundCaseStudyCard = () => (
 const AmritsarDelhiBusDelayCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" className="ns-post-image-link" aria-label="Read Amritsar Delhi bus delay consumer case study">
-      <img src="/images/case-study/amritsar-delhi-bus-delay-missed-canada-flight-compensation.png" alt="Three passengers miss Canada flight after Amritsar to Delhi bus delay — consumer commission awards ₹2.33 lakh" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
+      <img src="/images/case-study/amritsar-delhi-bus-delay-missed-canada-flight-compensation.jpeg" alt="Three passengers miss Canada flight after Amritsar to Delhi bus delay — consumer commission awards ₹2.33 lakh" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
@@ -480,7 +480,7 @@ const AmritsarDelhiBusDelayCaseStudyCard = () => (
 const NidhiDeviMishraCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/nidhi-devi-mishra-v-union-of-india-railway-barrier-compensation" className="ns-post-image-link" aria-label="Read Nidhi Devi Mishra railway barrier negligence case study">
-      <img src="/images/case-study/railway-barrier-negligence-case-study.png" alt="Nidhi Devi Mishra railway barrier negligence case study – Allahabad High Court awards ₹26.70 lakh compensation" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
+      <img src="/images/case-study/railway-barrier-negligence-case-study.jpeg" alt="Nidhi Devi Mishra railway barrier negligence case study – Allahabad High Court awards ₹26.70 lakh compensation" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />27 Nov 2026</span></div>
@@ -497,7 +497,7 @@ const NidhiDeviMishraCaseStudyCard = () => (
 const OdishaAutoFareOverchargeCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/odisha-auto-fare-overcharge-platform-liability" className="ns-post-image-link" aria-label="Read Odisha auto fare overcharge consumer case study">
-      <img src="/images/case-study/odisha-auto-fare-overcharge-platform-liability.png" alt="Odisha auto fare overcharge case study: app fare ₹77.18, ₹100 charged and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
+      <img src="/images/case-study/odisha-auto-fare-overcharge-platform-liability.jpeg" alt="Odisha auto fare overcharge case study: app fare ₹77.18, ₹100 charged and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />26 Nov 2026</span></div>
@@ -514,7 +514,7 @@ const OdishaAutoFareOverchargeCaseStudyCard = () => (
 const ChandigarhCafeSodaMrpCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" className="ns-post-image-link" aria-label="Read Chandigarh cafe soda MRP consumer case study">
-      <img src="/images/case-study/chandigarh-cafe-soda-over-mrp-consumer-case-study.png" alt="Chandigarh cafe soda MRP case study: ₹49 charged for ₹20 soda and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
+      <img src="/images/case-study/chandigarh-cafe-soda-over-mrp-consumer-case-study.jpeg" alt="Chandigarh cafe soda MRP case study: ₹49 charged for ₹20 soda and ₹20,000 consumer award" loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}} />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />23 Nov 2026</span></div>

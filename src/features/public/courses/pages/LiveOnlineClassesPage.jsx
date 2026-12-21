@@ -159,10 +159,11 @@ export default function LiveOnlineClassesPage() {
 
             <div className="ns-live-course-grid ns-live-featured-course-grid">
               <article className="ns-live-course-card">
-                <div className="ns-live-featured-course-art">
-                  <FaBookOpen />
-                  <span>Practical Legal Learning</span>
-                </div>
+                <img
+                  src="/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg"
+                  alt="How to Draft and File a Consumer Case - Sanhita360 online class"
+                  loading="lazy"
+                />
                 <div className="ns-live-course-body">
                   <span className="ns-live-request-badge"><FaCheckCircle /> Online Class</span>
                   <h3>How to Draft and File a Consumer Case</h3>
@@ -175,9 +176,20 @@ export default function LiveOnlineClassesPage() {
                     <span><FaBookOpen /> Drafting practice</span>
                     <span><FaLaptop /> Filing procedure</span>
                   </div>
-                  <Link to="/online-classes/draft-and-file-consumer-case" className="ns-live-course-details-toggle">
-                    View Course Details <FaArrowRight />
-                  </Link>
+                  <div className="ns-live-course-actions">
+                    <Link to="/online-classes/draft-and-file-consumer-case" className="ns-live-course-details-toggle">
+                      View Course Details <FaArrowRight />
+                    </Link>
+                    <a
+                      className="ns-live-course-x-share"
+                      href={`https://twitter.com/intent/tweet?url=${encodeURIComponent("https://www.sanhita360.com/online-classes/draft-and-file-consumer-case")}&text=${encodeURIComponent("Learn how to draft and file a consumer case with Sanhita360. Explore this practical online class: ")}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Share this consumer case online class on X"
+                    >
+                      <FaTwitter /> Share on X
+                    </a>
+                  </div>
                   <span className="ns-live-course-announcement">
                     Session date, time and joining details will be announced by Sanhita360.
                   </span>
@@ -258,6 +270,9 @@ export default function LiveOnlineClassesPage() {
         .ns-live-featured-course-art span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
         .ns-live-course-details-toggle { display: inline-flex; text-decoration: none; align-items: center; gap: 9px; margin-top: 5px; padding: 11px 15px; border: 0; border-radius: 9px; color: #fff; background: #1558c8; font: inherit; font-weight: 800; cursor: pointer; }
         .ns-live-course-details-toggle:hover { background: #0e438f; }
+        .ns-live-course-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 5px; }
+        .ns-live-course-x-share { display: inline-flex; align-items: center; gap: 8px; padding: 11px 15px; border-radius: 9px; color: #fff; background: #17202a; font-size: .9rem; font-weight: 800; text-decoration: none; }
+        .ns-live-course-x-share:hover { background: #000; transform: translateY(-1px); }
         .ns-live-course-announcement { display: block; margin-top: 15px; padding: 11px 12px; border-radius: 9px; color: #73500f; background: #fff6df; font-size: .82rem; line-height: 1.5; font-weight: 700; }
         .ns-live-course-card { overflow: hidden; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgba(7, 24, 47, .07); }
         .ns-live-course-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
