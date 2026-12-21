@@ -44,6 +44,9 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/kolkata-builder-delayed-flat-possession-refund": {
     title: "Kolkata Builder Ordered to Refund Homebuyers After Flat Construction Delay | Sanhita360",
     description: "Kolkata consumer commission orders refund of ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs after delayed flat possession.",
+    image: "/images/case-study/kolkata-builder-consumer-case.jpeg",
+    imageWidth: 1200,
+    imageHeight: 675,
   },
 
   "/case-studies/gwalior-ola-electric-scooter-battery-warranty": {
@@ -887,7 +890,8 @@ const rewriteCourseSocialMetadata = (response, metadata, canonicalUrl, socialUrl
       .on('meta[name="twitter:image"]', { element(element) { element.remove(); } });
     rewriter.on("head", {
       element(element) {
-        const image = metadata.image.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+        const absoluteImageUrl = new URL(metadata.image, canonicalUrl).href;
+        const image = absoluteImageUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
         const imageType = /\.webp(?:[?#]|$)/i.test(metadata.image)
           ? "image/webp"
           : /\.jpe?g(?:[?#]|$)/i.test(metadata.image)
