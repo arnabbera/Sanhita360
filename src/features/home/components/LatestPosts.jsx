@@ -155,7 +155,7 @@ const PostCard = ({ post }) => {
 const WestBengalBungalowNoConstructionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/west-bengal-bungalow-no-construction-refund" className="ns-post-image-link" aria-label="Read West Bengal bungalow non-construction case study">
-      <div className="ns-post-placeholder" role="img" aria-label="Unfinished bungalow construction and homebuyer refund dispute"><FaGavel /></div>
+      <img src="/images/case-study/kolkata-bungalow-consumer-case.jpeg" alt="West Bengal bungalow construction delay and homebuyer refund consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />20 Dec 2026</span></div>
@@ -172,7 +172,7 @@ const WestBengalBungalowNoConstructionCaseStudyCard = () => (
 const KolkataDelayedFlatPossessionCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/kolkata-builder-delayed-flat-possession-refund" className="ns-post-image-link" aria-label="Read Kolkata delayed flat possession case study">
-      <div className="ns-post-placeholder" role="img" aria-label="Kolkata apartment construction and homebuyer dispute"><FaGavel /></div>
+      <img src="/images/case-study/kolkata-builder-consumer-case.jpeg" alt="Kolkata builder delayed flat possession and homebuyer refund consumer case study" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />20 Dec 2026</span></div>
