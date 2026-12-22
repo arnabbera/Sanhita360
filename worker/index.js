@@ -41,6 +41,13 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/online-classes/draft-and-file-consumer-case": {
+    title: "How to Draft and File a Consumer Case | Sanhita360 Online Class",
+    description: "Learn how to identify the right Consumer Commission, prepare a consumer complaint, organise supporting documents and present the case for admission.",
+    image: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/kolkata-builder-delayed-flat-possession-refund": {
     title: "Kolkata Builder Ordered to Refund Homebuyers After Flat Construction Delay | Sanhita360",
     description: "Kolkata consumer commission orders refund of ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs after delayed flat possession.",
