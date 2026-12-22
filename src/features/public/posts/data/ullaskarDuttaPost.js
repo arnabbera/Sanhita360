@@ -22,11 +22,11 @@ export const ULLASKAR_DUTTA_POST = {
   updatedAt: "2026-10-01T00:00:00.000Z",
   media: {
     desktop: {
-      url: "/images/freedom-fighters/ullaskar-dutta-sanhita360.jpg",
+      url: "/images/freedom-fighters/ullaskar-dutta.jpg",
       alt: "Sanhita360 thumbnail featuring an archival photograph of Ullaskar Dutta",
     },
     mobile: {
-      url: "/images/freedom-fighters/ullaskar-dutta-sanhita360.jpg",
+      url: "/images/freedom-fighters/ullaskar-dutta.jpg",
       alt: "Ullaskar Dutta, Alipore Bomb Case and Cellular Jail",
     },
   },
@@ -85,7 +85,7 @@ Ullaskar Dutta's life is connected to Khudiram Bose through the revolutionary ne
     ogTitle: "Ullaskar Dutta: Abhiram and the Alipore Bomb Case",
     ogDescription:
       "The revolutionary associated with the Abhiram lyric, his Alipore trial and transportation to the Andamans.",
-    ogImageUrl: "/images/freedom-fighters/ullaskar-dutta-sanhita360.jpg",
+    ogImageUrl: "/images/freedom-fighters/ullaskar-dutta.jpg",
     robots: { index: true, follow: true },
     sitemap: { include: true, priority: 0.8, changeFrequency: "monthly" },
   },

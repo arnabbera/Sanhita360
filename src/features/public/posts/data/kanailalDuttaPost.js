@@ -13,8 +13,8 @@ export const KANAILAL_DUTTA_POST = {
   createdAt: "2026-10-21T13:00:00.000Z",
   updatedAt: "2026-10-21T13:00:00.000Z",
   media: {
-    desktop: { url: "/images/freedom-fighters/kanailal-dutta-portrait-v2.jpg", alt: "Kanailal Dutta archival portrait in a Sanhita360 memorial thumbnail with an illustrated Alipore Jail backdrop" },
-    mobile: { url: "/images/freedom-fighters/kanailal-dutta-portrait-v2.jpg", alt: "Kanailal Dutta: Courage, Conviction and Sacrifice — Sanhita360" },
+    desktop: { url: "/images/freedom-fighters/kanailal-dutta-Indian-Independence.jpg", alt: "Kanailal Dutta archival portrait in a Sanhita360 memorial thumbnail with an illustrated Alipore Jail backdrop" },
+    mobile: { url: "/images/freedom-fighters/kanailal-dutta-Indian-Independence.jpg", alt: "Kanailal Dutta: Courage, Conviction and Sacrifice — Sanhita360" },
   },
   content: `Kanailal Dutta was only twenty when he was executed at Alipore Jail on **10 November 1908**. More than a century later, his name remains part of Bengal’s memory of the struggle for independence: a young revolutionary remembered for his composure before death and his refusal to seek an appeal.
 
@@ -100,7 +100,7 @@ Historical remembrance also asks us to hold courage and consequence together. Hi
     focusKeyword: "Kanailal Dutta",
     secondaryKeywords: ["Alipore Bomb Case", "Satyendranath Bose", "Jugantar", "Indian independence"],
     canonicalUrl: "/posts/kanailal-dutta-alipore-jail-freedom-struggle",
-    ogImageUrl: "/images/freedom-fighters/kanailal-dutta-portrait-v2.jpg",
+    ogImageUrl: "/images/freedom-fighters/kanailal-dutta-Indian-Independence.jpg",
     robots: { index: true, follow: true },
     sitemap: { include: true, priority: 0.8, changeFrequency: "monthly" },
   },
