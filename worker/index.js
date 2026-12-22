@@ -44,7 +44,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/online-classes/draft-and-file-consumer-case": {
     title: "How to Draft and File a Consumer Case | Sanhita360 Online Class",
     description: "Learn how to identify the right Consumer Commission, prepare a consumer complaint, organise supporting documents and present the case for admission.",
-    image: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg",
+    image: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261222",
     imageWidth: 1200,
     imageHeight: 675,
   },
@@ -1926,7 +1926,9 @@ export default {
       const shareVersion = url.searchParams.get("share");
       const socialUrl = shareVersion
         ? `${canonicalUrl}?share=${encodeURIComponent(shareVersion)}`
-        : canonicalUrl;
+        : legalUpdatePath === "/online-classes/draft-and-file-consumer-case"
+          ? `${canonicalUrl}?share=consumer-class-card-v2`
+          : canonicalUrl;
 
       return rewriteCourseSocialMetadata(
         assetResponse,
