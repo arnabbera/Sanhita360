@@ -97,18 +97,18 @@ const FREEDOM_FIGHTER_THUMBNAILS = [
 
 const getPostImage = (post) => {
   if (isFreedomFighterPost(post)) {
+    // Match the article's unique slug/title first. Broad terms such as
+    // "Alipore Bomb Case" also appear in several freedom-fighter posts.
     const identity = [
       post?.slug,
       post?.title,
-      post?.excerpt,
-      ...(Array.isArray(post?.tags) ? post.tags : []),
     ].filter(Boolean).join(" ").toLowerCase();
 
     const matched = FREEDOM_FIGHTER_THUMBNAILS.find(({ terms }) =>
       terms.some((term) => identity.includes(term)),
     );
 
-    return matched?.image || "/images/freedom-fighters/indian_freedom-fighters.jpeg";
+    return matched?.image || post?.media?.desktop?.url || "/images/freedom-fighters/indian_freedom-fighters.jpeg";
   }
 
   return post?.media?.desktop?.url || post?.seo?.ogImageUrl || "";
