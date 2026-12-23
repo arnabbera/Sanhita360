@@ -1783,10 +1783,10 @@ export default {
 
     // Give social crawlers a standalone HTML document rather than the SPA shell.
     // This avoids X selecting the generic homepage metadata for this route.
-    if ((url.pathname === consumerClassPath || url.pathname === `${consumerClassPath}/`) && isSocialCrawler) {
-      return Response.redirect(`${url.origin}${consumerClassSharePath}`, 302);
-    }
-    if (url.pathname === consumerClassSharePath) {
+    if (
+      url.pathname === consumerClassSharePath ||
+      ((url.pathname === consumerClassPath || url.pathname === `${consumerClassPath}/`) && isSocialCrawler)
+    ) {
       const canonicalUrl = `${url.origin}${consumerClassPath}`;
       const imageUrl = `${url.origin}/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261223`;
       const html = `<!doctype html>
