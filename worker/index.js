@@ -1776,6 +1776,57 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const courseSocialCards = {
+      "/share/environmental-law-course-card-v1": {
+        path: "/courses/environmental-law",
+        image: "/images/courses/Environmental-Law.jpeg?v=20261223",
+        title: "Environmental Law Course | Sanhita360",
+        description: "Study environmental law, including environmental principles, pollution control, biodiversity, sustainable development and environmental protection in India.",
+        alt: "Environmental Law course — Sanhita360",
+      },
+      "/share/criminal-law-i-bns-course-card-v1": {
+        path: "/courses/criminal-law-i-transitioning-from-ipc-to-bns",
+        image: "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg?v=20261223",
+        title: "Criminal Law I: Transitioning from IPC to BNS | Sanhita360",
+        description: "Study the transition from the Indian Penal Code to the Bharatiya Nyaya Sanhita, 2023, with structured criminal law learning materials at Sanhita360.",
+        alt: "Criminal Law I — Transitioning from IPC to BNS course — Sanhita360",
+      },
+    };
+    const courseSocialCard = courseSocialCards[url.pathname];
+    if (courseSocialCard) {
+      const canonicalUrl = `${url.origin}${courseSocialCard.path}`;
+      const imageUrl = `${url.origin}${courseSocialCard.image}`;
+      const { title, description, alt } = courseSocialCard;
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="${alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">${title}</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
     const publicInternationalLawPath = "/courses/public-international-law";
     const publicInternationalLawSharePath = "/share/public-international-law-card-v1";
     if (url.pathname === publicInternationalLawSharePath) {
