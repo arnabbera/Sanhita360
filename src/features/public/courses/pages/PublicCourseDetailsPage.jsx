@@ -247,11 +247,10 @@ export default function PublicCourseDetailsPage() {
       ].filter(Boolean);
 
       const image =
-        course?.seo
-          ?.ogImageUrl ||
-        getDesktopImage(
-          course,
-        );
+        course.slug === "public-international-law"
+          ? "/images/courses/public-international-law.jpeg"
+          : course?.seo?.ogImageUrl ||
+            getDesktopImage(course);
 
       return {
         title,
@@ -520,7 +519,7 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const shareUrl = `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
+  const shareUrl = course.slug === "public-international-law"\n    ? `${SEO_CONFIG.siteUrl}/share/public-international-law-card-v1`\n    : `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
