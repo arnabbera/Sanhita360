@@ -75,8 +75,14 @@ const getCourseImage = (course) => {
 
   if (storedImage) return storedImage;
 
-  const slug = String(course?.slug || course?.id || "").toLowerCase();
-  return COURSE_THUMBNAILS[slug] || "";
+  const slug = String(course?.slug || course?.id || "")
+    .toLowerCase()
+    .trim();
+  const titleSlug = String(course?.title || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return COURSE_THUMBNAILS[slug] || COURSE_THUMBNAILS[titleSlug] || "";
 };
 
 const getCourseUrl = (
