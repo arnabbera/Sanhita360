@@ -1809,6 +1809,28 @@ export default {
       }
     }
     const assetResponse = await env.ASSETS.fetch(request);
+
+    // Dedicated X/Open Graph preview for the consumer-case drafting class.
+    // Keep this exact route ahead of the generic public-page fallback.
+    if (
+      url.pathname.replace(/\\/$/, "") === "/online-classes/draft-and-file-consumer-case" &&
+      assetResponse.headers.get("content-type")?.includes("text/html")
+    ) {
+      const canonicalUrl = `${url.origin}/online-classes/draft-and-file-consumer-case`;
+      const socialUrl = `${canonicalUrl}?share=consumer-class-preview-v3`;
+      return rewriteCourseSocialMetadata(
+        assetResponse,
+        {
+          title: "How to Draft and File a Consumer Case | Sanhita360 Online Class",
+          description: "Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.",
+          image: `${url.origin}/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261223`,
+          imageWidth: 1200,
+          imageHeight: 675,
+        },
+        canonicalUrl,
+        socialUrl,
+      );
+    }
     if (
       /^\/?$/.test(url.pathname) &&
       assetResponse.headers.get("content-type")?.includes("text/html")
