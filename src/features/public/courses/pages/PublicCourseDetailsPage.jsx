@@ -246,11 +246,15 @@ export default function PublicCourseDetailsPage() {
         "law notes",
       ].filter(Boolean);
 
+      const courseThumbnailBySlug = {
+        "public-international-law": "/images/courses/public-international-law.jpeg",
+        "environmental-law": "/images/courses/Environmental-Law.jpeg",
+        "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+      };
       const image =
-        course.slug === "public-international-law"
-          ? "/images/courses/public-international-law.jpeg"
-          : course?.seo?.ogImageUrl ||
-            getDesktopImage(course);
+        courseThumbnailBySlug[course.slug] ||
+        course?.seo?.ogImageUrl ||
+        getDesktopImage(course);
 
       return {
         title,
@@ -519,10 +523,12 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const shareUrl =
-    course.slug === "public-international-law"
-      ? `${SEO_CONFIG.siteUrl}/share/public-international-law-card-v1`
-      : `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
+  const courseShareUrls = {
+    "public-international-law": "/share/public-international-law-card-v1",
+    "environmental-law": "/share/environmental-law-course-card-v1",
+    "criminal-law-i-transitioning-from-ipc-to-bns": "/share/criminal-law-i-bns-course-card-v1",
+  };
+  const shareUrl = `${SEO_CONFIG.siteUrl}${courseShareUrls[course.slug] || `/courses/${course.slug}`}`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
