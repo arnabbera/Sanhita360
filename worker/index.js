@@ -1783,7 +1783,7 @@ export default {
 
     // Give social crawlers a standalone HTML document rather than the SPA shell.
     // This avoids X selecting the generic homepage metadata for this route.
-    if (url.pathname.replace(/\\/$/, "") === consumerClassPath && isSocialCrawler) {
+    if ((url.pathname === consumerClassPath || url.pathname === `${consumerClassPath}/`) && isSocialCrawler) {
       return Response.redirect(`${url.origin}${consumerClassSharePath}`, 302);
     }
     if (url.pathname === consumerClassSharePath) {
