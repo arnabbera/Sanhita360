@@ -116,6 +116,7 @@ export default function FrozenBankAccountPage() {
         <LegalUpdateShare
           canonicalPath={path}
           shareVersion="bank-freeze-bnss-v2"
+          shareUrlOverride="https://www.sanhita360.com/share/bank-account-frozen-bnss-card-v1"
           message="Bank account frozen during an investigation? Understand the relevant BNSS provisions on seizure, attachment and court procedure. Read Sanhita360's guide."
         />
       </article>
