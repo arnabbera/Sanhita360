@@ -1813,7 +1813,7 @@ export default {
     // Dedicated X/Open Graph preview for the consumer-case drafting class.
     // Keep this exact route ahead of the generic public-page fallback.
     if (
-      url.pathname.replace(/\\/$/, "") === "/online-classes/draft-and-file-consumer-case" &&
+      url.pathname.replace(/\/$/, "") === "/online-classes/draft-and-file-consumer-case" &&
       assetResponse.headers.get("content-type")?.includes("text/html")
     ) {
       const canonicalUrl = `${url.origin}/online-classes/draft-and-file-consumer-case`;
