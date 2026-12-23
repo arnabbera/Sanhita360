@@ -519,7 +519,10 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const shareUrl = course.slug === "public-international-law"\n    ? `${SEO_CONFIG.siteUrl}/share/public-international-law-card-v1`\n    : `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
+  const shareUrl =
+    course.slug === "public-international-law"
+      ? `${SEO_CONFIG.siteUrl}/share/public-international-law-card-v1`
+      : `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
