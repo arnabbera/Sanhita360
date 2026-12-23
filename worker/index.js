@@ -1776,6 +1776,43 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const bailArticlePath = "/legal-remedies/bail-application-after-fir-bnss";
+    const bailArticleSharePath = "/share/bail-application-after-fir-bnss-card-v1";
+    if (url.pathname === bailArticleSharePath) {
+      const canonicalUrl = `${url.origin}${bailArticlePath}`;
+      const imageUrl = `${url.origin}/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg?v=20261223`;
+      const title = "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023 | Sanhita360";
+      const description = "Understand the statutory provisions on arrest and bail after an FIR under the Bharatiya Nagarik Suraksha Sanhita, 2023, including regular bail, anticipatory bail and default bail.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Bail application after an FIR under the BNSS, 2023 — Sanhita360">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Bail Application After an FIR</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
     const consumerClassPath = "/online-classes/draft-and-file-consumer-case";
     const consumerClassSharePath = "/share/consumer-case-class-card-v4";
     const userAgent = request.headers.get("user-agent") || "";
