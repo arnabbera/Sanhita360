@@ -1776,6 +1776,54 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const consumerClassPath = "/online-classes/draft-and-file-consumer-case";
+    const consumerClassSharePath = "/share/consumer-case-class-card-v4";
+    const userAgent = request.headers.get("user-agent") || "";
+    const isSocialCrawler = /Twitterbot|facebookexternalhit|Facebot|LinkedInBot|Slackbot/i.test(userAgent);
+
+    // Give social crawlers a standalone HTML document rather than the SPA shell.
+    // This avoids X selecting the generic homepage metadata for this route.
+    if (url.pathname.replace(/\\/$/, "") === consumerClassPath && isSocialCrawler) {
+      return Response.redirect(`${url.origin}${consumerClassSharePath}`, 302);
+    }
+    if (url.pathname === consumerClassSharePath) {
+      const canonicalUrl = `${url.origin}${consumerClassPath}`;
+      const imageUrl = `${url.origin}/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261223`;
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Draft and File a Consumer Case | Sanhita360 Online Class</title>
+<meta name="description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="How to Draft and File a Consumer Case | Sanhita360 Online Class">
+<meta property="og:description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Sanhita360 online class: Draft and File a Consumer Case">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Draft and File a Consumer Case | Sanhita360 Online Class">
+<meta name="twitter:description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Draft and File a Consumer Case</a>…</p></body>
+</html>`;
+      return new Response(html, {
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "public, max-age=300, s-maxage=300",
+          "x-robots-tag": "noindex",
+        },
+      });
+    }
     if (url.pathname.startsWith("/api/")) {
       try {
         if (["/api/legal-remedies/likes", "/api/legal-updates/likes", "/api/law-courses/likes"].includes(url.pathname)) {
