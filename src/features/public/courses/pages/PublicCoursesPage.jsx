@@ -54,16 +54,30 @@ const SHARE_MESSAGE =
 // HELPERS
 // =========================================================
 
-const getCourseImage = (
-  course,
-) =>
-  course?.thumbnailUrl ||
-  course?.desktopImageUrl ||
-  course?.imageUrl ||
-  course?.media?.thumbnailUrl ||
-  course?.media?.desktopImageUrl ||
-  course?.media?.imageUrl ||
-  "";
+const COURSE_THUMBNAILS = {
+  "criminal-law-i-transitioning-from-ipc-to-bns":
+    "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "public-international-law":
+    "/images/courses/public-international-law.jpeg",
+  "environmental-law":
+    "/images/courses/Environmental-Law.jpeg",
+};
+
+const getCourseImage = (course) => {
+  const storedImage =
+    course?.thumbnailUrl ||
+    course?.desktopImageUrl ||
+    course?.imageUrl ||
+    course?.media?.thumbnailUrl ||
+    course?.media?.desktopImageUrl ||
+    course?.media?.imageUrl ||
+    "";
+
+  if (storedImage) return storedImage;
+
+  const slug = String(course?.slug || course?.id || "").toLowerCase();
+  return COURSE_THUMBNAILS[slug] || "";
+};
 
 const getCourseUrl = (
   course,
