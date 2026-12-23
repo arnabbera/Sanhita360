@@ -1776,6 +1776,43 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const frozenAccountPath = "/legal-remedies/bank-account-frozen-what-to-do-bnss";
+    const frozenAccountSharePath = "/share/bank-account-frozen-bnss-card-v1";
+    if (url.pathname === frozenAccountSharePath) {
+      const canonicalUrl = `${url.origin}${frozenAccountPath}`;
+      const imageUrl = `${url.origin}/images/Legal%20Remedies/frozen-bank-account.jpeg?v=20261223`;
+      const title = "Bank Account Frozen? What to Do and Legal Remedies Under the BNSS, 2023 | Sanhita360";
+      const description = "Understand the BNSS provisions on police seizure, attachment, production of records and court procedure when a bank account is frozen during an investigation.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Bank account frozen — legal remedies under BNSS, 2023">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Bank Account Frozen? Legal Remedies</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
     const bailArticlePath = "/legal-remedies/bail-application-after-fir-bnss";
     const bailArticleSharePath = "/share/bail-application-after-fir-bnss-card-v1";
     if (url.pathname === bailArticleSharePath) {
