@@ -3,12 +3,12 @@ import { FaFacebookF, FaHeart, FaTwitter, FaWhatsapp } from "react-icons/fa";
 
 const SITE_URL = "https://www.sanhita360.com";
 
-export default function LegalUpdateShare({ canonicalPath, message, shareVersion }) {
+export default function LegalUpdateShare({ canonicalPath, message, shareVersion, shareUrlOverride }) {
   const [likes, setLikes] = useState(null);
   const [liked, setLiked] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const shareUrl = `${SITE_URL}${canonicalPath}?share=${encodeURIComponent(shareVersion)}`;
+  const shareUrl = shareUrlOverride || `${SITE_URL}${canonicalPath}?share=${encodeURIComponent(shareVersion)}`;
 
   useEffect(() => {
     let active = true;
