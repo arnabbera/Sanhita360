@@ -106,6 +106,7 @@ export default function BailApplicationAfterFIRPage() {
         <LegalUpdateShare
           canonicalPath={path}
           shareVersion="bail-after-fir-bnss-v2"
+          shareUrlOverride="https://www.sanhita360.com/share/bail-application-after-fir-bnss-card-v1"
           message="What does the law provide for bail after an FIR? Read Sanhita360’s statutory guide to arrest, regular bail, anticipatory bail and default bail under the BNSS, 2023."
         />
       </article>
