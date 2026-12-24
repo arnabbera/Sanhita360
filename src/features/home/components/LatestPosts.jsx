@@ -1089,7 +1089,7 @@ const LatestPosts = () => {
 const FiitjeeChennai92ParentsCaseStudyCard = () => (
   <article className="ns-post-card">
     <Link to="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund" className="ns-post-image-link" aria-label="Read FIITJEE Chennai 92 parents refund case study">
-      <img src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.jpeg?v=20261224" alt="Illustrative FIITJEE coaching consumer dispute" loading="lazy" />
+      <img src="/images/case-study/fiitjee-chennai-92-parents.jpeg?v=20261224" alt="Illustrative FIITJEE coaching consumer dispute" loading="lazy" />
     </Link>
     <div className="ns-post-card-body">
       <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />24 Dec 2026</span></div>
