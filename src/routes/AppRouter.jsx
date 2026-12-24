@@ -28,6 +28,7 @@ import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBen
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
 import ZeroFirEFirBnssPage from "../features/public/legal/pages/ZeroFirEFirBnssPage";
 import BailApplicationAfterFIRPage from "../features/public/legal/pages/BailApplicationAfterFIRPage";
+import AnticipatoryBailBnssPage from "../features/public/legal/pages/AnticipatoryBailBnssPage";
 import TortsFreeChapter from "../features/student/learning/pages/TortsFreeChapter";
 import { CriminalLawFreeLesson } from "../features/public/courses/components/CriminalLawEnrollment";
 import { useEffect } from "react";
@@ -282,6 +283,7 @@ export default function AppRouter() {
       <Route path="/legal-remedies/section-156-3-crpc-section-175-3-bnss" element={<Section175BnssPage />} />
       <Route path="/legal-remedies/zero-fir-e-fir-section-173-bnss" element={<ZeroFirEFirBnssPage />} />
       <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
+      <Route path="/legal-remedies/anticipatory-bail-section-482-bnss" element={<AnticipatoryBailBnssPage />} />
       <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
 
       {/* =====================================================
