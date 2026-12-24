@@ -1,10 +1,8 @@
 name: Auto-Generate Legal Article
 
 on:
-  # Run every Monday at 9:00 AM UTC
   schedule:
     - cron: "0 9 * * 1"
-  # Allow manual trigger with custom topic/slug
   workflow_dispatch:
     inputs:
       topic:
@@ -15,6 +13,10 @@ on:
         description: "URL slug (kebab-case)"
         required: true
         default: "offence-classification-bnss-bns"
+      model:
+        description: "GitHub Models model ID"
+        required: false
+        default: "deepseek/DeepSeek-R1"
 
 permissions:
   contents: write
@@ -24,19 +26,22 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Generate article with DeepSeek
+      - name: Generate article with GitHub Models
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ARTICLE_TOPIC: ${{ github.event.inputs.topic || 'Difference Between Bailable, Non-Bailable, Cognizable and Non-Cognizable Offences Under BNSS and BNS, 2023' }}
           ARTICLE_SLUG: ${{ github.event.inputs.slug || 'offence-classification-bnss-bns' }}
+          ARTICLE_MODEL: ${{ github.event.inputs.model || 'deepseek/DeepSeek-R1' }}
         run: node scripts/generate-article.mjs
 
       - name: Patch router and listing
@@ -47,6 +52,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add .
-          git diff --cached --quiet && echo "No changes to commit" && exit 0
-          git commit -m "Auto-generate article: ${{ github.event.inputs.topic || 'offence-classification-bnss-bns' }}"
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Auto-generate article: ${{ github.event.inputs.slug || 'offence-classification-bnss-bns' }}"
           git push
