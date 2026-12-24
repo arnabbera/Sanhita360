@@ -3,6 +3,15 @@ import { FaCalendarAlt, FaArrowRight, FaTwitter } from "react-icons/fa";
 
 export const legalRemediesUpdates = [
   {
+    id: 14,
+    category: "Criminal Procedure & Remedies",
+    title: "Quashing of an FIR Under Section 528 BNSS (Formerly Section 482 CrPC): Grounds and High Court Procedure",
+    date: "24 Dec 2026",
+    description: "A guide to the High Court's inherent powers, Bhajan Lal categories, the Rajiv Thapar four-step test, settlement-based quashing and the procedure for filing a petition.",
+    link: "/legal-remedies/quashing-fir-section-528-bnss",
+    image: "/images/Legal%20Remedies/police-refuse-fir-remedies.jpg",
+  },
+  {
     id: 13,
     category: "Criminal Procedure & Remedies",
     title: "Anticipatory Bail Under Section 482 BNSS (Formerly Section 438 CrPC): When, Where, and How to Apply",
