@@ -20,14 +20,14 @@ const sources = [
 
 export default function FiitjeeChennai92ParentsCaseStudyPage(){
  return <>
-  <SEO title="FIITJEE Ordered to Refund ₹92 Lakh to 92 Chennai Parents with 12% Interest | Sanhita360 Case Study" description="Case study of the Chennai North District Consumer Commission's reported direction to FIITJEE to refund ₹92 lakh in caution deposits to 92 parents, with 12% annual interest, compensation and costs after coaching stopped." image="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.jpeg?v=20261224?v=20261224" />
+  <SEO title="FIITJEE Ordered to Refund ₹92 Lakh to 92 Chennai Parents with 12% Interest | Sanhita360 Case Study" description="Case study of the Chennai North District Consumer Commission's reported direction to FIITJEE to refund ₹92 lakh in caution deposits to 92 parents, with 12% annual interest, compensation and costs after coaching stopped." image="/images/case-study/fiitjee-chennai-92-parents.jpeg?v=20261224" />
   <Header/>
   <main className="f92-case">
    <header className="f92-hero"><div className="f92-wrap">
     <Link className="f92-back" to="/case-studies"><FaArrowLeft/> Back to Case Studies</Link>
     <div className="f92-kicker"><FaGavel/> Consumer Protection · Case Study</div>
     <h1>FIITJEE Ordered to Refund ₹92 Lakh to 92 Chennai Parents with 12% Interest After Coaching Stopped</h1>
-    <img className="f92-thumb" src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.jpeg?v=20261224" alt="Illustrative FIITJEE coaching consumer dispute image" loading="eager"/><p className="f92-image-note">Illustrative image from a separate FIITJEE consumer dispute; not a photograph of the Chennai complainants or the Commission proceedings.</p>
+    <img className="f92-thumb" src="/images/case-study/fiitjee-chennai-92-parents.jpeg?v=20261224" alt="FIITJEE Chennai 92 parents consumer commission refund case study" loading="eager"/>
     <p className="f92-lead">A consumer commission in Chennai reportedly directed FIITJEE Limited to refund ₹1 lakh each to 92 parents who had paid caution deposits for a two-year integrated engineering entrance coaching programme. The direction followed the discontinuation of coaching during the programme's final phase.</p>
     <div className="f92-facts">
      <span><b>Forum:</b> Chennai North District Consumer Disputes Redressal Commission</span>
