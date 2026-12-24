@@ -2,6 +2,15 @@ import { Link } from "react-router-dom";
 import { FaCalendarAlt, FaArrowRight, FaTwitter } from "react-icons/fa";
 
 export const legalRemediesUpdates = [
+  {
+    id: 12,
+    category: "Criminal Procedure & Remedies",
+    title: "Zero FIR and e-FIR Under Section 173 BNSS: How to File a Complaint From Anywhere in India",
+    date: "24 Dec 2026",
+    description: "A bare-act-based guide to reporting cognizable offences irrespective of territorial area, electronic communication, the three-day signature requirement, free FIR copy and remedies if police refuse to record information.",
+    link: "/legal-remedies/zero-fir-e-fir-section-173-bnss",
+    image: "/images/Legal%20Remedies/section-175-bnss.jpg",
+  },
   { id: 11, category: "Banking & Criminal Procedure", title: "Bank Account Frozen? What to Do and Legal Remedies Under the BNSS, 2023", date: "21 Dec 2026", description: "Understand the BNSS provisions on police seizure, attachment, production of records and Court procedure when a bank account is frozen.", link: "/legal-remedies/bank-account-frozen-what-to-do-bnss", shareLink: "https://www.sanhita360.com/share/bank-account-frozen-bnss-card-v1", image: "/images/Legal%20Remedies/frozen-bank-account.jpeg" },
   { id: 10, category: "Criminal Procedure & Remedies", title: "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023", date: "20 Dec 2026", description: "A bare-act-based guide to bailable and non-bailable offences, regular bail, anticipatory bail, default bail and bonds under the BNSS, with BNS classification references.", link: "/legal-remedies/bail-application-after-fir-bnss", shareLink: "https://www.sanhita360.com/share/bail-application-after-fir-bnss-card-v1", image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg" },
   { id: 9, category: "Property & Buyer Protection", title: "How to Verify Property Title and Avoid Fraud Before You Buy Your Dream Home", date: "27 Oct 2026", description: "Check title deeds, hidden mortgages, possession and approvals before committing your savings.", link: "/legal-remedies/verify-property-title-avoid-fraud-before-buying-home", image: "/images/legal-updates/property-title-verification-v2.jpg" },
