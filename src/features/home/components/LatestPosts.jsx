@@ -1086,6 +1086,23 @@ const LatestPosts = () => {
 };
 
 
+const FiitjeeChennai92ParentsCaseStudyCard = () => (
+  <article className="ns-post-card">
+    <Link to="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund" className="ns-post-image-link" aria-label="Read FIITJEE Chennai 92 parents refund case study">
+      <img src="/images/case-study/hyderabad-man-pays-rs-3-25-lakh-to-fiitjee.jpeg?v=20261224" alt="Illustrative FIITJEE coaching consumer dispute" loading="lazy" />
+    </Link>
+    <div className="ns-post-card-body">
+      <div className="ns-post-meta"><span><FaTag />Case Study</span><span><FaCalendarAlt />24 Dec 2026</span></div>
+      <h3><Link to="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund">FIITJEE Ordered to Refund ₹92 Lakh to 92 Chennai Parents with 12% Interest</Link></h3>
+      <p>Chennai North District Consumer Commission reportedly directs refund of ₹1 lakh caution deposits to 92 parents after coaching stopped during the final phase of a two-year programme.</p>
+      <div className="ns-case-card-actions">
+        <Link to="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund" className="ns-post-read-more">Read Case Study <FaArrowRight /></Link>
+        <a className="ns-case-tweet" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("FIITJEE Ordered to Refund ₹92 Lakh to 92 Chennai Parents — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com/case-studies/fiitjee-chennai-92-parents-92-lakh-refund")}`} target="_blank" rel="noopener noreferrer" aria-label="Share FIITJEE Chennai case study on X"><FaTwitter aria-hidden="true" /> Tweet</a>
+      </div>
+    </div>
+  </article>
+);
+
 export const CaseStudiesIndexPage = () => (
   <main className="ns-latest-posts">
     <div className="ns-latest-posts-container">
@@ -1110,6 +1127,7 @@ export const CaseStudiesIndexPage = () => (
           <PnbAuctionPropertyNoPossessionCaseStudyCard />
           <AmazonIphoneSoapDeliveryCaseStudyCard />
           <FiitjeeCoachingFeeRefundCaseStudyCard />
+          <FiitjeeChennai92ParentsCaseStudyCard />
           <AmritsarDelhiBusDelayCaseStudyCard />
           <NidhiDeviMishraCaseStudyCard />
           <OdishaAutoFareOverchargeCaseStudyCard />
