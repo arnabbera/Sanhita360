@@ -54,16 +54,36 @@ const SHARE_MESSAGE =
 // HELPERS
 // =========================================================
 
-const getCourseImage = (
-  course,
-) =>
-  course?.thumbnailUrl ||
-  course?.desktopImageUrl ||
-  course?.imageUrl ||
-  course?.media?.thumbnailUrl ||
-  course?.media?.desktopImageUrl ||
-  course?.media?.imageUrl ||
-  "";
+const COURSE_THUMBNAILS = {
+  "criminal-law-i-transitioning-from-ipc-to-bns":
+    "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "public-international-law":
+    "/images/courses/public-international-law.jpeg",
+  "environmental-law":
+    "/images/courses/Environmental-Law.jpeg",
+};
+
+const getCourseImage = (course) => {
+  const storedImage =
+    course?.thumbnailUrl ||
+    course?.desktopImageUrl ||
+    course?.imageUrl ||
+    course?.media?.thumbnailUrl ||
+    course?.media?.desktopImageUrl ||
+    course?.media?.imageUrl ||
+    "";
+
+  const slug = String(course?.slug || course?.id || "")
+    .toLowerCase()
+    .trim();
+  const titleSlug = String(course?.title || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  // Prefer the verified local asset for mapped courses. A stale or malformed
+  // image URL stored in Firestore must not hide the correct card thumbnail.
+  return COURSE_THUMBNAILS[slug] || COURSE_THUMBNAILS[titleSlug] || storedImage;
+};
 
 const getCourseUrl = (
   course,

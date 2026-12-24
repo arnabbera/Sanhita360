@@ -45,16 +45,26 @@ import useCoursePricing, { formatINR } from "../../../../hooks/useCoursePricing"
 // HELPERS
 // =========================================================
 
-const getDesktopImage = (
-  course,
-) =>
-  course?.desktopImageUrl ||
-  course?.thumbnailUrl ||
-  course?.imageUrl ||
-  course?.media?.desktopImageUrl ||
-  course?.media?.thumbnailUrl ||
-  course?.media?.imageUrl ||
-  "";
+const COURSE_THUMBNAILS = {
+  "public-international-law": "/images/courses/public-international-law.jpeg",
+  "environmental-law": "/images/courses/Environmental-Law.jpeg",
+  "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+};
+
+const getDesktopImage = (course) => {
+  const slug = String(course?.slug || course?.id || "").toLowerCase().trim();
+  const verifiedThumbnail = COURSE_THUMBNAILS[slug];
+  return (
+    verifiedThumbnail ||
+    course?.desktopImageUrl ||
+    course?.thumbnailUrl ||
+    course?.imageUrl ||
+    course?.media?.desktopImageUrl ||
+    course?.media?.thumbnailUrl ||
+    course?.media?.imageUrl ||
+    ""
+  );
+};
 
 const getRobots = (
   course,
@@ -246,12 +256,15 @@ export default function PublicCourseDetailsPage() {
         "law notes",
       ].filter(Boolean);
 
+      const courseThumbnailBySlug = {
+        "public-international-law": "/images/courses/public-international-law.jpeg",
+        "environmental-law": "/images/courses/Environmental-Law.jpeg",
+        "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+      };
       const image =
-        course?.seo
-          ?.ogImageUrl ||
-        getDesktopImage(
-          course,
-        );
+        courseThumbnailBySlug[course.slug] ||
+        course?.seo?.ogImageUrl ||
+        getDesktopImage(course);
 
       return {
         title,
@@ -520,7 +533,12 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const shareUrl = `${SEO_CONFIG.siteUrl}/courses/${course.slug}`;
+  const courseShareUrls = {
+    "public-international-law": "/share/public-international-law-card-v1",
+    "environmental-law": "/share/environmental-law-course-card-v1",
+    "criminal-law-i-transitioning-from-ipc-to-bns": "/share/criminal-law-i-bns-course-card-v1",
+  };
+  const shareUrl = `${SEO_CONFIG.siteUrl}${courseShareUrls[course.slug] || `/courses/${course.slug}`}`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);

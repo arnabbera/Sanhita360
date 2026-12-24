@@ -182,7 +182,7 @@ export default function LiveOnlineClassesPage() {
                     </Link>
                     <a
                       className="ns-live-course-x-share"
-                      href={`https://twitter.com/intent/tweet?url=${encodeURIComponent("https://www.sanhita360.com/online-classes/draft-and-file-consumer-case")}&text=${encodeURIComponent("Learn how to draft and file a consumer case with Sanhita360. Explore this practical online class: ")}`}
+                      href={`https://twitter.com/intent/tweet?url=${encodeURIComponent("https://www.sanhita360.com/share/consumer-case-class-card-v4")}&text=${encodeURIComponent("Learn how to draft and file a consumer case with Sanhita360. Explore this practical online class: ")}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Share this consumer case online class on X"

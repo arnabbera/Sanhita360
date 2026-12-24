@@ -41,6 +41,13 @@ const STATIC_PAGE_SOCIAL_META = {
 };
 
 const LEGAL_UPDATE_SOCIAL_META = {
+  "/online-classes/draft-and-file-consumer-case": {
+    title: "How to Draft and File a Consumer Case | Sanhita360 Online Class",
+    description: "Learn how to identify the right Consumer Commission, prepare a consumer complaint, organise supporting documents and present the case for admission.",
+    image: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261222",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/case-studies/kolkata-builder-delayed-flat-possession-refund": {
     title: "Kolkata Builder Ordered to Refund Homebuyers After Flat Construction Delay | Sanhita360",
     description: "Kolkata consumer commission orders refund of ₹6.80 lakh and ₹11,500 documentation charges, with ₹50,000 compensation and ₹10,000 legal costs after delayed flat possession.",
@@ -1769,6 +1776,216 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const courseSocialCards = {
+      "/share/environmental-law-course-card-v1": {
+        path: "/courses/environmental-law",
+        image: "/images/courses/Environmental-Law.jpeg?v=20261223",
+        title: "Environmental Law Course | Sanhita360",
+        description: "Study environmental law, including environmental principles, pollution control, biodiversity, sustainable development and environmental protection in India.",
+        alt: "Environmental Law course — Sanhita360",
+      },
+      "/share/criminal-law-i-bns-course-card-v1": {
+        path: "/courses/criminal-law-i-transitioning-from-ipc-to-bns",
+        image: "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg?v=20261223",
+        title: "Criminal Law I: Transitioning from IPC to BNS | Sanhita360",
+        description: "Study the transition from the Indian Penal Code to the Bharatiya Nyaya Sanhita, 2023, with structured criminal law learning materials at Sanhita360.",
+        alt: "Criminal Law I — Transitioning from IPC to BNS course — Sanhita360",
+      },
+    };
+    const courseSocialCard = courseSocialCards[url.pathname];
+    if (courseSocialCard) {
+      const canonicalUrl = `${url.origin}${courseSocialCard.path}`;
+      const imageUrl = `${url.origin}${courseSocialCard.image}`;
+      const { title, description, alt } = courseSocialCard;
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="${alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">${title}</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
+    const publicInternationalLawPath = "/courses/public-international-law";
+    const publicInternationalLawSharePath = "/share/public-international-law-card-v1";
+    if (url.pathname === publicInternationalLawSharePath) {
+      const canonicalUrl = `${url.origin}${publicInternationalLawPath}`;
+      const imageUrl = `${url.origin}/images/courses/public-international-law.jpeg?v=20261223`;
+      const title = "Public International Law Course | Sanhita360";
+      const description = "Study public international law through eight structured units covering sources, States, jurisdiction, treaties, dispute settlement and the United Nations.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Public International Law course — Sanhita360">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Public International Law</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
+    const frozenAccountPath = "/legal-remedies/bank-account-frozen-what-to-do-bnss";
+    const frozenAccountSharePath = "/share/bank-account-frozen-bnss-card-v1";
+    if (url.pathname === frozenAccountSharePath) {
+      const canonicalUrl = `${url.origin}${frozenAccountPath}`;
+      const imageUrl = `${url.origin}/images/Legal%20Remedies/frozen-bank-account.jpeg?v=20261223`;
+      const title = "Bank Account Frozen? What to Do and Legal Remedies Under the BNSS, 2023 | Sanhita360";
+      const description = "Understand the BNSS provisions on police seizure, attachment, production of records and court procedure when a bank account is frozen during an investigation.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Bank account frozen — legal remedies under BNSS, 2023">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Bank Account Frozen? Legal Remedies</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
+    const bailArticlePath = "/legal-remedies/bail-application-after-fir-bnss";
+    const bailArticleSharePath = "/share/bail-application-after-fir-bnss-card-v1";
+    if (url.pathname === bailArticleSharePath) {
+      const canonicalUrl = `${url.origin}${bailArticlePath}`;
+      const imageUrl = `${url.origin}/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg?v=20261223`;
+      const title = "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023 | Sanhita360";
+      const description = "Understand the statutory provisions on arrest and bail after an FIR under the Bharatiya Nagarik Suraksha Sanhita, 2023, including regular bail, anticipatory bail and default bail.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Bail application after an FIR under the BNSS, 2023 — Sanhita360">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Bail Application After an FIR</a>…</p></body>
+</html>`;
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
+    }
+
+    const consumerClassPath = "/online-classes/draft-and-file-consumer-case";
+    const consumerClassSharePath = "/share/consumer-case-class-card-v4";
+    const userAgent = request.headers.get("user-agent") || "";
+    const isSocialCrawler = /Twitterbot|facebookexternalhit|Facebot|LinkedInBot|Slackbot/i.test(userAgent);
+
+    // Give social crawlers a standalone HTML document rather than the SPA shell.
+    // This avoids X selecting the generic homepage metadata for this route.
+    if (
+      url.pathname === consumerClassSharePath ||
+      ((url.pathname === consumerClassPath || url.pathname === `${consumerClassPath}/`) && isSocialCrawler)
+    ) {
+      const canonicalUrl = `${url.origin}${consumerClassPath}`;
+      const imageUrl = `${url.origin}/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261223`;
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Draft and File a Consumer Case | Sanhita360 Online Class</title>
+<meta name="description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="How to Draft and File a Consumer Case | Sanhita360 Online Class">
+<meta property="og:description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Sanhita360 online class: Draft and File a Consumer Case">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Draft and File a Consumer Case | Sanhita360 Online Class">
+<meta name="twitter:description" content="Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.">
+<meta name="twitter:image" content="${imageUrl}">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">Sanhita360: Draft and File a Consumer Case</a>…</p></body>
+</html>`;
+      return new Response(html, {
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "public, max-age=300, s-maxage=300",
+          "x-robots-tag": "noindex",
+        },
+      });
+    }
     if (url.pathname.startsWith("/api/")) {
       try {
         if (["/api/legal-remedies/likes", "/api/legal-updates/likes", "/api/law-courses/likes"].includes(url.pathname)) {
@@ -1802,6 +2019,28 @@ export default {
       }
     }
     const assetResponse = await env.ASSETS.fetch(request);
+
+    // Dedicated X/Open Graph preview for the consumer-case drafting class.
+    // Keep this exact route ahead of the generic public-page fallback.
+    if (
+      url.pathname.replace(/\/$/, "") === "/online-classes/draft-and-file-consumer-case" &&
+      assetResponse.headers.get("content-type")?.includes("text/html")
+    ) {
+      const canonicalUrl = `${url.origin}/online-classes/draft-and-file-consumer-case`;
+      const socialUrl = `${canonicalUrl}?share=consumer-class-preview-v3`;
+      return rewriteCourseSocialMetadata(
+        assetResponse,
+        {
+          title: "How to Draft and File a Consumer Case | Sanhita360 Online Class",
+          description: "Learn how to draft and file a consumer complaint in India. Explore the practical Sanhita360 online class.",
+          image: `${url.origin}/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg?v=20261223`,
+          imageWidth: 1200,
+          imageHeight: 675,
+        },
+        canonicalUrl,
+        socialUrl,
+      );
+    }
     if (
       /^\/?$/.test(url.pathname) &&
       assetResponse.headers.get("content-type")?.includes("text/html")
@@ -1919,7 +2158,9 @@ export default {
       const shareVersion = url.searchParams.get("share");
       const socialUrl = shareVersion
         ? `${canonicalUrl}?share=${encodeURIComponent(shareVersion)}`
-        : canonicalUrl;
+        : legalUpdatePath === "/online-classes/draft-and-file-consumer-case"
+          ? `${canonicalUrl}?share=consumer-class-card-v2`
+          : canonicalUrl;
 
       return rewriteCourseSocialMetadata(
         assetResponse,

@@ -13,6 +13,7 @@ import OdishaAutoFareOverchargeCaseStudyPage from "../features/public/caseStudie
 import ChandigarhCafeSodaMrpCaseStudyPage from "../features/public/caseStudies/ChandigarhCafeSodaMrpCaseStudyPage";
 import AmritsarDelhiBusDelayCaseStudyPage from "../features/public/caseStudies/AmritsarDelhiBusDelayCaseStudyPage";
 import FiitjeeCoachingFeeRefundCaseStudyPage from "../features/public/caseStudies/FiitjeeCoachingFeeRefundCaseStudyPage";
+import FiitjeeChennai92ParentsCaseStudyPage from "../features/public/caseStudies/FiitjeeChennai92ParentsCaseStudyPage";
 import AmazonIphoneSoapDeliveryCaseStudyPage from "../features/public/caseStudies/AmazonIphoneSoapDeliveryCaseStudyPage";
 import PnbAuctionPropertyNoPossessionCaseStudyPage from "../features/public/caseStudies/PnbAuctionPropertyNoPossessionCaseStudyPage";
 import SeniorCitizenGiftDeedMaintenanceCaseStudyPage from "../features/public/caseStudies/SeniorCitizenGiftDeedMaintenanceCaseStudyPage";
@@ -26,7 +27,11 @@ import GwaliorOlaElectricBatteryWarrantyCaseStudyPage from "../features/public/c
 import PropertyTitleVerificationPage from "../features/public/legal/pages/PropertyTitleVerificationPage";
 import WestBengalTenantEvictionPage from "../features/public/legal/pages/WestBengalTenantEvictionPage";
 import Section175BnssPage from "../features/public/legal/pages/Section175BnssPage";
+import ZeroFirEFirBnssPage from "../features/public/legal/pages/ZeroFirEFirBnssPage";
+import QuashingFirSection528BnssPage from "../features/public/legal/pages/QuashingFirSection528BnssPage";
+import OffenceClassificationBnssBnsPage from "../features/public/legal/pages/OffenceClassificationBnssBnsPage";
 import BailApplicationAfterFIRPage from "../features/public/legal/pages/BailApplicationAfterFIRPage";
+import AnticipatoryBailBnssPage from "../features/public/legal/pages/AnticipatoryBailBnssPage";
 import TortsFreeChapter from "../features/student/learning/pages/TortsFreeChapter";
 import { CriminalLawFreeLesson } from "../features/public/courses/components/CriminalLawEnrollment";
 import { useEffect } from "react";
@@ -214,6 +219,7 @@ export default function AppRouter() {
       <Route path="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" element={<ChandigarhCafeSodaMrpCaseStudyPage />} />
       <Route path="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" element={<AmritsarDelhiBusDelayCaseStudyPage />} />
       <Route path="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" element={<FiitjeeCoachingFeeRefundCaseStudyPage />} />
+      <Route path="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund" element={<FiitjeeChennai92ParentsCaseStudyPage />} />
       <Route path="/case-studies/amazon-iphone-15-soap-delivery-refund" element={<AmazonIphoneSoapDeliveryCaseStudyPage />} />
       <Route path="/case-studies/pnb-auction-property-no-possession-refund" element={<PnbAuctionPropertyNoPossessionCaseStudyPage />} />
       <Route path="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" element={<SeniorCitizenGiftDeedMaintenanceCaseStudyPage />} />
@@ -279,7 +285,11 @@ export default function AppRouter() {
       <Route path="/legal-remedies/verify-property-title-avoid-fraud-before-buying-home" element={<PropertyTitleVerificationPage />} />
       <Route path="/legal-remedies/west-bengal-tenant-eviction-section-6" element={<WestBengalTenantEvictionPage />} />
       <Route path="/legal-remedies/section-156-3-crpc-section-175-3-bnss" element={<Section175BnssPage />} />
+      <Route path="/legal-remedies/zero-fir-e-fir-section-173-bnss" element={<ZeroFirEFirBnssPage />} />
+      <Route path="/legal-remedies/quashing-fir-section-528-bnss" element={<QuashingFirSection528BnssPage />} />
+      <Route path="/legal-remedies/bailable-non-bailable-cognizable-non-cognizable-offences-bnss-bns" element={<OffenceClassificationBnssBnsPage />} />
       <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
+      <Route path="/legal-remedies/anticipatory-bail-section-482-bnss" element={<AnticipatoryBailBnssPage />} />
       <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
 
       {/* =====================================================

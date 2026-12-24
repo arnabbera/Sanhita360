@@ -2,8 +2,44 @@ import { Link } from "react-router-dom";
 import { FaCalendarAlt, FaArrowRight, FaTwitter } from "react-icons/fa";
 
 export const legalRemediesUpdates = [
-  { id: 11, category: "Banking & Criminal Procedure", title: "Bank Account Frozen? What to Do and Legal Remedies Under the BNSS, 2023", date: "21 Dec 2026", description: "Understand the BNSS provisions on police seizure, attachment, production of records and Court procedure when a bank account is frozen.", link: "/legal-remedies/bank-account-frozen-what-to-do-bnss", image: "/images/Legal%20Remedies/frozen-bank-account.jpeg" },
-  { id: 10, category: "Criminal Procedure & Remedies", title: "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023", date: "20 Dec 2026", description: "A bare-act-based guide to bailable and non-bailable offences, regular bail, anticipatory bail, default bail and bonds under the BNSS, with BNS classification references.", link: "/legal-remedies/bail-application-after-fir-bnss", image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg" },
+  {
+    id: 15,
+    category: "Criminal Law & Procedure",
+    title: "Difference Between Bailable, Non-Bailable, Cognizable & Non-Cognizable Offences Under BNSS & BNS, 2023",
+    date: "24 Dec 2026",
+    description: "A bare-act-based explanation of Section 2 BNSS, the First Schedule, police arrest powers, non-cognizable investigation and bail rights under Sections 173, 174, 175, 478 and 480.",
+    link: "/legal-remedies/bailable-non-bailable-cognizable-non-cognizable-offences-bnss-bns",
+    image: "/images/Legal%20Remedies/police-refuse-fir-remedies.jpg",
+  },
+  {
+    id: 14,
+    category: "Criminal Procedure & Remedies",
+    title: "Quashing of an FIR Under Section 528 BNSS (Formerly Section 482 CrPC): Grounds and High Court Procedure",
+    date: "24 Dec 2026",
+    description: "A guide to the High Court's inherent powers, Bhajan Lal categories, the Rajiv Thapar four-step test, settlement-based quashing and the procedure for filing a petition.",
+    link: "/legal-remedies/quashing-fir-section-528-bnss",
+    image: "/images/Legal%20Remedies/police-refuse-fir-remedies.jpg",
+  },
+  {
+    id: 13,
+    category: "Criminal Procedure & Remedies",
+    title: "Anticipatory Bail Under Section 482 BNSS (Formerly Section 438 CrPC): When, Where, and How to Apply",
+    date: "24 Dec 2026",
+    description: "A bare-act-based guide to pre-arrest bail, the Sessions Court and High Court, conditions under Section 482(2), procedure after arrest and the express exclusion under Section 482(4) BNS offences.",
+    link: "/legal-remedies/anticipatory-bail-section-482-bnss",
+    image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg",
+  },
+  {
+    id: 12,
+    category: "Criminal Procedure & Remedies",
+    title: "Zero FIR and e-FIR Under Section 173 BNSS: How to File a Complaint From Anywhere in India",
+    date: "24 Dec 2026",
+    description: "A bare-act-based guide to reporting cognizable offences irrespective of territorial area, electronic communication, the three-day signature requirement, free FIR copy and remedies if police refuse to record information.",
+    link: "/legal-remedies/zero-fir-e-fir-section-173-bnss",
+    image: "/images/legal-updates/section-175-bnss-v2.jpg",
+  },
+  { id: 11, category: "Banking & Criminal Procedure", title: "Bank Account Frozen? What to Do and Legal Remedies Under the BNSS, 2023", date: "21 Dec 2026", description: "Understand the BNSS provisions on police seizure, attachment, production of records and Court procedure when a bank account is frozen.", link: "/legal-remedies/bank-account-frozen-what-to-do-bnss", shareLink: "https://www.sanhita360.com/share/bank-account-frozen-bnss-card-v1", image: "/images/Legal%20Remedies/frozen-bank-account.jpeg" },
+  { id: 10, category: "Criminal Procedure & Remedies", title: "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023", date: "20 Dec 2026", description: "A bare-act-based guide to bailable and non-bailable offences, regular bail, anticipatory bail, default bail and bonds under the BNSS, with BNS classification references.", link: "/legal-remedies/bail-application-after-fir-bnss", shareLink: "https://www.sanhita360.com/share/bail-application-after-fir-bnss-card-v1", image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg" },
   { id: 9, category: "Property & Buyer Protection", title: "How to Verify Property Title and Avoid Fraud Before You Buy Your Dream Home", date: "27 Oct 2026", description: "Check title deeds, hidden mortgages, possession and approvals before committing your savings.", link: "/legal-remedies/verify-property-title-avoid-fraud-before-buying-home", image: "/images/legal-updates/property-title-verification-v2.jpg" },
   { id: 8, category: "Property & Tenancy", title: "Can a Landlord Evict You at Will? West Bengal Tenancy Rights", date: "20 Oct 2026", description: "Section 6 eviction grounds, court procedure, rent-deposit protections and remedies against unlawful utility cut-offs.", link: "/legal-remedies/west-bengal-tenant-eviction-section-6", image: "/images/legal-updates/west-bengal-tenant-eviction.jpg" },
   {
@@ -244,7 +280,7 @@ const LatestUpdates = () => {
                     <FaArrowRight />
                   </Link>
                   <a
-                    href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(item.title + " — Sanhita360")}&url=${encodeURIComponent("https://www.sanhita360.com" + (item.link || "/posts"))}`}
+                    href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(item.title + " — Sanhita360")}&url=${encodeURIComponent(item.shareLink || ("https://www.sanhita360.com" + (item.link || "/posts")))}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Tweet about: ${item.title}`}
