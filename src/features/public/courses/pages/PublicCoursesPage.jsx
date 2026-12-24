@@ -73,8 +73,6 @@ const getCourseImage = (course) => {
     course?.media?.imageUrl ||
     "";
 
-  if (storedImage) return storedImage;
-
   const slug = String(course?.slug || course?.id || "")
     .toLowerCase()
     .trim();
@@ -82,7 +80,9 @@ const getCourseImage = (course) => {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-  return COURSE_THUMBNAILS[slug] || COURSE_THUMBNAILS[titleSlug] || "";
+  // Prefer the verified local asset for mapped courses. A stale or malformed
+  // image URL stored in Firestore must not hide the correct card thumbnail.
+  return COURSE_THUMBNAILS[slug] || COURSE_THUMBNAILS[titleSlug] || storedImage;
 };
 
 const getCourseUrl = (
