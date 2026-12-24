@@ -1,9 +1,9 @@
 // scripts/generate-article.mjs
-// Generates a legal article JSX component using GitHub Models (no external API key needed).
-// Env (set automatically by GitHub Actions):
+// Generates a legal article JSX component using GitHub Models.
+// Env (set by GitHub Actions):
 //   GITHUB_TOKEN      — built-in Actions token (requires `models: read` permission)
-//   ARTICLE_TOPIC     — optional; defaults to the offence-classification article
-//   ARTICLE_SLUG      — optional; kebab-case slug used for the file name and route
+//   ARTICLE_TOPIC     — optional; article topic
+//   ARTICLE_SLUG      — optional; kebab-case slug used for file name and route
 //   ARTICLE_TITLE     — optional; defaults to ARTICLE_TOPIC
 //   ARTICLE_MODEL     — optional; defaults to "deepseek/DeepSeek-R1"
 
@@ -12,7 +12,9 @@ import path from "node:path";
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 if (!GITHUB_TOKEN) {
-  console.error("Missing GITHUB_TOKEN. Ensure the workflow grants `models: read`.");
+  console.error(
+    "Missing GITHUB_TOKEN. Ensure the workflow maps `GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}` into the step env."
+  );
   process.exit(1);
 }
 
@@ -30,21 +32,23 @@ Write a comprehensive article in JSX format for a React component.
 Follow these rules exactly:
 - Output ONLY the JSX component code. No markdown fences, no explanations, no preamble.
 - The component must be default-exported and named ${pascalCase(SLUG)}Page.
-- Import SEO, Header, Footer, and LegalUpdateShare using the same relative paths as existing pages:
+- Import SEO, Header, Footer, and LegalUpdateShare using these exact paths:
     import { SEO } from "../../../components/SEO";
     import Header from "../../../components/Header";
     import Footer from "../../../components/Footer";
     import LegalUpdateShare from "../../../components/LegalUpdateShare";
-- Wrap the layout as: <><SEO ... /><Header /><main className="legal-article">...</main><Footer /></>
+- Wrap the layout as:
+    <><SEO ... /><Header /><main className="legal-article">...</main><Footer /></>
 - Use <h2> for major sections, <h3> for subsections, <p> for paragraphs,
   <ul>/<li> for lists, <blockquote> for statutory quotations, and <table>
   (with <thead>/<tbody>/<tr>/<th>/<td>) for comparisons.
 - Include a conclusion and a disclaimer paragraph at the end.
 - Cite bare-act provisions accurately (BNSS 2023, BNS 2023). Prefer statutory
   section numbers over case law; if you cite a case, keep it well-known and correct.
-- The SEO component must receive: title, description, and canonical props.
+- The SEO component must receive title, description, and canonical props.
   The canonical URL is https://www.sanhita360.com/legal-remedies/${SLUG}
-- End the article with a <LegalUpdateShare title="..." url="https://www.sanhita360.com/legal-remedies/${SLUG}" /> component.`;
+- End the article with:
+    <LegalUpdateShare title="..." url="https://www.sanhita360.com/legal-remedies/${SLUG}" />`;
 
 const USER_PROMPT = `Write an article on: ${TOPIC}.
 
@@ -117,13 +121,7 @@ if (!jsx.includes("export default") || jsx.length < 800) {
 }
 
 // --- 2. Write the page file ---
-const PAGE_DIR = path.join(
-  "src",
-  "features",
-  "public",
-  "legal",
-  "pages"
-);
+const PAGE_DIR = path.join("src", "features", "public", "legal", "pages");
 const PAGE_PATH = path.join(PAGE_DIR, `${pascalCase(SLUG)}Page.jsx`);
 
 await fs.mkdir(PAGE_DIR, { recursive: true });
