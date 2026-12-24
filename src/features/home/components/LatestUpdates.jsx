@@ -3,6 +3,15 @@ import { FaCalendarAlt, FaArrowRight, FaTwitter } from "react-icons/fa";
 
 export const legalRemediesUpdates = [
   {
+    id: 13,
+    category: "Criminal Procedure & Remedies",
+    title: "Anticipatory Bail Under Section 482 BNSS (Formerly Section 438 CrPC): When, Where, and How to Apply",
+    date: "24 Dec 2026",
+    description: "A bare-act-based guide to pre-arrest bail, the Sessions Court and High Court, conditions under Section 482(2), procedure after arrest and the express exclusion under Section 482(4) BNS offences.",
+    link: "/legal-remedies/anticipatory-bail-section-482-bnss",
+    image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg",
+  },
+  {
     id: 12,
     category: "Criminal Procedure & Remedies",
     title: "Zero FIR and e-FIR Under Section 173 BNSS: How to File a Complaint From Anywhere in India",
