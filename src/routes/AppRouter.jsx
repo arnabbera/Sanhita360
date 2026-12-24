@@ -13,6 +13,7 @@ import OdishaAutoFareOverchargeCaseStudyPage from "../features/public/caseStudie
 import ChandigarhCafeSodaMrpCaseStudyPage from "../features/public/caseStudies/ChandigarhCafeSodaMrpCaseStudyPage";
 import AmritsarDelhiBusDelayCaseStudyPage from "../features/public/caseStudies/AmritsarDelhiBusDelayCaseStudyPage";
 import FiitjeeCoachingFeeRefundCaseStudyPage from "../features/public/caseStudies/FiitjeeCoachingFeeRefundCaseStudyPage";
+import FiitjeeChennai92ParentsCaseStudyPage from "../features/public/caseStudies/FiitjeeChennai92ParentsCaseStudyPage";
 import AmazonIphoneSoapDeliveryCaseStudyPage from "../features/public/caseStudies/AmazonIphoneSoapDeliveryCaseStudyPage";
 import PnbAuctionPropertyNoPossessionCaseStudyPage from "../features/public/caseStudies/PnbAuctionPropertyNoPossessionCaseStudyPage";
 import SeniorCitizenGiftDeedMaintenanceCaseStudyPage from "../features/public/caseStudies/SeniorCitizenGiftDeedMaintenanceCaseStudyPage";
@@ -218,6 +219,7 @@ export default function AppRouter() {
       <Route path="/case-studies/chandigarh-cafe-soda-over-mrp-consumer-case" element={<ChandigarhCafeSodaMrpCaseStudyPage />} />
       <Route path="/case-studies/amritsar-delhi-bus-delay-missed-canada-flight-compensation" element={<AmritsarDelhiBusDelayCaseStudyPage />} />
       <Route path="/case-studies/fiitjee-coaching-fee-refund-faculty-exit" element={<FiitjeeCoachingFeeRefundCaseStudyPage />} />
+      <Route path="/case-studies/fiitjee-chennai-92-parents-92-lakh-refund" element={<FiitjeeChennai92ParentsCaseStudyPage />} />
       <Route path="/case-studies/amazon-iphone-15-soap-delivery-refund" element={<AmazonIphoneSoapDeliveryCaseStudyPage />} />
       <Route path="/case-studies/pnb-auction-property-no-possession-refund" element={<PnbAuctionPropertyNoPossessionCaseStudyPage />} />
       <Route path="/case-studies/karnataka-senior-citizen-gift-deed-cancellation" element={<SeniorCitizenGiftDeedMaintenanceCaseStudyPage />} />
