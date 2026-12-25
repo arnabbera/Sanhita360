@@ -15,6 +15,9 @@ const menuItems = [
     { to: "/#latest-videos", label: "Learning Videos" },
     { to: "/indian-independence", label: "Indian Independence" },
     { to: "/case-studies", label: "Case Studies" },
+    { id: "consumer-rights", label: "Consumer Rights", links: [
+      { to: "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa", label: "Credit Reports & Debt Collectors (U.S.)" },
+    ] },
   ] },
   { id: "services", label: "Legal Services", links: [
     { to: "/services/property-registration", label: "Property Registration" },
