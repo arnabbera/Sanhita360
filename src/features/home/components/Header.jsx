@@ -16,7 +16,9 @@ const menuItems = [
     { to: "/indian-independence", label: "Indian Independence" },
     { to: "/case-studies", label: "Case Studies" },
     { id: "consumer-rights", label: "Consumer Rights", links: [
+      { to: "/consumer-rights", label: "All Consumer Rights Guides" },
       { to: "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa", label: "Credit Reports & Debt Collectors (U.S.)" },
+      { to: "/consumer-rights/defective-products-lemon-laws-warranty-rights", label: "Defective Products & Lemon Laws (U.S.)" },
     ] },
   ] },
   { id: "services", label: "Legal Services", links: [
