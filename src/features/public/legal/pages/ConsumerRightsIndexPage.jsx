@@ -1,14 +1,126 @@
 import { Link } from "react-router-dom";
-import { FaBalanceScale, FaCar, FaFileAlt, FaArrowRight } from "react-icons/fa";
+import { FaArrowRight, FaCreditCard, FaCar, FaFileInvoiceDollar, FaBalanceScale } from "react-icons/fa";
 import Header from "../../../home/components/Header";
 import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
 
-const items=[
- {title:"Credit Reports & Debt Collectors: FCRA and FDCPA Rights",description:"A U.S. consumer guide to disputing credit-report errors, debt validation, unlawful collection calls and federal complaint options.",category:"Credit Reporting & Debt Collection",path:"/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa",icon:"credit"},
- {title:"Unauthorized Charges, Billing Errors & Credit Card Chargebacks",description:"Learn how U.S. consumers can dispute unauthorized credit-card charges, billing errors, debit-card and ACH transfers under the FCBA, EFTA and Regulation E.",category:"Credit Cards, Debit Cards & ACH",path:"/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks",icon:"credit"},
- {title:"Defective Products, Lemon Laws & Warranty Rights",description:"Understand Magnuson-Moss warranty protections, third-party repair rights, state lemon laws, UCC implied warranties, repair-attempt records and refund or replacement options.",category:"Product Warranties & Lemon Laws",path:"/consumer-rights/defective-products-lemon-laws-warranty-rights",icon:"car"},
+const articles = [
+  {
+    title: "Credit Reports & Debt Collectors: FCRA and FDCPA Rights",
+    description: "A U.S. consumer guide to disputing inaccurate credit-report entries, requesting debt validation, dealing with unlawful collection calls and escalating complaints.",
+    category: "Credit Reporting & Debt Collection",
+    date: "U.S. Consumer Rights",
+    path: "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa",
+    icon: FaFileInvoiceDollar,
+    theme: "credit",
+    badge: "FCRA · FDCPA",
+  },
+  {
+    title: "Defective Products, Lemon Laws & Warranty Rights",
+    description: "Understand Magnuson-Moss warranty protections, independent repair rights, state lemon laws, UCC implied warranties and when refund or replacement may be available.",
+    category: "Product Warranties & Lemon Laws",
+    date: "U.S. Consumer Rights",
+    path: "/consumer-rights/defective-products-lemon-laws-warranty-rights",
+    icon: FaCar,
+    theme: "warranty",
+    badge: "MAGNUSON-MOSS · UCC",
+  },
+  {
+    title: "Unauthorized Charges, Billing Errors & Credit Card Chargebacks",
+    description: "Learn how to dispute unauthorized credit-card charges, billing errors, debit-card transactions and ACH transfers under the FCBA, EFTA and Regulation E.",
+    category: "Credit Cards, Debit Cards & ACH",
+    date: "U.S. Consumer Rights",
+    path: "/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks",
+    icon: FaCreditCard,
+    theme: "payments",
+    badge: "FCBA · EFTA",
+  },
 ];
-export default function ConsumerRightsIndexPage(){return <><SEO title="Consumer Rights in the United States | Sanhita360" description="Free U.S. consumer rights guides covering credit reporting, debt collection, defective products, warranties, lemon laws and federal and state consumer protections." canonical="/consumer-rights" keywords={["U.S. consumer rights","FCRA","FDCPA","Magnuson Moss warranty","lemon law","defective products"]}/><Header/><main className="cri-page"><header className="cri-hero"><div><p>FREE RESOURCES · UNITED STATES</p><h1>Consumer Rights</h1><p>Practical, source-based guides to help consumers in the United States understand federal protections and state-specific remedies.</p></div></header><section className="cri-content"><div className="cri-intro"><h2>Explore Consumer Rights Guides</h2><p>Choose a topic below. Each guide identifies the governing law, practical steps, official references and important state-law differences.</p></div><div className="cri-grid">{items.map(item=><article className="cri-card" key={item.path}><div className="cri-icon">{item.icon==="car"?<FaCar/>:<FaFileAlt/>}</div><span className="cri-category">{item.category}</span><h3>{item.title}</h3><p>{item.description}</p><Link to={item.path}>Read the guide <FaArrowRight/></Link></article>)}</div><p className="cri-note"><FaBalanceScale/> These resources are educational and are not a substitute for advice from a lawyer licensed in the relevant U.S. state.</p></section></main><Footer/><style>{`
-.cri-page{min-height:70vh;background:#f8fafc;color:#17243a}.cri-hero{padding:52px 20px;background:linear-gradient(135deg,#10213d,#1e5279);color:#fff}.cri-hero>div{max-width:1080px;margin:auto}.cri-hero p:first-child{color:#fbbf24;font-size:12px;font-weight:800;letter-spacing:.13em}.cri-hero h1{font-size:clamp(34px,5vw,52px);margin:10px 0}.cri-hero p:last-child{font-size:18px;line-height:1.7;max-width:760px;color:#dbeafe}.cri-content{max-width:1080px;margin:auto;padding:42px 20px 70px}.cri-intro h2{font-size:28px;color:#102d4b}.cri-intro p{color:#64748b;line-height:1.7}.cri-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}.cri-card{background:#fff;border:1px solid #dce5ef;border-radius:16px;padding:25px;box-shadow:0 8px 24px #0f172a0a;display:flex;flex-direction:column;align-items:flex-start}.cri-icon{width:54px;height:54px;border-radius:14px;background:#eaf2ff;color:#1d4ed8;display:grid;place-items:center;font-size:24px;margin-bottom:17px}.cri-category{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#2563eb}.cri-card h3{font-size:22px;line-height:1.35;color:#142b48;margin:10px 0}.cri-card p{color:#64748b;line-height:1.7;flex:1}.cri-card>a{display:inline-flex;gap:9px;align-items:center;margin-top:15px;padding:11px 15px;background:#1d4ed8;color:white;text-decoration:none;border-radius:8px;font-weight:700}.cri-card>a:hover{background:#1e40af}.cri-note{display:flex;gap:12px;align-items:flex-start;margin-top:30px;padding:16px;background:#eff6ff;border-radius:10px;color:#1e3a5f;line-height:1.6}.cri-note svg{margin-top:4px;flex-shrink:0}@media(max-width:650px){.cri-grid{grid-template-columns:1fr}.cri-content{padding:30px 16px 52px}.cri-card{padding:20px}}
-`}</style></>;}
+
+export default function ConsumerRightsIndexPage() {
+  return <>
+    <SEO
+      title="Consumer Rights Articles & Guides in the United States | Sanhita360"
+      description="Browse all Sanhita360 U.S. consumer rights articles, including FCRA credit-report disputes, FDCPA debt collection, defective products, state lemon laws, warranty rights, credit-card chargebacks and EFTA protections."
+      canonical="https://www.sanhita360.com/consumer-rights"
+      keywords={["U.S. consumer rights articles","FCRA credit report disputes","FDCPA debt collection","Magnuson-Moss warranty","state lemon laws","FCBA billing errors","EFTA unauthorized transfers"]}
+    />
+    <Header />
+    <main className="consumer-hub">
+      <header className="consumer-hub-hero">
+        <div className="consumer-hub-inner">
+          <p className="consumer-hub-eyebrow">FREE RESOURCES · UNITED STATES</p>
+          <h1>Consumer Rights</h1>
+          <p>Explore practical, source-based guides explaining your rights as a consumer in the United States—from credit reporting and debt collection to defective products, warranties and payment disputes.</p>
+          <div className="consumer-hub-stats"><span>Federal consumer laws</span><span>Practical dispute steps</span><span>Official legal references</span></div>
+        </div>
+      </header>
+      <section className="consumer-hub-content">
+        <div className="consumer-hub-heading">
+          <div><span>KNOW YOUR RIGHTS</span><h2>Consumer Rights Articles</h2><p>Browse all published guides. Each card opens a detailed article with applicable federal statutes, government references and practical steps for consumers.</p></div>
+          <strong>{articles.length} Guides</strong>
+        </div>
+        <div className="consumer-hub-grid">
+          {articles.map((article) => {
+            const Icon = article.icon;
+            return <article className="consumer-hub-card" key={article.path}>
+              <div className={`consumer-hub-card-visual ${article.theme}`}>
+                <span className="consumer-hub-visual-label">SANHITA360 · U.S. CONSUMER RIGHTS</span>
+                <Icon aria-hidden="true" />
+                <b>{article.badge}</b>
+              </div>
+              <div className="consumer-hub-card-body">
+                <span className="consumer-hub-category">{article.category}</span>
+                <h3>{article.title}</h3>
+                <div className="consumer-hub-date"><FaBalanceScale aria-hidden="true" /> {article.date}</div>
+                <p>{article.description}</p>
+                <Link to={article.path}>Read Article <FaArrowRight aria-hidden="true" /></Link>
+              </div>
+            </article>;
+          })}
+        </div>
+        <div className="consumer-hub-disclaimer"><FaBalanceScale aria-hidden="true" /><p><b>U.S.-specific legal information:</b> These guides explain federal law and identify where state laws may differ. They are educational resources, not a substitute for advice from an attorney licensed in the relevant state.</p></div>
+      </section>
+    </main>
+    <Footer />
+    <style>{`
+      .consumer-hub{min-height:70vh;background:#f8fafc;color:#17243a}
+      .consumer-hub-hero{padding:58px 20px 62px;background:linear-gradient(125deg,#10213d,#174b75 65%,#2563a0);color:#fff}
+      .consumer-hub-inner{max-width:1160px;margin:auto}
+      .consumer-hub-eyebrow{color:#fbbf24;font-size:12px;font-weight:800;letter-spacing:.14em;margin:0 0 12px}
+      .consumer-hub-hero h1{font-size:clamp(36px,5vw,54px);line-height:1.12;margin:0 0 14px}
+      .consumer-hub-hero p:not(.consumer-hub-eyebrow){max-width:850px;color:#dbeafe;font-size:18px;line-height:1.7;margin:0}
+      .consumer-hub-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+      .consumer-hub-stats span{padding:8px 13px;border:1px solid #7898b7;border-radius:30px;color:#eff6ff;font-size:13px}
+      .consumer-hub-content{max-width:1200px;margin:auto;padding:48px 20px 76px}
+      .consumer-hub-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px}
+      .consumer-hub-heading>div>span{color:#2563eb;font-size:12px;font-weight:800;letter-spacing:.12em}
+      .consumer-hub-heading h2{font-size:clamp(26px,3vw,34px);color:#102d4b;margin:8px 0}
+      .consumer-hub-heading p{max-width:780px;color:#64748b;line-height:1.7;margin:0}
+      .consumer-hub-heading>strong{flex-shrink:0;background:#dbeafe;color:#1d4ed8;padding:9px 14px;border-radius:30px;font-size:13px}
+      .consumer-hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+      .consumer-hub-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.07);border:1px solid #e2e8f0;display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}
+      .consumer-hub-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,23,42,.12)}
+      .consumer-hub-card-visual{height:190px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;overflow:hidden}
+      .consumer-hub-card-visual:before{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.2);border-radius:50%;right:-55px;top:-100px}
+      .consumer-hub-card-visual:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.16);border-radius:50%;left:-70px;bottom:-100px}
+      .consumer-hub-card-visual.credit{background:linear-gradient(135deg,#12365e,#2563a0)}
+      .consumer-hub-card-visual.warranty{background:linear-gradient(135deg,#164e63,#0f766e)}
+      .consumer-hub-card-visual.payments{background:linear-gradient(135deg,#7f1d1d,#c2410c)}
+      .consumer-hub-card-visual svg{font-size:55px;filter:drop-shadow(0 4px 5px rgba(0,0,0,.18));z-index:1}
+      .consumer-hub-card-visual b{font-size:13px;letter-spacing:.08em;z-index:1}
+      .consumer-hub-visual-label{position:absolute;top:16px;left:18px;font-size:10px;letter-spacing:.12em;color:rgba(255,255,255,.8);font-weight:700}
+      .consumer-hub-card-body{padding:22px 23px 24px;display:flex;flex-direction:column;flex:1}
+      .consumer-hub-category{display:inline-block;align-self:flex-start;background:#dbeafe;color:#1d4ed8;border-radius:24px;padding:6px 11px;font-size:11px;font-weight:700}
+      .consumer-hub-card h3{font-size:21px;line-height:1.4;color:#10243d;margin:14px 0 10px}
+      .consumer-hub-date{display:flex;align-items:center;gap:8px;color:#64748b;font-size:13px;margin-bottom:12px}
+      .consumer-hub-card-body>p{color:#64748b;line-height:1.7;font-size:14px;flex:1;margin:0}
+      .consumer-hub-card-body>a{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;margin-top:20px;padding:11px 15px;background:#2563eb;color:white;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px}
+      .consumer-hub-card-body>a:hover{background:#1d4ed8}
+      .consumer-hub-disclaimer{display:flex;align-items:flex-start;gap:13px;margin-top:32px;padding:17px 20px;background:#eff6ff;border-radius:10px;color:#1e3a5f}
+      .consumer-hub-disclaimer svg{flex-shrink:0;margin-top:4px}.consumer-hub-disclaimer p{margin:0;line-height:1.65}
+      @media(max-width:950px){.consumer-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:620px){.consumer-hub-hero{padding:38px 18px}.consumer-hub-content{padding:32px 15px 54px}.consumer-hub-grid{grid-template-columns:1fr}.consumer-hub-heading{align-items:flex-start;flex-direction:column}.consumer-hub-card-visual{height:175px}}
+    `}</style>
+  </>;
+}
