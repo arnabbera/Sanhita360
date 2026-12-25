@@ -66,7 +66,7 @@ const LEGAL_UPDATE_SOCIAL_META = {
   "/case-studies/rohtak-courier-delayed-canada-shipment-58400": {
     title: "10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400 | Sanhita360",
     description: "Rohtak District Consumer Commission reportedly directs Brand House to pay ₹58,400 after a Canada-bound parcel arrived in 28 days instead of the promised 10–12 days. 9% interest applies to ₹48,400.",
-    image: "/images/case-study/10KG%20desi%20ghee%20laddus%20reach%20canada.png?v=20261218",
+    image: "/images/case-study/10-kg-desi-ghee-laddus.jpeg?v=20261225-xcard",
     imageWidth: 1200,
     imageHeight: 675,
   },
