@@ -1827,6 +1827,51 @@ export default {
       return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=300", "x-robots-tag": "noindex" } });
     }
 
+    // Dedicated X/Open Graph preview URL for the Rohtak courier-delay case study.
+    // A unique path bypasses stale preview metadata cached against the canonical article URL.
+    if (url.pathname === "/share/rohtak-courier-delayed-canada-card-v1") {
+      const canonicalUrl = `${url.origin}/case-studies/rohtak-courier-delayed-canada-shipment-58400`;
+      const imageUrl = `${url.origin}/images/case-study/10-kg-desi-ghee-laddus.jpeg?v=20261225-xcard-v2`;
+      const title = "10 Kg Desi Ghee Laddus Reach Canada After 28 Days: Courier Firm Ordered to Pay ₹58,400 | Sanhita360";
+      const description = "Rohtak District Consumer Commission reportedly directs Brand House to pay ₹58,400 after a Canada-bound parcel arrived in 28 days instead of the promised 10–12 days. 9% interest applies to ₹48,400.";
+      const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonicalUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sanhita360">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonicalUrl}">
+<meta property="og:image" content="${imageUrl}">
+<meta property="og:image:url" content="${imageUrl}">
+<meta property="og:image:secure_url" content="${imageUrl}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="10 kg desi ghee laddus sent to Canada in a delayed courier shipment">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${imageUrl}">
+<meta name="twitter:image:alt" content="10 kg desi ghee laddus sent to Canada in a delayed courier shipment">
+<meta http-equiv="refresh" content="1;url=${canonicalUrl}">
+</head>
+<body><p>Opening <a href="${canonicalUrl}">${title}</a>…</p></body>
+</html>`;
+      return new Response(html, {
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "public, max-age=60, s-maxage=60",
+          "x-robots-tag": "noindex",
+        },
+      });
+    }
+
     const publicInternationalLawPath = "/courses/public-international-law";
     const publicInternationalLawSharePath = "/share/public-international-law-card-v1";
     if (url.pathname === publicInternationalLawSharePath) {
