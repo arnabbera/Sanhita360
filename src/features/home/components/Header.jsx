@@ -19,6 +19,7 @@ const menuItems = [
       { to: "/consumer-rights", label: "All Consumer Rights Guides" },
       { to: "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa", label: "Credit Reports & Debt Collectors (U.S.)" },
       { to: "/consumer-rights/defective-products-lemon-laws-warranty-rights", label: "Defective Products & Lemon Laws (U.S.)" },
+      { to: "/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks", label: "Unauthorized Charges & Chargebacks (U.S.)" },
     ] },
   ] },
   { id: "services", label: "Legal Services", links: [
