@@ -6,18 +6,18 @@ import SEO from "../../../../shared/seo/SEO";
 const path = "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa";
 
 const sources = [
-  ["15 U.S.C. § 1681i — FCRA reinvestigation of disputed accuracy", "https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++"],
+  ["15 U.S.C. § 1681i — FCRA reinvestigation of disputed accuracy", "https://uscode.house.gov/us/usc/t15/s1681i/"],
   ["FTC — Fair Credit Reporting Act (statute and overview)", "https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act"],
   ["CFPB — How to dispute an error on your credit report (reviewed September 2, 2026)", "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"],
   ["Regulation V, 12 C.F.R. § 1022.43 — Direct disputes with furnishers", "https://www.consumerfinance.gov/rules-policy/regulations/1022/43/"],
   ["AnnualCreditReport.com — Federally authorized free credit reports", "https://www.annualcreditreport.com/"],
-  ["15 U.S.C. § 1692c — Communication in connection with debt collection", "https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++"],
-  ["15 U.S.C. § 1692d — Harassment or abuse", "https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++"],
-  ["15 U.S.C. § 1692g — Validation of debts", "https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++"],
+  ["15 U.S.C. § 1692c — Communication in connection with debt collection", "https://uscode.house.gov/us/usc/t15/s1692c/"],
+  ["15 U.S.C. § 1692d — Harassment or abuse", "https://uscode.house.gov/us/usc/t15/s1692d/"],
+  ["15 U.S.C. § 1692g — Validation of debts", "https://uscode.house.gov/us/usc/t15/s1692g/"],
   ["CFPB — Debt collector call frequency and timing", "https://www.consumerfinance.gov/ask-cfpb/when-and-how-often-can-a-debt-collector-call-me-on-the-phone-en-2110/"],
   ["CFPB — How to stop a debt collector from contacting you", "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-debt-collector-to-stop-contacting-me-en-1411/"],
   ["FTC — Fair Debt Collection Practices Act", "https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act"],
-  ["15 U.S.C. § 1692k — FDCPA civil liability and limitation period", "https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++"],
+  ["15 U.S.C. § 1692k — FDCPA civil liability and limitation period", "https://uscode.house.gov/us/usc/t15/s1692k/"],
 ];
 
 export default function CreditReportDebtCollectionUsPage() {
@@ -157,11 +157,11 @@ export default function CreditReportDebtCollectionUsPage() {
         <p>The article is based on the federal statutes, regulations and government consumer guidance listed below. The statute and regulation control if a summary page differs from the legal text.</p>
         <ol className="ucr-sources">
           <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act" target="_blank" rel="noopener noreferrer">Federal Trade Commission — Fair Credit Reporting Act (15 U.S.C. §§ 1681–1681x)</a>.</li>
-          <li><a href="https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681i.htm" target="_blank" rel="noopener noreferrer">U.S. Government Publishing Office — 15 U.S.C. § 1681i, Reinvestigations of disputed accuracy</a>.</li>
+          <li><a href="https://uscode.house.gov/us/usc/t15/s1681i/" target="_blank" rel="noopener noreferrer">U.S. Government Publishing Office — 15 U.S.C. § 1681i, Reinvestigations of disputed accuracy</a>.</li>
           <li><a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/" target="_blank" rel="noopener noreferrer">CFPB — How do I dispute an error on my credit report?</a>.</li>
           <li><a href="https://www.consumerfinance.gov/rules-policy/regulations/1022/43/" target="_blank" rel="noopener noreferrer">CFPB — Regulation V, 12 C.F.R. § 1022.43, Direct disputes</a>.</li>
           <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener noreferrer">Federal Trade Commission — Fair Debt Collection Practices Act (15 U.S.C. §§ 1692–1692p)</a>.</li>
-          <li><a href="https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t15t18+1+1++" target="_blank" rel="noopener noreferrer">U.S. House Office of the Law Revision Counsel — United States Code, Title 15, Chapter 41 (including FDCPA §§ 1692c, 1692d, 1692g and 1692k)</a>.</li>
+          <li><a href="https://uscode.house.gov/us/usc/t15/chapter41-subchapterV/" target="_blank" rel="noopener noreferrer">U.S. House Office of the Law Revision Counsel — United States Code, Title 15, Chapter 41 (including FDCPA §§ 1692c, 1692d, 1692g and 1692k)</a>.</li>
           <li><a href="https://www.consumerfinance.gov/ask-cfpb/when-and-how-often-can-a-debt-collector-call-me-on-the-phone-en-2110/" target="_blank" rel="noopener noreferrer">CFPB — When and how often can a debt collector call me?</a>.</li>
           <li><a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-debt-collector-to-stop-contacting-me-en-1411/" target="_blank" rel="noopener noreferrer">CFPB — How do I get a debt collector to stop contacting me?</a>.</li>
           <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/know-your-rights-when-a-debt-collector-calls/" target="_blank" rel="noopener noreferrer">CFPB — Know your rights when a debt collector calls</a>.</li>
