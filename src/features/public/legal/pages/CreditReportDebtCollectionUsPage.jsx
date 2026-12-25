@@ -5,21 +5,6 @@ import SEO from "../../../../shared/seo/SEO";
 
 const path = "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa";
 
-const sources = [
-  ["15 U.S.C. § 1681i — FCRA reinvestigation of disputed accuracy", "https://uscode.house.gov/us/usc/t15/s1681i/"],
-  ["FTC — Fair Credit Reporting Act (statute and overview)", "https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act"],
-  ["CFPB — How to dispute an error on your credit report (reviewed September 2, 2026)", "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"],
-  ["Regulation V, 12 C.F.R. § 1022.43 — Direct disputes with furnishers", "https://www.consumerfinance.gov/rules-policy/regulations/1022/43/"],
-  ["AnnualCreditReport.com — Federally authorized free credit reports", "https://www.annualcreditreport.com/"],
-  ["15 U.S.C. § 1692c — Communication in connection with debt collection", "https://uscode.house.gov/us/usc/t15/s1692c/"],
-  ["15 U.S.C. § 1692d — Harassment or abuse", "https://uscode.house.gov/us/usc/t15/s1692d/"],
-  ["15 U.S.C. § 1692g — Validation of debts", "https://uscode.house.gov/us/usc/t15/s1692g/"],
-  ["CFPB — Debt collector call frequency and timing", "https://www.consumerfinance.gov/ask-cfpb/when-and-how-often-can-a-debt-collector-call-me-on-the-phone-en-2110/"],
-  ["CFPB — How to stop a debt collector from contacting you", "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-debt-collector-to-stop-contacting-me-en-1411/"],
-  ["FTC — Fair Debt Collection Practices Act", "https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act"],
-  ["15 U.S.C. § 1692k — FDCPA civil liability and limitation period", "https://uscode.house.gov/us/usc/t15/s1692k/"],
-];
-
 export default function CreditReportDebtCollectionUsPage() {
   return <>
     <SEO
