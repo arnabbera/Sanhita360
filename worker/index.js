@@ -206,6 +206,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Remembering the schoolteacher and revolutionary organiser who led the historic Chittagong Armoury Raid of 18 April 1930.",
     image: "/images/freedom-fighters/masterda-surya-sen.jpg",
   },
+  "/legal-remedies/zero-fir-e-fir-section-173-bnss": {
+    title: "Zero FIR and e-FIR Under Section 173 BNSS: How to File From Anywhere in India | Sanhita360",
+    description: "Learn how to report cognizable offences irrespective of territorial jurisdiction, submit information electronically and obtain a free copy of the FIR under Section 173 BNSS.",
+    image: "/images/Legal%20Remedies/zero-FIR-In-India.jpeg?v=20261226",
+  },
   "/legal-remedies/section-200-crpc-section-223-bnss-private-complaint": {
     title: "Section 200 CrPC and Section 223 BNSS Explained | Sanhita360",
     description: "Understand private complaints before a Magistrate, the CrPC-to-BNSS procedure, accused-hearing safeguard and difference from a police-investigation request.",
