@@ -36,6 +36,16 @@ const articles = [
     badge: "TCPA · TSR",
   },
   {
+    title: "Tenant Rights, Security Deposits & Eviction Protections",
+    description: "A U.S. renter guide to Fair Housing Act protections, habitable housing, security-deposit returns, eviction procedure, illegal lockouts and tenant-screening report disputes.",
+    category: "Renters & Housing",
+    date: "U.S. Consumer Rights",
+    path: "/consumer-rights/tenant-rights-security-deposits-eviction-protections",
+    icon: FaBalanceScale,
+    theme: "housing",
+    badge: "FHA · FCRA · STATE LAW",
+  },
+  {
     title: "Unauthorized Charges, Billing Errors & Credit Card Chargebacks",
     description: "Learn how to dispute unauthorized credit-card charges, billing errors, debit-card transactions and ACH transfers under the FCBA, EFTA and Regulation E.",
     category: "Credit Cards, Debit Cards & ACH",
@@ -118,6 +128,7 @@ export default function ConsumerRightsIndexPage() {
       .consumer-hub-card-visual.warranty{background:linear-gradient(135deg,#164e63,#0f766e)}
       .consumer-hub-card-visual.payments{background:linear-gradient(135deg,#7f1d1d,#c2410c)}
       .consumer-hub-card-visual.calls{background:linear-gradient(135deg,#4c1d95,#7c3aed)}
+      .consumer-hub-card-visual.housing{background:linear-gradient(135deg,#14532d,#16a34a)}
       .consumer-hub-card-visual svg{font-size:55px;filter:drop-shadow(0 4px 5px rgba(0,0,0,.18));z-index:1}
       .consumer-hub-card-visual b{font-size:13px;letter-spacing:.08em;z-index:1}
       .consumer-hub-visual-label{position:absolute;top:16px;left:18px;font-size:10px;letter-spacing:.12em;color:rgba(255,255,255,.8);font-weight:700}
