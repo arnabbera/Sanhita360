@@ -35,6 +35,7 @@ import ConsumerRightsIndexPage from "../features/public/legal/pages/ConsumerRigh
 import DefectiveProductsLemonLawPage from "../features/public/legal/pages/DefectiveProductsLemonLawPage";
 import UnauthorizedChargesBillingErrorsPage from "../features/public/legal/pages/UnauthorizedChargesBillingErrorsPage";
 import RobocallsSpamTextsPage from "../features/public/legal/pages/RobocallsSpamTextsPage";
+import TenantRightsSecurityDepositsPage from "../features/public/legal/pages/TenantRightsSecurityDepositsPage";
 import BailApplicationAfterFIRPage from "../features/public/legal/pages/BailApplicationAfterFIRPage";
 import AnticipatoryBailBnssPage from "../features/public/legal/pages/AnticipatoryBailBnssPage";
 import TortsFreeChapter from "../features/student/learning/pages/TortsFreeChapter";
@@ -298,6 +299,7 @@ export default function AppRouter() {
       <Route path="/consumer-rights/defective-products-lemon-laws-warranty-rights" element={<DefectiveProductsLemonLawPage />} />
       <Route path="/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks" element={<UnauthorizedChargesBillingErrorsPage />} />
       <Route path="/consumer-rights/robocalls-spam-texts-telemarketer-harassment" element={<RobocallsSpamTextsPage />} />
+      <Route path="/consumer-rights/tenant-rights-security-deposits-eviction-protections" element={<TenantRightsSecurityDepositsPage />} />
       <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
       <Route path="/legal-remedies/anticipatory-bail-section-482-bnss" element={<AnticipatoryBailBnssPage />} />
       <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
