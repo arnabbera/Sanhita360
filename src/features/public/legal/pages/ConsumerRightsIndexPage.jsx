@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FaArrowRight, FaCreditCard, FaCar, FaFileInvoiceDollar, FaBalanceScale } from "react-icons/fa";
+import { FaArrowRight, FaCreditCard, FaCar, FaFileInvoiceDollar, FaBalanceScale, FaPhoneAlt } from "react-icons/fa";
 import Header from "../../../home/components/Header";
 import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
@@ -24,6 +24,16 @@ const articles = [
     icon: FaCar,
     theme: "warranty",
     badge: "MAGNUSON-MOSS · UCC",
+  },
+  {
+    title: "Robocalls, Spam Texts & Telemarketer Harassment",
+    description: "Understand TCPA consent rules, STOP opt-outs, the National Do Not Call Registry, telemarketing exemptions, evidence logs and FTC/FCC complaint options.",
+    category: "Robocalls & Telemarketing",
+    date: "U.S. Consumer Rights",
+    path: "/consumer-rights/robocalls-spam-texts-telemarketer-harassment",
+    icon: FaPhoneAlt,
+    theme: "calls",
+    badge: "TCPA · TSR",
   },
   {
     title: "Unauthorized Charges, Billing Errors & Credit Card Chargebacks",
@@ -107,6 +117,7 @@ export default function ConsumerRightsIndexPage() {
       .consumer-hub-card-visual.credit{background:linear-gradient(135deg,#12365e,#2563a0)}
       .consumer-hub-card-visual.warranty{background:linear-gradient(135deg,#164e63,#0f766e)}
       .consumer-hub-card-visual.payments{background:linear-gradient(135deg,#7f1d1d,#c2410c)}
+      .consumer-hub-card-visual.calls{background:linear-gradient(135deg,#4c1d95,#7c3aed)}
       .consumer-hub-card-visual svg{font-size:55px;filter:drop-shadow(0 4px 5px rgba(0,0,0,.18));z-index:1}
       .consumer-hub-card-visual b{font-size:13px;letter-spacing:.08em;z-index:1}
       .consumer-hub-visual-label{position:absolute;top:16px;left:18px;font-size:10px;letter-spacing:.12em;color:rgba(255,255,255,.8);font-weight:700}
