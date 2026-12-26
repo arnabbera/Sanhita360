@@ -27,7 +27,7 @@ export const legalRemediesUpdates = [
     date: "24 Dec 2026",
     description: "A guide to the High Court's inherent powers, Bhajan Lal categories, the Rajiv Thapar four-step test, settlement-based quashing and the procedure for filing a petition.",
     link: "/legal-remedies/quashing-fir-section-528-bnss",
-    image: "/images/Legal%20Remedies/police-refuse-fir-remedies.jpg",
+    image: "/images/Legal%20Remedies/quashing-of-an-fir.jpeg?v=20261226",
   },
   {
     id: 13,
