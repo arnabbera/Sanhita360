@@ -12,7 +12,7 @@ export default function ZeroFirEFirBnssPage() {
       title="Zero FIR and e-FIR Under Section 173 BNSS: How to File From Anywhere in India"
       description="Understand Zero FIR and electronic reporting under Section 173 BNSS, the three-day signature requirement, free FIR copy, special safeguards and remedies if police refuse to record information."
       canonical={path}
-      image="/images/legal-updates/section-175-bnss-v2.jpg"
+      image="/images/Legal%20Remedies/zero-FIR-In-India.jpeg?v=20261226"
     />
     <Header />
     <main className="ns-zero-fir-post">
