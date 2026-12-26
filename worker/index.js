@@ -236,6 +236,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Understand the High Court's inherent powers, Bhajan Lal categories, Rajiv Thapar test and procedure for quashing an FIR under Section 528 BNSS.",
     image: "/images/Legal%20Remedies/quashing-of-an-fir.jpeg?v=20261226",
   },
+  "/legal-remedies/anticipatory-bail-section-482-bnss": {
+    title: "Anticipatory Bail Under Section 482 BNSS: When, Where and How to Apply | Sanhita360",
+    description: "A guide to pre-arrest bail under Section 482 BNSS, eligibility, Sessions Court and High Court procedure, conditions and statutory exclusions.",
+    image: "/images/Legal%20Remedies/anticipatory-bail.jpeg?v=20261226",
+  },
   "/legal-remedies/bought-mortgaged-property-by-fraud": {
     title: "Bought a Mortgaged Property by Fraud? | Sanhita360",
     description: "Practical legal steps in Kolkata when a seller conceals an earlier mortgage: lender notice, police complaint, SARFAESI and DRT remedies, and civil recovery.",
