@@ -6,7 +6,7 @@ import LegalUpdateShare from "../components/LegalUpdateShare";
 
 const path="/legal-remedies/money-lost-upi-fraud-report-recovery";
 const title="Money Lost in UPI Fraud? How to Report It and Seek Recovery";
-const image="/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg";
+const image="/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg?v=20261226";
 const references=[
  ["National Cyber Crime Reporting Portal — official complaint portal","https://cybercrime.gov.in/"],
  ["Indian Cyber Crime Coordination Centre — Citizen Manual for reporting other cybercrimes","https://cybercrime.gov.in/UploadMedia/MHA-CitizenManualReportOtherCyberCrime-v10.pdf"],
