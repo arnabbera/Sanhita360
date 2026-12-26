@@ -12,7 +12,7 @@ export default function AnticipatoryBailBnssPage() {
       title="Anticipatory Bail Under Section 482 BNSS: When, Where and How to Apply"
       description="A bare-act-based guide to anticipatory bail under Section 482 BNSS, formerly Section 438 CrPC: eligibility, Sessions Court and High Court jurisdiction, conditions, filing procedure and statutory exclusions."
       canonical={path}
-      image="/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg"
+      image="/images/Legal%20Remedies/anticipatory-bail.jpeg?v=20261226"
       keywords={["anticipatory bail Section 482 BNSS", "Section 438 CrPC", "anticipatory bail procedure India", "pre arrest bail", "BNSS bail provisions"]}
     />
     <Header />
