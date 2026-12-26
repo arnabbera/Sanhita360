@@ -36,7 +36,7 @@ export const legalRemediesUpdates = [
     date: "24 Dec 2026",
     description: "A bare-act-based guide to pre-arrest bail, the Sessions Court and High Court, conditions under Section 482(2), procedure after arrest and the express exclusion under Section 482(4) BNS offences.",
     link: "/legal-remedies/anticipatory-bail-section-482-bnss",
-    image: "/images/Legal%20Remedies/bail%20application%20after%20an%20FIR.jpeg",
+    image: "/images/Legal%20Remedies/anticipatory-bail.jpeg?v=20261226",
   },
   {
     id: 12,
