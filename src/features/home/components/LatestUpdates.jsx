@@ -18,7 +18,7 @@ export const legalRemediesUpdates = [
     date: "24 Dec 2026",
     description: "A bare-act-based explanation of Section 2 BNSS, the First Schedule, police arrest powers, non-cognizable investigation and bail rights under Sections 173, 174, 175, 478 and 480.",
     link: "/legal-remedies/bailable-non-bailable-cognizable-non-cognizable-offences-bnss-bns",
-    image: "/images/Legal%20Remedies/police-refuse-fir-remedies.jpg",
+    image: "/images/Legal%20Remedies/bailable-nonbailable-offences-remedies.jpeg?v=20261226",
   },
   {
     id: 14,
