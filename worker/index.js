@@ -231,6 +231,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Bare-act-based guide to offence classification under Section 2 BNSS and the First Schedule, including arrest, investigation and bail procedures.",
     image: "/images/Legal%20Remedies/bailable-nonbailable-offences-remedies.jpeg?v=20261226",
   },
+  "/legal-remedies/quashing-fir-section-528-bnss": {
+    title: "Quashing of an FIR Under Section 528 BNSS: Grounds and High Court Procedure | Sanhita360",
+    description: "Understand the High Court's inherent powers, Bhajan Lal categories, Rajiv Thapar test and procedure for quashing an FIR under Section 528 BNSS.",
+    image: "/images/Legal%20Remedies/quashing-of-an-fir.jpeg?v=20261226",
+  },
   "/legal-remedies/bought-mortgaged-property-by-fraud": {
     title: "Bought a Mortgaged Property by Fraud? | Sanhita360",
     description: "Practical legal steps in Kolkata when a seller conceals an earlier mortgage: lender notice, police complaint, SARFAESI and DRT remedies, and civil recovery.",
