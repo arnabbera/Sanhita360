@@ -12,7 +12,7 @@ export default function QuashingFirSection528BnssPage() {
       title="Quashing of FIR Under Section 528 BNSS: Grounds and High Court Procedure"
       description="Understand when the High Court may quash an FIR or criminal proceedings under Section 528 BNSS, the Bhajan Lal categories, Rajiv Thapar four-step test, settlement cases and filing procedure."
       canonical={path}
-      image="/images/Legal%20Remedies/police-refuse-fir-remedies.jpg"
+      image="/images/Legal%20Remedies/quashing-of-an-fir.jpeg?v=20261226"
       keywords={["quashing of FIR Section 528 BNSS", "Section 482 CrPC", "Bhajan Lal guidelines", "High Court quashing petition", "Rajiv Thapar four step test"]}
     />
     <Header />
