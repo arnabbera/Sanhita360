@@ -12,7 +12,7 @@ export default function OffenceClassificationBnssBnsPage() {
       title="Bailable, Non-Bailable, Cognizable & Non-Cognizable Offences Under BNSS and BNS, 2023"
       description="Understand the four criminal offence classifications under Section 2 BNSS and the First Schedule: police arrest powers, FIR and investigation procedure, and bail rights under Sections 173, 174, 175, 478 and 480."
       canonical={path}
-      image="/images/Legal%20Remedies/police-refuse-fir-remedies.jpg"
+      image="/images/Legal%20Remedies/bailable-nonbailable-offences-remedies.jpeg?v=20261226"
       keywords={["bailable and non bailable offences BNSS", "cognizable and non cognizable offences", "Section 2 BNSS", "First Schedule BNSS", "BNS offence classification"]}
     />
     <Header />
