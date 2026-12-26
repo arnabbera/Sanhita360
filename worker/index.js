@@ -226,6 +226,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Call 1930, report on the National Cyber Crime Reporting Portal, notify your bank and UPI app, preserve evidence and understand RBI recovery procedures.",
     image: "/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg",
   },
+  "/legal-remedies/bailable-non-bailable-cognizable-non-cognizable-offences-bnss-bns": {
+    title: "Bailable, Non-Bailable, Cognizable & Non-Cognizable Offences Under BNSS & BNS, 2023 | Sanhita360",
+    description: "Bare-act-based guide to offence classification under Section 2 BNSS and the First Schedule, including arrest, investigation and bail procedures.",
+    image: "/images/Legal%20Remedies/bailable-nonbailable-offences-remedies.jpeg?v=20261226",
+  },
   "/legal-remedies/bought-mortgaged-property-by-fraud": {
     title: "Bought a Mortgaged Property by Fraud? | Sanhita360",
     description: "Practical legal steps in Kolkata when a seller conceals an earlier mortgage: lender notice, police complaint, SARFAESI and DRT remedies, and civil recovery.",
