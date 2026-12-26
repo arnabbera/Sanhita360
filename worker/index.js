@@ -221,6 +221,11 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Understand consumer rights in India and landmark Supreme Court judgments concerning medical services, homebuyers, commercial purpose and telecom disputes.",
     image: "/images/legal-updates/consumer-rights-landmark-judgments.jpg",
   },
+  "/legal-remedies/money-lost-upi-fraud-report-recovery": {
+    title: "Money Lost in UPI Fraud? How to Report It and Seek Recovery | Sanhita360",
+    description: "Call 1930, report on the National Cyber Crime Reporting Portal, notify your bank and UPI app, preserve evidence and understand RBI recovery procedures.",
+    image: "/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg",
+  },
   "/legal-remedies/bought-mortgaged-property-by-fraud": {
     title: "Bought a Mortgaged Property by Fraud? | Sanhita360",
     description: "Practical legal steps in Kolkata when a seller conceals an earlier mortgage: lender notice, police complaint, SARFAESI and DRT remedies, and civil recovery.",
