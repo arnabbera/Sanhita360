@@ -3,6 +3,15 @@ import { FaCalendarAlt, FaArrowRight, FaTwitter } from "react-icons/fa";
 
 export const legalRemediesUpdates = [
   {
+    id: 16,
+    category: "Banking & Cybercrime",
+    title: "Money Lost in UPI Fraud? How to Report It and Seek Recovery",
+    date: "26 Dec 2026",
+    description: "Immediate steps to call 1930, report on the National Cyber Crime Reporting Portal, notify your bank and UPI app, preserve evidence, understand RBI customer-liability rules and escalate unresolved complaints.",
+    link: "/legal-remedies/money-lost-upi-fraud-report-recovery",
+    image: "/images/legal-updates/unrecovered-online-fraud-funds.jpg",
+  },
+  {
     id: 15,
     category: "Criminal Law & Procedure",
     title: "Difference Between Bailable, Non-Bailable, Cognizable & Non-Cognizable Offences Under BNSS & BNS, 2023",
