@@ -105,6 +105,7 @@ import PrivacyPolicyPage from "../features/public/legal/pages/PrivacyPolicyPage"
 import TermsPage from "../features/public/legal/pages/TermsPage";
 import ConsumerRightsJudgmentsPage from "../features/public/legal/pages/ConsumerRightsJudgmentsPage";
 import UnrecoveredOnlineFraudFundsPage from "../features/public/legal/pages/UnrecoveredOnlineFraudFundsPage";
+import MoneyLostUpiFraudPage from "../features/public/legal/pages/MoneyLostUpiFraudPage";
 import MortgagedPropertyFraudPage from "../features/public/legal/pages/MortgagedPropertyFraudPage";
 import TechStartupCompliancePage from "../features/public/legal/pages/TechStartupCompliancePage";
 import Section200CrpcSection223BnssPage from "../features/public/legal/pages/Section200CrpcSection223BnssPage";
@@ -303,6 +304,7 @@ export default function AppRouter() {
       <Route path="/legal-remedies/bail-application-after-fir-bnss" element={<BailApplicationAfterFIRPage />} />
       <Route path="/legal-remedies/anticipatory-bail-section-482-bnss" element={<AnticipatoryBailBnssPage />} />
       <Route path="/legal-remedies/bank-account-frozen-what-to-do-bnss" element={<FrozenBankAccountPage />} />
+      <Route path="/legal-remedies/money-lost-upi-fraud-report-recovery" element={<MoneyLostUpiFraudPage />} />
 
       {/* =====================================================
           PUBLIC SEO COURSE PAGES
