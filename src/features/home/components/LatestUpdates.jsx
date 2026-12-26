@@ -9,7 +9,7 @@ export const legalRemediesUpdates = [
     date: "26 Dec 2026",
     description: "Immediate steps to call 1930, report on the National Cyber Crime Reporting Portal, notify your bank and UPI app, preserve evidence, understand RBI customer-liability rules and escalate unresolved complaints.",
     link: "/legal-remedies/money-lost-upi-fraud-report-recovery",
-    image: "/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg",
+    image: "/images/Legal%20Remedies/sanhita360-upi-fraud-legal-remedies-.jpg?v=20261226",
   },
   {
     id: 15,
