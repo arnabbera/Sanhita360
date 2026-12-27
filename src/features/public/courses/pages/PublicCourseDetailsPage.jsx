@@ -541,12 +541,7 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const courseShareUrls = {
-    "public-international-law": "/share/public-international-law-card-v1",
-    "environmental-law": "/share/environmental-law-course-card-v1",
-    "criminal-law-i-transitioning-from-ipc-to-bns": "/share/criminal-law-i-bns-course-card-v1",
-  };
-  const shareUrl = `${SEO_CONFIG.siteUrl}${courseShareUrls[course.slug] || `/courses/${course.slug}`}`;
+  const shareUrl = `${SEO_CONFIG.siteUrl}/courses/${course.slug}?share=course-card-v2`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
