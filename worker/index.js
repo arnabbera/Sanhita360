@@ -13,6 +13,18 @@ const INTRO_COURSE_FEE_PAISE = 9900;
 const REGULAR_COURSE_FEE_PAISE = 29900;
 const INTRO_OFFER_LIMIT = 100;
 const LIVE_CLASS_FEE_PAISE = 49900;
+const COURSE_SOCIAL_IMAGE_BY_SLUG = {
+  "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "public-international-law": "/images/courses/public-international-law.jpeg",
+  "environmental-law": "/images/courses/Environmental-Law.jpeg",
+  "indian-constitutional-law-i": "/images/courses/Constitution-I.jpeg",
+  "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+  "media-law": "/images/courses/Media-Law.jpeg",
+  "code-of-civil-procedure-and-limitation": "/images/courses/code-of-civil-procedure.jpeg",
+  "law-of-torts-mv-and-cp-laws": "/images/courses/law-of-torts.jpeg",
+  "general-principles-of-contract-and-specific-relief": "/images/courses/contract-law.jpeg",
+  "family-law-i": "/images/courses/family-law-i-hindu.jpeg",
+};
 const LIVE_CLASS_COURSE_IDS = new Set([
   "criminal-law-i-transitioning-from-ipc-to-bns",
   "code-of-civil-procedure-and-limitation",
@@ -2279,6 +2291,15 @@ export default {
           loadCourseSocialMeta(env, slug), coursePricing(env),
         ]);
         let metadata = metadataResult.status === "fulfilled" ? metadataResult.value : null;
+        const courseSocialImage = COURSE_SOCIAL_IMAGE_BY_SLUG[slug];
+        if (courseSocialImage) {
+          metadata = {
+            ...(metadata || {}),
+            image: courseSocialImage,
+            imageWidth: 1200,
+            imageHeight: 675,
+          };
+        }
         if (slug === "criminal-law-i-transitioning-from-ipc-to-bns") {
           metadata = {
             ...metadata,
