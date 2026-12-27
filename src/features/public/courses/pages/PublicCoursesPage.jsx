@@ -57,10 +57,38 @@ const SHARE_MESSAGE =
 const COURSE_THUMBNAILS = {
   "criminal-law-i-transitioning-from-ipc-to-bns":
     "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "criminal-law-i":
+    "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
   "public-international-law":
     "/images/courses/public-international-law.jpeg",
   "environmental-law":
     "/images/courses/Environmental-Law.jpeg",
+  "indian-constitutional-law-i":
+    "/images/courses/Constitution-I.jpeg",
+  "constitution-i":
+    "/images/courses/Constitution-I.jpeg",
+  "human-rights-law-and-practice":
+    "/images/courses/Human-Rights-Law.jpeg",
+  "human-rights-law":
+    "/images/courses/Human-Rights-Law.jpeg",
+  "media-law":
+    "/images/courses/Media-Law.jpeg",
+  "code-of-civil-procedure-and-limitation":
+    "/images/courses/code-of-civil-procedure.jpeg",
+  "code-of-civil-procedure":
+    "/images/courses/code-of-civil-procedure.jpeg",
+  "law-of-torts-mv-and-cp-laws":
+    "/images/courses/law-of-torts.jpeg",
+  "law-of-torts":
+    "/images/courses/law-of-torts.jpeg",
+  "general-principles-of-contract-and-specific-relief":
+    "/images/courses/contract-law.jpeg",
+  "contract-law":
+    "/images/courses/contract-law.jpeg",
+  "family-law-i":
+    "/images/courses/family-law-i-hindu.jpeg",
+  "family-law":
+    "/images/courses/family-law-i-hindu.jpeg",
 };
 
 const getCourseImage = (course) => {
