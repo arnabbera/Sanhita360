@@ -38,6 +38,24 @@ import {
 // HELPERS
 // =========================================================
 
+const LEGAL_ARTICLE_THUMBNAILS = [
+  { terms: ["institutional-liability", "negligent-home-loan", "criminal-prosecution", "home-loan-sanctions"], image: "/images/legal-articles/Institutional-Liability-and-Criminal-Prosecution-for-Negligent-Home-Loan-Sanctions.jpeg" },
+  { terms: ["digital-defamation", "online-defamation", "defamation"], image: "/images/legal-articles/digital-defamation.jpg" },
+  { terms: ["how-bank-verify-property", "bank-verify-property", "property-before-sanctioning-loan"], image: "/images/legal-articles/how-bank-verify-property-before-sanctioning-loan.jpeg" },
+  { terms: ["sarfaesi", "sarfesia", "sarfaesi-act"], image: "/images/legal-articles/sarfesia-act-2002.jpeg" },
+  { terms: ["section-302-crpc", "section-302", "murder-case-procedure"], image: "/images/legal-articles/section-302-CRPC.jpeg" },
+  { terms: ["verify-before-you-buy-property", "property-title-verification", "verify-property"], image: "/images/legal-articles/verify-before-you-buy-property.jpeg" },
+  { terms: ["importance-of-rti", "right-to-information", "what-is-rti", "rti"], image: "/images/legal-articles/what-is-importance-of-RTI.jpeg" },
+  { terms: ["what-is-media-law", "media-law"], image: "/images/legal-articles/what-is-media-law.jpeg" },
+];
+
+const getLegalArticleThumbnail = (post) => {
+  const identity = [post?.slug, post?.title].filter(Boolean).join(" ").toLowerCase();
+  return LEGAL_ARTICLE_THUMBNAILS.find(({ terms }) =>
+    terms.some((term) => identity.includes(term)),
+  )?.image || "";
+};
+
 const hasText = (
   value,
 ) =>
@@ -406,6 +424,7 @@ export default function PostDetailsPage() {
       ].filter(Boolean);
 
       const image =
+        getLegalArticleThumbnail(post) ||
         post?.seo?.ogImageUrl ||
         post?.media?.desktop?.url ||
         "";
@@ -600,6 +619,7 @@ export default function PostDetailsPage() {
   }
 
   const desktopImage =
+    getLegalArticleThumbnail(post) ||
     post?.media?.desktop?.url ||
     seo?.image ||
     "";
