@@ -1607,15 +1607,7 @@ const guestCheckout = async (request, env, url) => {
   });
   const isConsumerCaseClass = courseId === CONSUMER_CASE_CLASS_ID;
   const quote = isConsumerCaseClass ? null : await coursePricing(env);
-  let order = await makeOrder(isConsumerCaseClass ? CONSUMER_CASE_CLASS_FEE_PAISE : quote.amount);
-  let reserved = false;
-  if (!isConsumerCaseClass && quote.amount === INTRO_COURSE_FEE_PAISE) {
-    reserved = await reserveIntroOrder(env, {
-      orderId: order.id, studentId: `guest_${guest.name.split("/").at(-1)}`,
-      courseId, purchaseType: "certification",
-    });
-    if (!reserved) order = await makeOrder(REGULAR_COURSE_FEE_PAISE);
-  }
+  const order = await makeOrder(isConsumerCaseClass ? CONSUMER_CASE_CLASS_FEE_PAISE : quote.amount);
   const response = await fetch(`${firestoreDocumentsUrl}/${guest.name}?currentDocument.exists=false`, {
     method: "PATCH",
     headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
