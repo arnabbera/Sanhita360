@@ -59,6 +59,20 @@ export default function ConsumerCaseDraftingClassPage() {
     }
   };
 
+  const handleClaim = async () => {
+    if (!firebaseUser || !purchaseCode || enrollmentComplete || paying) return;
+    setPaying(true);
+    setError("");
+    try {
+      await claimGuestCoursePurchase(purchaseCode);
+      setEnrollmentComplete(true);
+    } catch (claimError) {
+      setError(claimError?.message || "Unable to attach this payment to your Google account. Please retry.");
+    } finally {
+      setPaying(false);
+    }
+  };
+
   const copyReference = async () => {
     try {
       await navigator.clipboard.writeText(purchaseCode);
@@ -114,7 +128,9 @@ export default function ConsumerCaseDraftingClassPage() {
             <p>{enrollmentComplete ? <>You are enrolled in <strong>{COURSE_TITLE}</strong> using <strong>{firebaseUser?.email}</strong>. Sign in with this same Google account to access your student account.</> : "Your payment has been verified. If enrolment is still processing, remain signed in and retry or contact Sanhita360 support with this purchase reference."}</p>
             <div className="consumer-class-reference"><span>Purchase reference</span><code>{purchaseCode}</code><button type="button" onClick={copyReference}>{copied ? "Copied" : "Copy reference"}</button></div>
             <p className="consumer-class-small">Keep this reference until you receive the class schedule and joining instructions.</p>
+            {!enrollmentComplete && firebaseUser && <button type="button" className="consumer-class-pay-button" onClick={handleClaim} disabled={paying}>{paying ? "Completing enrolment…" : "Retry Google Account Enrolment"}</button>}
             {enrollmentComplete && <Link className="consumer-class-student-link" to="/student">Go to Student Portal</Link>}
+            {error && <p className="consumer-class-error" role="alert">{error}</p>}
           </div> : <>
             <span className="consumer-class-kicker"><FaCreditCard /> Registration</span>
             <h2>Enrol in this online class</h2>
