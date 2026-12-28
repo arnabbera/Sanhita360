@@ -10,6 +10,8 @@ import { MASTERDA_SURYA_SEN_POST } from "../src/features/public/posts/data/maste
 import { PRAFULLA_CHAKI_POST } from "../src/features/public/posts/data/prafullaChakiPost.js";
 
 const COURSE_FEE_PAISE = 4900;
+const CRIMINAL_LAW_I_COURSE_ID = "criminal-law-i-transitioning-from-ipc-to-bns";
+const CRIMINAL_LAW_I_FEE_PAISE = 4000;
 // Retained only to verify payments created before the sitewide fee update.
 const LEGACY_INTRO_COURSE_FEE_PAISE = 9900;
 const LEGACY_REGULAR_COURSE_FEE_PAISE = 29900;
@@ -1339,7 +1341,7 @@ const createOrder = async (request, env) => {
   const existingOrderId = getFirestoreValue(fields, `${pendingPath}.payment.orderId`)?.stringValue;
   const existingAmount = Number(getFirestoreValue(fields, `${pendingPath}.payment.amount`)?.integerValue);
   const existingType = getFirestoreValue(fields, `${pendingPath}.payment.purchaseType`)?.stringValue;
-  if (existingOrderId && existingType === purchaseType &&
+  if (courseId !== CRIMINAL_LAW_I_COURSE_ID && existingOrderId && existingType === purchaseType &&
       getFirestoreValue(fields, `${pendingPath}.payment.status`)?.stringValue === "pending" &&
       Number.isSafeInteger(existingAmount) && existingAmount > 0) {
     const previous = await razorpayRequest(env, `/orders/${encodeURIComponent(existingOrderId)}`);
@@ -1366,7 +1368,7 @@ const createOrder = async (request, env) => {
     order = await makeOrder(orderAmount);
   } else {
     const quote = await coursePricing(env);
-    courseFee = quote.amount;
+    courseFee = courseId === CRIMINAL_LAW_I_COURSE_ID ? CRIMINAL_LAW_I_FEE_PAISE : quote.amount;
     orderAmount = courseFee + (purchaseType === "premium" ? LIVE_CLASS_FEE_PAISE : 0);
     order = await makeOrder(orderAmount);
     if (quote.remaining > 0 && courseFee === COURSE_FEE_PAISE) {
