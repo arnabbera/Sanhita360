@@ -49,7 +49,7 @@ export default function MootCourtArgumentClassPage() {
         );
         if (active) setAlreadyEnrolled(paid);
       } catch (lookupError) {
-        console.error("Unable to check existing consumer class enrolment:", lookupError);
+        console.error("Unable to check existing moot court class enrolment:", lookupError);
         if (active) setEnrollmentCheckFailed(true);
       } finally {
         if (active) setCheckingEnrollment(false);
@@ -120,10 +120,10 @@ export default function MootCourtArgumentClassPage() {
   return <>
     <SEO
       title="How to Argue in a Moot Court Competition | Online Class ₹49 | Sanhita360"
-      description="Join Sanhita360's practical online class on drafting and filing a moot court argument before the appropriate Moot Court. Enrol for ₹49."
+      description="Join Sanhita360's practical online class on moot proposition analysis, legal research, written submissions and oral advocacy. Enrol for ₹49."
       image="/live-online-classes-og.jpg"
       canonical="/online-classes/how-to-argue-in-moot-court"
-      keywords={["moot court drafting class", "how to file moot court argument", "consumer commission procedure", "moot court argument drafting course", "online consumer law class"]}
+      keywords={["moot court argument class", "moot court competition preparation", "legal research", "written submissions", "oral advocacy"]}
     />
     <Header />
     <main className="consumer-class-page">
@@ -133,7 +133,7 @@ export default function MootCourtArgumentClassPage() {
         <div className="consumer-class-hero-grid">
           <div>
             <h1>{COURSE_TITLE}</h1>
-            <p>A practical learning session on consumer remedies, identifying the appropriate Moot Court, drafting a complaint and understanding the filing process.</p>
+            <p>A practical online class for law students covering moot proposition analysis, legal research, written submissions, oral arguments and courtroom advocacy.</p>
             <div className="consumer-class-price"><span>Course fee</span><strong>₹49</strong><small>One-time payment</small></div>
             <a className="consumer-class-cta" href="#enrol-now">Enrol Now for ₹49</a>
             <div className="consumer-class-trust"><span><FaLock /> Secure Razorpay checkout</span><span><FaShieldAlt /> Payment verification</span></div>
