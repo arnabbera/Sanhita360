@@ -328,7 +328,15 @@ const StudentDashboard = () => {
 
                     return {
                       enrollment,
-                      course: null,
+                      course: enrollment?.courseId === "consumer-case-drafting"
+                        ? {
+                            id: "consumer-case-drafting",
+                            title: "How to Draft and File a Consumer Case",
+                            shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
+                            totals: { chapters: 0 },
+                            isOneOffOnlineClass: true,
+                          }
+                        : null,
                     };
                   }
                 },
@@ -501,6 +509,11 @@ const StudentDashboard = () => {
       );
 
     if (!slug) {
+      return;
+    }
+
+    if (slug === "consumer-case-drafting") {
+      navigate("/online-classes/draft-and-file-consumer-case");
       return;
     }
 
