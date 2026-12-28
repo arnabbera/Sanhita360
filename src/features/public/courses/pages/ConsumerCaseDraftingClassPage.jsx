@@ -4,7 +4,7 @@ import { FaArrowLeft, FaBookOpen, FaCheckCircle, FaCreditCard, FaLock, FaShieldA
 import Header from "../../../home/components/Header";
 import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
-import { claimGuestCoursePurchase, payForGuestCourse } from "../../../../services/razorpayPaymentService";
+import { claimGuestCoursePurchase, claimGuestCoursePurchasesByEmail, payForGuestCourse } from "../../../../services/razorpayPaymentService";
 import { useAuth } from "../../../../hooks/useAuth";
 import { getStudentEnrollments, hasPaidCourseAccess } from "../../../../services/studentEnrollmentService";
 
@@ -32,11 +32,15 @@ export default function ConsumerCaseDraftingClassPage() {
   useEffect(() => {
     let active = true;
     const checkExistingEnrollment = async () => {
-      if (!firebaseUser?.uid) {
+      setAlreadyEnrolled(false);
+    if (!firebaseUser?.uid) {
         if (active) setCheckingEnrollment(false);
         return;
       }
       try {
+        // Recover a previously paid guest checkout using the verified Google email
+        // before deciding whether this account still needs to pay.
+        await claimGuestCoursePurchasesByEmail();
         const records = await getStudentEnrollments(firebaseUser.uid);
         const paid = (Array.isArray(records) ? records : []).some(
           (record) => record?.courseId === COURSE_ID && hasPaidCourseAccess(record),
