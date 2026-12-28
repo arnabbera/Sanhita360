@@ -190,3 +190,25 @@ export const payForGuestCourse = async ({ courseId, courseTitle, name, email }) 
 };
 
 export default payForCourseWithRazorpay;
+
+
+/**
+ * Attach a verified guest checkout to the currently authenticated Google/Firebase account.
+ * The Worker verifies the Firebase ID token and writes the paid course enrollment.
+ */
+export const claimGuestCoursePurchase = async (purchaseCode) => {
+  const user = auth.currentUser;
+  if (!user) throw new Error("Sign in with Google to complete your enrolment.");
+  const token = await user.getIdToken();
+  const response = await fetch("/api/guest/claim", {
+    method: "POST",
+    headers: {
+      authorization: `Bearer ${token}`,
+      "content-type": "application/json",
+    },
+    body: JSON.stringify({ purchaseCode }),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.error || "Payment succeeded, but account enrolment could not be completed. Please retry while signed in.");
+  return result;
+};
