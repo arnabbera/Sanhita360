@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { FaArrowLeft, FaBookOpen, FaCheckCircle, FaCreditCard, FaLock, FaShieldAlt } from "react-icons/fa";
 import Header from "../../../home/components/Header";
@@ -6,6 +6,7 @@ import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
 import { claimGuestCoursePurchase, payForGuestCourse } from "../../../../services/razorpayPaymentService";
 import { useAuth } from "../../../../hooks/useAuth";
+import { getStudentEnrollments, hasPaidCourseAccess } from "../../../../services/studentEnrollmentService";
 
 const COURSE_ID = "consumer-case-drafting";
 const COURSE_TITLE = "How to Draft and File a Consumer Case";
@@ -25,6 +26,32 @@ export default function ConsumerCaseDraftingClassPage() {
   const [purchaseCode, setPurchaseCode] = useState("");
   const [enrollmentComplete, setEnrollmentComplete] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [alreadyEnrolled, setAlreadyEnrolled] = useState(false);
+  const [checkingEnrollment, setCheckingEnrollment] = useState(true);
+
+  useEffect(() => {
+    let active = true;
+    const checkExistingEnrollment = async () => {
+      if (!firebaseUser?.uid) {
+        if (active) setCheckingEnrollment(false);
+        return;
+      }
+      try {
+        const records = await getStudentEnrollments(firebaseUser.uid);
+        const paid = (Array.isArray(records) ? records : []).some(
+          (record) => record?.courseId === COURSE_ID && hasPaidCourseAccess(record),
+        );
+        if (active) setAlreadyEnrolled(paid);
+      } catch (lookupError) {
+        console.error("Unable to check existing consumer class enrolment:", lookupError);
+      } finally {
+        if (active) setCheckingEnrollment(false);
+      }
+    };
+    setCheckingEnrollment(true);
+    checkExistingEnrollment();
+    return () => { active = false; };
+  }, [firebaseUser?.uid]);
 
   const handleGoogleSignIn = async () => {
     setSigningIn(true);
@@ -39,7 +66,7 @@ export default function ConsumerCaseDraftingClassPage() {
   };
 
   const handlePayment = async () => {
-    if (!firebaseUser || paying || purchaseCode) return;
+    if (!firebaseUser || paying || purchaseCode || alreadyEnrolled) return;
     setPaying(true);
     setError("");
     try {
@@ -142,9 +169,9 @@ export default function ConsumerCaseDraftingClassPage() {
                 <div><strong>{firebaseUser.displayName || profile?.displayName || "Google account"}</strong><span>{firebaseUser.email}</span></div>
                 <span className="consumer-class-signed-in"><FaCheckCircle /> Signed in</span>
               </div>
-              <button type="button" className="consumer-class-pay-button" onClick={handlePayment} disabled={paying}>
+              {checkingEnrollment ? <p className="consumer-class-intro">Checking your existing enrolment…</p> : alreadyEnrolled ? <div className="consumer-class-already-enrolled"><p><FaCheckCircle /> You have already paid and are enrolled in this class. No further payment is required.</p><Link className="consumer-class-student-link" to="/student">Go to Student Dashboard</Link></div> : <button type="button" className="consumer-class-pay-button" onClick={handlePayment} disabled={paying}>
                 {paying ? "Processing secure payment…" : "Pay ₹49 and Complete Enrolment"}
-              </button>
+              </button>}
             </> : <button type="button" className="consumer-class-google-button" onClick={handleGoogleSignIn} disabled={signingIn}>
               {signingIn ? "Connecting to Google…" : "Enrol with Google"}
             </button>}
@@ -188,7 +215,7 @@ export default function ConsumerCaseDraftingClassPage() {
       .consumer-class-signed-in{display:inline-flex;align-items:center;gap:5px;color:#15803d;font-size:.78rem;font-weight:800}
       .consumer-class-google-button,.consumer-class-pay-button{display:flex;justify-content:center;width:100%;padding:16px;border:0;border-radius:10px;color:#fff;background:#1453a3;font:inherit;font-weight:900;cursor:pointer}
       .consumer-class-google-button:disabled,.consumer-class-pay-button:disabled{opacity:.65;cursor:wait}
-      .consumer-class-student-link{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:9px;color:#fff;background:#1453a3;font-weight:800;text-decoration:none}
+      .consumer-class-already-enrolled{margin:16px 0;padding:16px;border:1px solid #86efac;border-radius:12px;background:#f0fdf4}.consumer-class-already-enrolled p{display:flex;align-items:center;gap:8px;color:#166534;font-weight:700;line-height:1.6}.consumer-class-student-link{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:9px;color:#fff;background:#1453a3;font-weight:800;text-decoration:none}
       .consumer-class-payment-note{display:flex;gap:9px;margin:18px 0 8px;color:#42607e;font-size:.9rem;line-height:1.6}.consumer-class-small{color:#64748b;font-size:.85rem;line-height:1.6}.consumer-class-small a{color:#1d4ed8}
       .consumer-class-error{padding:12px;border-radius:8px;color:#991b1b;background:#fef2f2;line-height:1.5}.consumer-class-success{text-align:center}.consumer-class-success-icon{display:block;margin:0 auto 16px;color:#15803d;font-size:3rem}
       .consumer-class-success .consumer-class-kicker{justify-content:center}.consumer-class-success p{color:#52657b;line-height:1.7}
