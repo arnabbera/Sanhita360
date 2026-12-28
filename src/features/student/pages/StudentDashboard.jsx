@@ -308,10 +308,21 @@ const StudentDashboard = () => {
                   enrollment,
                 ) => {
                   try {
-                    const course =
+                    const loadedCourse =
                       await getCourseById(
                         enrollment.courseId,
                       );
+                    const course = loadedCourse || (
+                      enrollment?.courseId === "consumer-case-drafting"
+                        ? {
+                            id: "consumer-case-drafting",
+                            title: "How to Draft and File a Consumer Case",
+                            shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
+                            totals: { chapters: 0 },
+                            isOneOffOnlineClass: true,
+                          }
+                        : null
+                    );
 
                     return {
                       enrollment,
