@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
+import { useAuth } from "../../../hooks/useAuth";
 
 const menuItems = [
   { to: "/", label: "Home" },
@@ -26,10 +27,13 @@ const menuItems = [
   { id: "about", label: "About", links: [
     { to: "/about", label: "Sanhita360" },
     { to: "/about/founder", label: "Founder" },
+    { to: "/search-my-cases", label: "MyCase" },
   ] },
 ];
 
 export default function Header() {
+  const { firebaseUser, loading: authLoading } = useAuth();
+  const dashboardPath = firebaseUser ? "/student" : "/login?next=%2Fstudent";
   const [menuOpen, setMenuOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState(null);
   const headerRef = useRef(null);
@@ -92,7 +96,7 @@ export default function Header() {
         </Link>
         <nav className="ns-desktop-menu" aria-label="Main navigation">{menuItems.map((item) => renderItem(item, false))}</nav>
         <div className="ns-header-account-actions">
-          <Link className="ns-header-login" to="/search-my-cases" onClick={closeMenu}>MyCase</Link>
+          <Link className="ns-header-login" to={dashboardPath} onClick={closeMenu} aria-label="Open your dashboard">{authLoading ? "MyDashboard" : "MyDashboard"}</Link>
           <button ref={mobileToggleRef} type="button" className="ns-mobile-toggle" aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={menuOpen} aria-controls="ns-mobile-navigation" onClick={() => { setMenuOpen((open) => !open); setOpenGroup(null); }}>
             {menuOpen ? <FaTimes /> : <FaBars />}
