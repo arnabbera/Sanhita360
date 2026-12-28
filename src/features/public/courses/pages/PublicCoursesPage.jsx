@@ -973,9 +973,10 @@ export default function PublicCoursesPage() {
             }
 
             .course-grid {
-              display: grid;
-              grid-template-columns:
-                repeat(3, minmax(0, 1fr));
+              display: grid !important;
+              width: 100%;
+              grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+              align-items: stretch;
               gap: 22px;
             }
 
@@ -1256,8 +1257,7 @@ export default function PublicCoursesPage() {
               }
 
               .course-grid {
-                grid-template-columns:
-                  repeat(2, minmax(0, 1fr));
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
               }
 
               .seo-learning-grid {
@@ -1318,7 +1318,18 @@ export default function PublicCoursesPage() {
               }
 
               .course-grid {
-                grid-template-columns: 1fr;
+                display: flex !important;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                gap: 16px;
+                padding: 2px 2px 18px;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+              }
+
+              .course-grid > .public-course-card {
+                flex: 0 0 min(86vw, 340px);
+                scroll-snap-align: start;
               }
 
               .course-meta {
