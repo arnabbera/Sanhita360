@@ -211,10 +211,10 @@ const StudentDashboard = () => {
     firebaseUser?.displayName ||
     "Student";
 
-  const firstName =
+  const welcomeName =
     displayName
       .trim()
-      .split(/\s+/)[0] ||
+      .replace(/^(mr|mrs|ms|miss|dr)\.?\s+/i, "") ||
     "Student";
 
   const email =
@@ -1022,7 +1022,7 @@ const StudentDashboard = () => {
 
           <h1>
             Welcome back,{" "}
-            {firstName}
+            {welcomeName}
           </h1>
 
           <p>
