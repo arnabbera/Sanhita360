@@ -81,20 +81,14 @@ export default function MyCourses({ view = "available" }) {
           enrollment?.courseId === "consumer-case-drafting" &&
           hasPaidCourseAccess(enrollment),
       );
-      if (
-        hasConsumerClassAccess &&
-        !activeCourses.some((course) => course?.id === "consumer-case-drafting")
-      ) {
-        activeCourses.push({
-          id: "consumer-case-drafting",
-          title: "How to Draft and File a Consumer Case",
-          shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
-          duration: "Online class",
-          totals: { chapters: 0 },
-          thumbnailUrl: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg",
-          isOneOffOnlineClass: true,
-        });
-      }
+      const oneOffClasses = [
+        { id: "consumer-case-drafting", title: "How to Draft and File a Consumer Case", shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.", duration: "Online class", totals: { chapters: 0 }, thumbnailUrl: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg", isOneOffOnlineClass: true },
+        { id: "moot-court-argument", title: "How to Argue in a Moot Court Competition", shortDescription: "Your paid Sanhita360 online class on moot proposition analysis, legal research and oral advocacy.", duration: "Online class", totals: { chapters: 0 }, isOneOffOnlineClass: true },
+      ];
+      oneOffClasses.forEach((oneOffClass) => {
+        const hasAccess = !isAdmin && studentEnrollments.some((enrollment) => enrollment?.courseId === oneOffClass.id && hasPaidCourseAccess(enrollment));
+        if (hasAccess && !activeCourses.some((course) => course?.id === oneOffClass.id)) activeCourses.push(oneOffClass);
+      });
 
       const coursesWithChapterCounts =
         await Promise.all(
