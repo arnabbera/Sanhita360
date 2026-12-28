@@ -4,7 +4,8 @@ import { FaArrowLeft, FaBookOpen, FaCheckCircle, FaCreditCard, FaLock, FaShieldA
 import Header from "../../../home/components/Header";
 import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
-import { payForGuestCourse } from "../../../../services/razorpayPaymentService";
+import { claimGuestCoursePurchase, payForGuestCourse } from "../../../../services/razorpayPaymentService";
+import { useAuth } from "../../../../hooks/useAuth";
 
 const COURSE_ID = "consumer-case-drafting";
 const COURSE_TITLE = "How to Draft and File a Consumer Case";
@@ -17,26 +18,42 @@ const topics = [
 ];
 
 export default function ConsumerCaseDraftingClassPage() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
+  const { firebaseUser, profile, signIn, loading: authLoading } = useAuth();
   const [paying, setPaying] = useState(false);
+  const [signingIn, setSigningIn] = useState(false);
   const [error, setError] = useState("");
   const [purchaseCode, setPurchaseCode] = useState("");
+  const [enrollmentComplete, setEnrollmentComplete] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const handlePayment = async (event) => {
-    event.preventDefault();
-    if (paying || purchaseCode) return;
+  const handleGoogleSignIn = async () => {
+    setSigningIn(true);
+    setError("");
+    try {
+      await signIn();
+    } catch (signInError) {
+      setError(signInError?.message || "Google sign-in failed. Please try again.");
+    } finally {
+      setSigningIn(false);
+    }
+  };
+
+  const handlePayment = async () => {
+    if (!firebaseUser || paying || purchaseCode) return;
     setPaying(true);
     setError("");
     try {
       const result = await payForGuestCourse({
-        courseId: COURSE_ID, courseTitle: COURSE_TITLE,
-        name: name.trim(), email: email.trim().toLowerCase(),
+        courseId: COURSE_ID,
+        courseTitle: COURSE_TITLE,
+        name: firebaseUser.displayName || profile?.displayName || "Sanhita360 Student",
+        email: firebaseUser.email,
       });
       setPurchaseCode(result.purchaseCode || "");
+      await claimGuestCoursePurchase(result.purchaseCode);
+      setEnrollmentComplete(true);
     } catch (paymentError) {
-      setError(paymentError?.message || "Payment could not be completed. Please try again.");
+      setError(paymentError?.message || "Payment/enrolment could not be completed. Please retry.");
     } finally {
       setPaying(false);
     }
@@ -93,22 +110,30 @@ export default function ConsumerCaseDraftingClassPage() {
           {purchaseCode ? <div className="consumer-class-success" role="status">
             <FaCheckCircle className="consumer-class-success-icon" />
             <span className="consumer-class-kicker">Payment verified</span>
-            <h2>Your enrolment request is recorded.</h2>
-            <p>Thank you for registering for <strong>{COURSE_TITLE}</strong>. Save this purchase reference so Sanhita360 can locate your payment record.</p>
+            <h2>{enrollmentComplete ? "Your enrolment is complete!" : "Payment received — finishing enrolment."}</h2>
+            <p>{enrollmentComplete ? <>You are enrolled in <strong>{COURSE_TITLE}</strong> using <strong>{firebaseUser?.email}</strong>. Sign in with this same Google account to access your student account.</> : "Your payment has been verified. If enrolment is still processing, remain signed in and retry or contact Sanhita360 support with this purchase reference."}</p>
             <div className="consumer-class-reference"><span>Purchase reference</span><code>{purchaseCode}</code><button type="button" onClick={copyReference}>{copied ? "Copied" : "Copy reference"}</button></div>
             <p className="consumer-class-small">Keep this reference until you receive the class schedule and joining instructions.</p>
+            {enrollmentComplete && <Link className="consumer-class-student-link" to="/student">Go to Student Portal</Link>}
           </div> : <>
             <span className="consumer-class-kicker"><FaCreditCard /> Registration</span>
             <h2>Enrol in this online class</h2>
-            <p className="consumer-class-intro">Enter your details and complete the secure payment. You do not need to create an account before paying.</p>
+            <p className="consumer-class-intro">Sign in with your Google account first. Your paid enrolment will be linked to that Sanhita360 student account.</p>
             <div className="consumer-class-total"><span>Total payable</span><strong>₹49</strong></div>
-            <form onSubmit={handlePayment} className="consumer-class-form">
-              <label>Full name<input required maxLength={120} autoComplete="name" value={name} onChange={e => setName(e.target.value)} placeholder="Enter your full name" /></label>
-              <label>Email address<input required type="email" maxLength={254} autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="Enter an active email address" /></label>
-              <button type="submit" disabled={paying}>{paying ? "Opening secure payment…" : "Pay ₹49 and Enrol"}</button>
-            </form>
+            {authLoading ? <p className="consumer-class-intro">Checking your sign-in status…</p> : firebaseUser ? <>
+              <div className="consumer-class-google-user">
+                <img src={firebaseUser.photoURL || "/images/default-avatar.png"} alt="" />
+                <div><strong>{firebaseUser.displayName || profile?.displayName || "Google account"}</strong><span>{firebaseUser.email}</span></div>
+                <span className="consumer-class-signed-in"><FaCheckCircle /> Signed in</span>
+              </div>
+              <button type="button" className="consumer-class-pay-button" onClick={handlePayment} disabled={paying}>
+                {paying ? "Processing secure payment…" : "Pay ₹49 and Complete Enrolment"}
+              </button>
+            </> : <button type="button" className="consumer-class-google-button" onClick={handleGoogleSignIn} disabled={signingIn}>
+              {signingIn ? "Connecting to Google…" : "Continue with Google"}
+            </button>}
             {error && <p className="consumer-class-error" role="alert">{error}</p>}
-            <p className="consumer-class-payment-note"><FaLock /> Razorpay processes the payment. Your enrolment is recorded only after payment verification.</p>
+            <p className="consumer-class-payment-note"><FaLock /> Secure Razorpay payment. After payment verification, the course enrolment is attached to your signed-in Google account.</p>
             <p className="consumer-class-small">By proceeding, you agree to Sanhita360's <Link to="/terms-and-conditions">Terms</Link> and acknowledge the <Link to="/privacy-policy">Privacy Policy</Link>.</p>
           </>}
         </div>
@@ -139,6 +164,15 @@ export default function ConsumerCaseDraftingClassPage() {
       .consumer-class-intro{color:#5d6d82;line-height:1.7}.consumer-class-total{display:flex;justify-content:space-between;align-items:center;margin:22px 0;padding:16px 18px;border-radius:12px;color:#70490d;background:#fff8e9;font-weight:800}.consumer-class-total strong{font-size:2rem}
       .consumer-class-form{display:grid;gap:16px}.consumer-class-form label{display:grid;gap:7px;color:#20344e;font-weight:700}.consumer-class-form input{box-sizing:border-box;width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:9px;color:#10243e;background:#fff;font:inherit}
       .consumer-class-form input:focus{outline:3px solid #bfdbfe;border-color:#2563eb}.consumer-class-form button{padding:16px;border:0;border-radius:10px;color:#fff;background:#1453a3;font:inherit;font-weight:900;cursor:pointer}.consumer-class-form button:disabled{opacity:.65;cursor:wait}
+      .consumer-class-google-user{display:flex;align-items:center;gap:12px;margin:18px 0;padding:14px;border:1px solid #dbe5ef;border-radius:12px;background:#f8fafc}
+      .consumer-class-google-user img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+      .consumer-class-google-user div{display:grid;gap:3px;min-width:0;flex:1}
+      .consumer-class-google-user div strong{color:#172b45}
+      .consumer-class-google-user div span{overflow-wrap:anywhere;color:#64748b;font-size:.86rem}
+      .consumer-class-signed-in{display:inline-flex;align-items:center;gap:5px;color:#15803d;font-size:.78rem;font-weight:800}
+      .consumer-class-google-button,.consumer-class-pay-button{display:flex;justify-content:center;width:100%;padding:16px;border:0;border-radius:10px;color:#fff;background:#1453a3;font:inherit;font-weight:900;cursor:pointer}
+      .consumer-class-google-button:disabled,.consumer-class-pay-button:disabled{opacity:.65;cursor:wait}
+      .consumer-class-student-link{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:9px;color:#fff;background:#1453a3;font-weight:800;text-decoration:none}
       .consumer-class-payment-note{display:flex;gap:9px;margin:18px 0 8px;color:#42607e;font-size:.9rem;line-height:1.6}.consumer-class-small{color:#64748b;font-size:.85rem;line-height:1.6}.consumer-class-small a{color:#1d4ed8}
       .consumer-class-error{padding:12px;border-radius:8px;color:#991b1b;background:#fef2f2;line-height:1.5}.consumer-class-success{text-align:center}.consumer-class-success-icon{display:block;margin:0 auto 16px;color:#15803d;font-size:3rem}
       .consumer-class-success .consumer-class-kicker{justify-content:center}.consumer-class-success p{color:#52657b;line-height:1.7}
