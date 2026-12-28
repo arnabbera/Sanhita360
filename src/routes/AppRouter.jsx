@@ -94,6 +94,7 @@ import GuestCheckoutPage from "../features/public/courses/pages/GuestCheckoutPag
 import ClaimPurchasePage from "../features/public/courses/pages/ClaimPurchasePage";
 import LiveOnlineClassesPage from "../features/public/courses/pages/LiveOnlineClassesPage";
 import ConsumerCaseDraftingClassPage from "../features/public/courses/pages/ConsumerCaseDraftingClassPage";
+import MootCourtArgumentClassPage from "../features/public/courses/pages/MootCourtArgumentClassPage";
 
 import PropertyRegistrationPage from "../features/public/services/pages/PropertyRegistrationPage";
 import FreeConsultationPage from "../features/public/services/pages/FreeConsultationPage";
@@ -330,6 +331,7 @@ export default function AppRouter() {
       />
 
       <Route path="/online-classes/draft-and-file-consumer-case" element={<ConsumerCaseDraftingClassPage />} />
+      <Route path="/online-classes/how-to-argue-in-moot-court" element={<MootCourtArgumentClassPage />} />
 
       <Route
         path="/share/live-online-classes-card-v3"
