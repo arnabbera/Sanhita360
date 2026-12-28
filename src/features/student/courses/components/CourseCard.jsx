@@ -24,7 +24,7 @@ const CourseCard = ({
     enrollment?.certification?.payment
       ?.status === "paid";
   const isPaidEnrollment = enrollment?.payment?.status === "paid" || certificationPaymentCompleted;
-  const isConsumerClass = course?.id === "consumer-case-drafting";
+  const isConsumerClass = ["consumer-case-drafting", "moot-court-argument"].includes(course?.id);
 
   const thumbnail =
     course?.media?.thumbnailUrl ||
@@ -39,6 +39,10 @@ const CourseCard = ({
 
     if (course?.id === "consumer-case-drafting") {
       navigate("/online-classes/draft-and-file-consumer-case");
+      return;
+    }
+    if (course?.id === "moot-court-argument") {
+      navigate("/online-classes/how-to-argue-in-moot-court");
       return;
     }
 
