@@ -484,7 +484,7 @@ export default function CourseDetails() {
     course?.slug ===
     "criminal-law-i-transitioning-from-ipc-to-bns";
 
-  const courseAmountPaise = Number(enrollment?.certification?.payment?.amount || 0) || (isCriminalLawCourse ? 4000 : pricing?.amount) || 0;
+  const courseAmountPaise = Number(enrollment?.certification?.payment?.amount || 0) || (isCriminalLawCourse ? 4900 : pricing?.amount) || 0;
   const courseFeeLabel = courseAmountPaise ? formatINR(courseAmountPaise) : "current price";
   const premiumFeeLabel = courseAmountPaise ? formatINR(courseAmountPaise + 49900) : "price at checkout";
 
