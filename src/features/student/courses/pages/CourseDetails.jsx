@@ -1207,7 +1207,7 @@ export default function CourseDetails() {
 
             {!certificationPaymentCompleted && (
               <div className="ns-course-enroll-action">
-                <p>Pay the one-time course fee to unlock all chapters, study PDFs, mock tests and the final examination. Introductory price {formatINR(9900)} for the first 100 checkout reservations, then {formatINR(29900)}.</p>
+                <p>Pay the one-time course fee to unlock all chapters, study PDFs, mock tests and the final examination. The one-time course enrollment fee is {formatINR(4900)}.</p>
               </div>
             )}
               </>
