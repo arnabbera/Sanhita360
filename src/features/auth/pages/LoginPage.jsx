@@ -35,8 +35,9 @@ export default function LoginPage() {
   const safeNext = (["/student/free-preview/law-of-torts-mv-and-cp-laws", "/student/free-preview/code-of-civil-procedure-and-limitation", "/student/free-preview/public-international-law", "/student/free-preview/general-principles-of-contract-and-specific-relief", "/student/free-preview/environmental-law", "/student/free-preview/indian-constitutional-law-i", "/student/free-preview/human-rights-law-and-practice"].includes(next) || next === freeLessonPath || next === "/claim-purchase" || next?.startsWith("/student/courses/")) &&
     !next.startsWith("//") && !next.includes("\\") &&
     !next.includes("?") && !next.includes("#") ? next : "/student";
-  const destination = isCriminalTrial ? freeLessonPath : isCourseLogin ? safeNext : window.localStorage.getItem("sanhita360-guest-latest")
-    ? "/claim-purchase" : safeNext;
+  // All regular student sign-ins land on the main student dashboard.
+  // The dashboard performs any remaining paid guest-purchase recovery.
+  const destination = isCriminalTrial ? freeLessonPath : "/student";
 
   useEffect(() => {
     if (isCriminalTrial) void trackFunnelEvent("signup_view", criminalCourseId);
@@ -68,7 +69,7 @@ export default function LoginPage() {
             for (const courseId of claimed) {
               window.localStorage.removeItem(`sanhita360-guest-${courseId}`);
             }
-            navigate("/student/enrolled-courses", { replace: true });
+            navigate("/student", { replace: true });
             return;
           }
         }
