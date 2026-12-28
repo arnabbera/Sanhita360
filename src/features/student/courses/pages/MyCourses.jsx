@@ -73,6 +73,29 @@ export default function MyCourses({ view = "available" }) {
             )
           : [];
 
+      // The one-off ₹49 consumer-case class is intentionally outside
+      // the published course catalogue. Add it only for students whose
+      // verified payment is already present in their enrolment record.
+      const hasConsumerClassAccess = !isAdmin && studentEnrollments.some(
+        (enrollment) =>
+          enrollment?.courseId === "consumer-case-drafting" &&
+          hasPaidCourseAccess(enrollment),
+      );
+      if (
+        hasConsumerClassAccess &&
+        !activeCourses.some((course) => course?.id === "consumer-case-drafting")
+      ) {
+        activeCourses.push({
+          id: "consumer-case-drafting",
+          title: "How to Draft and File a Consumer Case",
+          shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
+          duration: "Online class",
+          totals: { chapters: 0 },
+          thumbnailUrl: "/images/online-classes/how-to-file-a-case-in-consumer-forum-50kb.jpeg",
+          isOneOffOnlineClass: true,
+        });
+      }
+
       const coursesWithChapterCounts =
         await Promise.all(
           activeCourses.map(async (course) => {
