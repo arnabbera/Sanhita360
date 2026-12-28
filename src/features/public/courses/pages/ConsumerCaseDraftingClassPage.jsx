@@ -146,7 +146,7 @@ export default function ConsumerCaseDraftingClassPage() {
                 {paying ? "Processing secure payment…" : "Pay ₹49 and Complete Enrolment"}
               </button>
             </> : <button type="button" className="consumer-class-google-button" onClick={handleGoogleSignIn} disabled={signingIn}>
-              {signingIn ? "Connecting to Google…" : "Continue with Google"}
+              {signingIn ? "Connecting to Google…" : "Enrol with Google"}
             </button>}
             {error && <p className="consumer-class-error" role="alert">{error}</p>}
             <p className="consumer-class-payment-note"><FaLock /> Secure Razorpay payment. After payment verification, the course enrolment is attached to your signed-in Google account.</p>
