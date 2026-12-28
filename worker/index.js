@@ -9,8 +9,10 @@ import { ULLASKAR_DUTTA_POST } from "../src/features/public/posts/data/ullaskarD
 import { MASTERDA_SURYA_SEN_POST } from "../src/features/public/posts/data/masterdaSuryaSenPost.js";
 import { PRAFULLA_CHAKI_POST } from "../src/features/public/posts/data/prafullaChakiPost.js";
 
-const INTRO_COURSE_FEE_PAISE = 9900;
-const REGULAR_COURSE_FEE_PAISE = 29900;
+const COURSE_FEE_PAISE = 4900;
+// Retained only to verify payments created before the sitewide fee update.
+const LEGACY_INTRO_COURSE_FEE_PAISE = 9900;
+const LEGACY_REGULAR_COURSE_FEE_PAISE = 29900;
 const INTRO_OFFER_LIMIT = 100;
 const LIVE_CLASS_FEE_PAISE = 49900;
 const CONSUMER_CASE_CLASS_ID = "consumer-case-drafting";
@@ -1069,11 +1071,11 @@ const readPricing = async (env) => {
 const coursePricing = async (env) => {
   const { reserved } = await readPricing(env);
   return {
-    amount: reserved < INTRO_OFFER_LIMIT ? INTRO_COURSE_FEE_PAISE : REGULAR_COURSE_FEE_PAISE,
+    amount: COURSE_FEE_PAISE,
     currency: CURRENCY,
-    remaining: Math.max(0, INTRO_OFFER_LIMIT - reserved),
-    regularAmount: REGULAR_COURSE_FEE_PAISE,
-    introLimit: INTRO_OFFER_LIMIT,
+    remaining: 0,
+    regularAmount: COURSE_FEE_PAISE,
+    introLimit: 0,
   };
 };
 
@@ -1367,10 +1369,10 @@ const createOrder = async (request, env) => {
     courseFee = quote.amount;
     orderAmount = courseFee + (purchaseType === "premium" ? LIVE_CLASS_FEE_PAISE : 0);
     order = await makeOrder(orderAmount);
-    if (courseFee === INTRO_COURSE_FEE_PAISE) {
+    if (quote.remaining > 0 && courseFee === COURSE_FEE_PAISE) {
       introReserved = await reserveIntroOrder(env, { orderId: order.id, studentId, courseId, purchaseType });
       if (!introReserved) {
-        courseFee = REGULAR_COURSE_FEE_PAISE;
+        courseFee = COURSE_FEE_PAISE;
         orderAmount = courseFee + (purchaseType === "premium" ? LIVE_CLASS_FEE_PAISE : 0);
         order = await makeOrder(orderAmount);
       }
@@ -1470,8 +1472,8 @@ const verifyPayment = async (request, env) => {
   const expectedAmount = Number(getFirestoreValue(fields, `${paymentRoot}.payment.amount`)?.integerValue);
   const validAmount = Number.isSafeInteger(expectedAmount) && (
     purchaseType === "live-classes" ? expectedAmount === LIVE_CLASS_FEE_PAISE :
-      purchaseType === "certification" ? [4900, INTRO_COURSE_FEE_PAISE, REGULAR_COURSE_FEE_PAISE].includes(expectedAmount) :
-        [INTRO_COURSE_FEE_PAISE + LIVE_CLASS_FEE_PAISE, REGULAR_COURSE_FEE_PAISE + LIVE_CLASS_FEE_PAISE].includes(expectedAmount)
+      purchaseType === "certification" ? [COURSE_FEE_PAISE, LEGACY_INTRO_COURSE_FEE_PAISE, LEGACY_REGULAR_COURSE_FEE_PAISE].includes(expectedAmount) :
+        [COURSE_FEE_PAISE + LIVE_CLASS_FEE_PAISE, LEGACY_INTRO_COURSE_FEE_PAISE + LIVE_CLASS_FEE_PAISE, LEGACY_REGULAR_COURSE_FEE_PAISE + LIVE_CLASS_FEE_PAISE].includes(expectedAmount)
   );
   const validPayment = order.status === "paid" && payment.status === "captured" &&
     payment.order_id === orderId &&
@@ -1484,7 +1486,7 @@ const verifyPayment = async (request, env) => {
     fail("Payment is not captured yet. Please wait briefly and try again.", 409);
   }
   if (purchaseType !== "live-classes" &&
-      expectedAmount - (purchaseType === "premium" ? LIVE_CLASS_FEE_PAISE : 0) === INTRO_COURSE_FEE_PAISE) {
+      expectedAmount - (purchaseType === "premium" ? LIVE_CLASS_FEE_PAISE : 0) === LEGACY_INTRO_COURSE_FEE_PAISE) {
     const reservationToken = await getGoogleAccessToken(env);
     const reservationResponse = await fetch(`${firestoreDocumentsUrl}/${pricingReservations}/${orderId}`, {
       headers: { authorization: `Bearer ${reservationToken}` },
@@ -1664,12 +1666,12 @@ const guestVerify = async (request, env, url) => {
       order.notes?.guestId !== name.split("/").at(-1) || order.notes?.courseId !== fields.courseId?.stringValue ||
       !(fields.courseId?.stringValue === CONSUMER_CASE_CLASS_ID
         ? amount === CONSUMER_CASE_CLASS_FEE_PAISE
-        : [INTRO_COURSE_FEE_PAISE, REGULAR_COURSE_FEE_PAISE].includes(amount))) {
+        : [COURSE_FEE_PAISE, LEGACY_INTRO_COURSE_FEE_PAISE, LEGACY_REGULAR_COURSE_FEE_PAISE].includes(amount))) {
     fail("Payment is not captured yet. Please try again shortly.", 409);
   }
   if (fields.status?.stringValue !== "paid") {
     if (fields.status?.stringValue !== "pending") fail("This purchase was already claimed.", 409);
-    if (amount === INTRO_COURSE_FEE_PAISE) {
+    if (amount === LEGACY_INTRO_COURSE_FEE_PAISE) {
       const reservation = await fetch(`${firestoreDocumentsUrl}/${pricingReservations}/${orderId}`, {
         headers: { authorization: `Bearer ${token}` },
       });
@@ -2221,7 +2223,7 @@ export default {
       let priceDescription = "";
       try {
         const quote = await coursePricing(env);
-        priceDescription = ` Current course enrollment price: ₹${quote.amount / 100}${quote.remaining > 0 ? " for the first 100 checkout reservations; then ₹299" : ""}.`;
+        priceDescription = ` Current course enrollment price: ₹${quote.amount / 100}.`;
       } catch (error) {
         console.error("Unable to add current catalogue price metadata", error.message);
       }
