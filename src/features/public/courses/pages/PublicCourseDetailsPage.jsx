@@ -1093,7 +1093,7 @@ export default function PublicCourseDetailsPage() {
                   </h3>
 
                   <p>
-                    The one-time course fee is <strong>₹99 for the first 100 course checkout reservations, then ₹299</strong>. The available price is confirmed in checkout. After successful payment, that course and its learning materials become available under Enrolled Courses in the student portal.
+                    The one-time course fee is <strong>₹49 for every course</strong>. The final amount is confirmed in checkout. After successful payment, that course and its learning materials become available under Enrolled Courses in the student portal.
                   </p>
                 </article>
 
