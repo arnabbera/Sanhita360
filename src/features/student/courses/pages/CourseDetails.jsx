@@ -480,7 +480,11 @@ export default function CourseDetails() {
 
   const certificationAvailable = true;
 
-  const courseAmountPaise = Number(enrollment?.certification?.payment?.amount || 0) || pricing?.amount || 0;
+  const isCriminalLawCourse =
+    course?.slug ===
+    "criminal-law-i-transitioning-from-ipc-to-bns";
+
+  const courseAmountPaise = Number(enrollment?.certification?.payment?.amount || 0) || (isCriminalLawCourse ? 4000 : pricing?.amount) || 0;
   const courseFeeLabel = courseAmountPaise ? formatINR(courseAmountPaise) : "current price";
   const premiumFeeLabel = courseAmountPaise ? formatINR(courseAmountPaise + 49900) : "price at checkout";
 
@@ -507,10 +511,6 @@ export default function CourseDetails() {
     isAdmin ||
     certification?.payment?.status ===
     "paid";
-
-  const isCriminalLawCourse =
-    course?.slug ===
-    "criminal-law-i-transitioning-from-ipc-to-bns";
 
   const isCivilProcedureCourse =
     course?.slug ===
