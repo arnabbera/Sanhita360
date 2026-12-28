@@ -48,7 +48,15 @@ import useCoursePricing, { formatINR } from "../../../../hooks/useCoursePricing"
 const COURSE_THUMBNAILS = {
   "public-international-law": "/images/courses/public-international-law.jpeg",
   "environmental-law": "/images/courses/Environmental-Law.jpeg",
+  "criminal-law-i": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
   "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "indian-constitutional-law-i": "/images/courses/Constitution-I.jpeg",
+  "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+  "media-law": "/images/courses/Media-Law.jpeg",
+  "code-of-civil-procedure-and-limitation": "/images/courses/code-of-civil-procedure.jpeg",
+  "law-of-torts-mv-and-cp-laws": "/images/courses/law-of-torts.jpeg",
+  "general-principles-of-contract-and-specific-relief": "/images/courses/contract-law.jpeg",
+  "family-law-i": "/images/courses/family-law-i-hindu.jpeg",
 };
 
 const getDesktopImage = (course) => {
@@ -533,12 +541,7 @@ export default function PublicCourseDetailsPage() {
   const isMediaLawCourse = course.slug === "media-law";
   const isHumanRightsCourse = course.slug === "human-rights-law-and-practice";
   const courseFreePath = `/student/free-preview/${course.slug}`;
-  const courseShareUrls = {
-    "public-international-law": "/share/public-international-law-card-v1",
-    "environmental-law": "/share/environmental-law-course-card-v1",
-    "criminal-law-i-transitioning-from-ipc-to-bns": "/share/criminal-law-i-bns-course-card-v1",
-  };
-  const shareUrl = `${SEO_CONFIG.siteUrl}${courseShareUrls[course.slug] || `/courses/${course.slug}`}`;
+  const shareUrl = `${SEO_CONFIG.siteUrl}/courses/${course.slug}?share=course-card-v2`;
   const copyShareLink = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);

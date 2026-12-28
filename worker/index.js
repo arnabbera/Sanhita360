@@ -13,6 +13,20 @@ const INTRO_COURSE_FEE_PAISE = 9900;
 const REGULAR_COURSE_FEE_PAISE = 29900;
 const INTRO_OFFER_LIMIT = 100;
 const LIVE_CLASS_FEE_PAISE = 49900;
+const CONSUMER_CASE_CLASS_ID = "consumer-case-drafting";
+const CONSUMER_CASE_CLASS_FEE_PAISE = 4900;
+const COURSE_SOCIAL_IMAGE_BY_SLUG = {
+  "criminal-law-i-transitioning-from-ipc-to-bns": "/images/courses/Criminal%20Law%20I-Transitioning%20from%20IPC%20to%20BNS.jpeg",
+  "public-international-law": "/images/courses/public-international-law.jpeg",
+  "environmental-law": "/images/courses/Environmental-Law.jpeg",
+  "indian-constitutional-law-i": "/images/courses/Constitution-I.jpeg",
+  "human-rights-law-and-practice": "/images/courses/Human-Rights-Law.jpeg",
+  "media-law": "/images/courses/Media-Law.jpeg",
+  "code-of-civil-procedure-and-limitation": "/images/courses/code-of-civil-procedure.jpeg",
+  "law-of-torts-mv-and-cp-laws": "/images/courses/law-of-torts.jpeg",
+  "general-principles-of-contract-and-specific-relief": "/images/courses/contract-law.jpeg",
+  "family-law-i": "/images/courses/family-law-i-hindu.jpeg",
+};
 const LIVE_CLASS_COURSE_IDS = new Set([
   "criminal-law-i-transitioning-from-ipc-to-bns",
   "code-of-civil-procedure-and-limitation",
@@ -1569,13 +1583,17 @@ const guestCheckout = async (request, env, url) => {
     }
   }
   const token = await getGoogleAccessToken(env);
-  const courseResponse = await fetch(`${firestoreDocumentsUrl}/projects/${FIREBASE_PROJECT_ID}/databases/(default)/documents/courses/${courseId}`, {
-    headers: { authorization: `Bearer ${token}` },
-  });
-  if (!courseResponse.ok) fail("This course is not available for checkout.", 404);
-  const course = await courseResponse.json();
-  if (course.fields?.status?.stringValue !== "published" || course.fields?.deleted?.booleanValue === true) {
-    fail("This course is not available for checkout.", 404);
+  // This one-off practical class is a standalone paid session, not a catalogue LL.B. course.
+  // All other guest checkouts must still reference a published Firestore course.
+  if (courseId !== CONSUMER_CASE_CLASS_ID) {
+    const courseResponse = await fetch(`${firestoreDocumentsUrl}/projects/${FIREBASE_PROJECT_ID}/databases/(default)/documents/courses/${courseId}`, {
+      headers: { authorization: `Bearer ${token}` },
+    });
+    if (!courseResponse.ok) fail("This course is not available for checkout.", 404);
+    const course = await courseResponse.json();
+    if (course.fields?.status?.stringValue !== "published" || course.fields?.deleted?.booleanValue === true) {
+      fail("This course is not available for checkout.", 404);
+    }
   }
   const code = [...crypto.getRandomValues(new Uint8Array(32))]
     .map((byte) => byte.toString(16).padStart(2, "0")).join("");
@@ -1585,10 +1603,11 @@ const guestCheckout = async (request, env, url) => {
     body: JSON.stringify({ amount, currency: CURRENCY, receipt: `guest_${Date.now()}_${code.slice(0, 8)}`,
       notes: { guestId: guest.name.split("/").at(-1), courseId, purchaseType: "certification" } }),
   });
-  const quote = await coursePricing(env);
-  let order = await makeOrder(quote.amount);
+  const isConsumerCaseClass = courseId === CONSUMER_CASE_CLASS_ID;
+  const quote = isConsumerCaseClass ? null : await coursePricing(env);
+  let order = await makeOrder(isConsumerCaseClass ? CONSUMER_CASE_CLASS_FEE_PAISE : quote.amount);
   let reserved = false;
-  if (quote.amount === INTRO_COURSE_FEE_PAISE) {
+  if (!isConsumerCaseClass && quote.amount === INTRO_COURSE_FEE_PAISE) {
     reserved = await reserveIntroOrder(env, {
       orderId: order.id, studentId: `guest_${guest.name.split("/").at(-1)}`,
       courseId, purchaseType: "certification",
@@ -1643,7 +1662,9 @@ const guestVerify = async (request, env, url) => {
       capturedPayment.order_id !== orderId || capturedPayment.amount !== amount || order.amount !== amount ||
       capturedPayment.currency !== CURRENCY || order.currency !== CURRENCY ||
       order.notes?.guestId !== name.split("/").at(-1) || order.notes?.courseId !== fields.courseId?.stringValue ||
-      ![INTRO_COURSE_FEE_PAISE, REGULAR_COURSE_FEE_PAISE].includes(amount)) {
+      !(fields.courseId?.stringValue === CONSUMER_CASE_CLASS_ID
+        ? amount === CONSUMER_CASE_CLASS_FEE_PAISE
+        : [INTRO_COURSE_FEE_PAISE, REGULAR_COURSE_FEE_PAISE].includes(amount))) {
     fail("Payment is not captured yet. Please try again shortly.", 409);
   }
   if (fields.status?.stringValue !== "paid") {
@@ -2279,6 +2300,15 @@ export default {
           loadCourseSocialMeta(env, slug), coursePricing(env),
         ]);
         let metadata = metadataResult.status === "fulfilled" ? metadataResult.value : null;
+        const courseSocialImage = COURSE_SOCIAL_IMAGE_BY_SLUG[slug];
+        if (courseSocialImage) {
+          metadata = {
+            ...(metadata || {}),
+            image: courseSocialImage,
+            imageWidth: 1200,
+            imageHeight: 675,
+          };
+        }
         if (slug === "criminal-law-i-transitioning-from-ipc-to-bns") {
           metadata = {
             ...metadata,

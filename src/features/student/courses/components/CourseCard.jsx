@@ -35,6 +35,11 @@ const CourseCard = ({
       return;
     }
 
+    if (course?.id === "consumer-case-drafting") {
+      navigate("/online-classes/draft-and-file-consumer-case");
+      return;
+    }
+
     navigate(
       `/student/courses/${course.id}${
         certificationPaymentCompleted

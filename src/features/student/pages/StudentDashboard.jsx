@@ -29,6 +29,7 @@ import {
 } from "react-router-dom";
 
 import { useAuth } from "../../../hooks/useAuth";
+import { claimGuestCoursePurchasesByEmail } from "../../../services/razorpayPaymentService";
 
 import {
   getCourseById,
@@ -282,6 +283,14 @@ const StudentDashboard = () => {
             "",
           );
 
+          // Claim any earlier guest checkout paid with this verified Google email
+          // before loading enrolments, so paid classes appear on the first dashboard visit.
+          try {
+            await claimGuestCoursePurchasesByEmail();
+          } catch (claimError) {
+            console.error("Unable to recover previous paid course purchases:", claimError);
+          }
+
           const [
             enrollments,
             courses,
@@ -308,10 +317,21 @@ const StudentDashboard = () => {
                   enrollment,
                 ) => {
                   try {
-                    const course =
+                    const loadedCourse =
                       await getCourseById(
                         enrollment.courseId,
                       );
+                    const course = loadedCourse || (
+                      enrollment?.courseId === "consumer-case-drafting"
+                        ? {
+                            id: "consumer-case-drafting",
+                            title: "How to Draft and File a Consumer Case",
+                            shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
+                            totals: { chapters: 0 },
+                            isOneOffOnlineClass: true,
+                          }
+                        : null
+                    );
 
                     return {
                       enrollment,
@@ -328,7 +348,15 @@ const StudentDashboard = () => {
 
                     return {
                       enrollment,
-                      course: null,
+                      course: enrollment?.courseId === "consumer-case-drafting"
+                        ? {
+                            id: "consumer-case-drafting",
+                            title: "How to Draft and File a Consumer Case",
+                            shortDescription: "Your paid Sanhita360 online class. View the class details and joining instructions.",
+                            totals: { chapters: 0 },
+                            isOneOffOnlineClass: true,
+                          }
+                        : null,
                     };
                   }
                 },
@@ -501,6 +529,11 @@ const StudentDashboard = () => {
       );
 
     if (!slug) {
+      return;
+    }
+
+    if (slug === "consumer-case-drafting") {
+      navigate("/online-classes/draft-and-file-consumer-case");
       return;
     }
 
