@@ -23,6 +23,8 @@ const CourseCard = ({
   const certificationPaymentCompleted =
     enrollment?.certification?.payment
       ?.status === "paid";
+  const isPaidEnrollment = enrollment?.payment?.status === "paid" || certificationPaymentCompleted;
+  const isConsumerClass = course?.id === "consumer-case-drafting";
 
   const thumbnail =
     course?.media?.thumbnailUrl ||
@@ -66,19 +68,19 @@ const CourseCard = ({
         <div className="ns-course-status-badges">
           <span
             className={`ns-course-status-badge ${
-              certificationPaymentCompleted
+              isPaidEnrollment
                 ? "is-active"
                 : "is-inactive"
             }`}
           >
-            {certificationPaymentCompleted ? (
+            {isPaidEnrollment ? (
               <FaCheckCircle />
             ) : (
               <FaLock />
             )}
             {adminDraft
               ? "Draft Review"
-              : certificationPaymentCompleted
+              : isPaidEnrollment
                 ? "Enrolled"
                 : "Available"}
           </span>
@@ -105,7 +107,7 @@ const CourseCard = ({
           </span>
         </div>
 
-        {certificationPaymentCompleted && (
+        {isPaidEnrollment && !isConsumerClass && (
           <div className="ns-student-progress">
             <div className="ns-student-progress-heading">
               <span>Progress</span>
@@ -131,13 +133,18 @@ const CourseCard = ({
             type="button"
             onClick={handleOpen}
           >
-            {adminDraft || certificationPaymentCompleted ? <FaBookOpen /> : <FaAward />}
+            {adminDraft || isPaidEnrollment ? <FaBookOpen /> : <FaAward />}
             {adminDraft
               ? "Edit & Verify Course"
-              : certificationPaymentCompleted
+              : isPaidEnrollment
               ? "Continue Course"
               : "Join Course — See Price"}
           </button>
+          {isConsumerClass && isPaidEnrollment && (
+            <a className="ns-consumer-act-download" href="/documents/Consumer-forum/Consumer_Protection_%20Act%202019_1732700731_compressed.pdf" target="_blank" rel="noopener noreferrer" download>
+              Download Consumer Protection Act, 2019 (PDF)
+            </a>
+          )}
         </div>
       </div>
 
@@ -282,6 +289,8 @@ const CourseCard = ({
             margin-top: 20px;
           }
 
+          .ns-consumer-act-download { display:flex; align-items:center; justify-content:center; padding:11px 14px; border:1px solid #bfdbfe; border-radius:11px; color:#1d4ed8; background:#eff6ff; text-align:center; text-decoration:none; font-size:13px; font-weight:800; }
+          .ns-consumer-act-download:hover { background:#dbeafe; }
           .ns-student-course-actions button {
             display: flex;
             flex: 1;
