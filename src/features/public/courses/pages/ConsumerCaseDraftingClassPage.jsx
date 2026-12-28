@@ -148,6 +148,11 @@ export default function ConsumerCaseDraftingClassPage() {
           <span className="consumer-class-number">{String(index + 1).padStart(2, "0")}</span>
           <div><h3>{title}</h3><p>{description}</p></div><FaCheckCircle className="consumer-class-check" />
         </article>)}</div>
+        <div className="consumer-class-act-resource">
+          <div><span className="consumer-class-kicker">Study Material</span><h3>Consumer Protection Act, 2019</h3>
+            <p>Read or download the Consumer Protection Act, 2019 for reference while studying consumer complaint drafting and filing.</p></div>
+          <a href="/documents/Consumer-forum/Consumer_Protection_%20Act%202019_1732700731_compressed.pdf" target="_blank" rel="noopener noreferrer" download>View / Download Act (PDF)</a>
+        </div>
         <div className="consumer-class-note"><h3>Class Schedule and Joining Details</h3>
           <p>The session date, time and online joining instructions will be communicated to registered participants by Sanhita360. Enter an email address you can access and retain the purchase reference shown after successful payment.</p>
         </div>
@@ -210,6 +215,7 @@ export default function ConsumerCaseDraftingClassPage() {
       .consumer-class-number{display:grid;width:46px;height:46px;place-items:center;border-radius:12px;color:#87540e;background:#fff3d9;font-weight:900}
       .consumer-class-topic h3{margin:2px 0 8px;color:#10243e;font-size:1.13rem}.consumer-class-topic p,.consumer-class-note p{margin:0;color:#5d6d82;line-height:1.7}
       .consumer-class-check{margin-top:5px;color:#25945a}.consumer-class-note{margin-top:28px;padding:24px;border:1px solid #e5c47e;border-radius:14px;background:#fff9ec}.consumer-class-note h3{margin:0 0 8px;color:#70490d}
+      .consumer-class-act-resource{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:28px;padding:24px;border:1px solid #bfdbfe;border-radius:14px;background:#eff6ff}.consumer-class-act-resource h3{margin:8px 0;color:#10243e}.consumer-class-act-resource p{margin:0;color:#52657b;line-height:1.65}.consumer-class-act-resource a{flex-shrink:0;padding:13px 17px;border-radius:9px;color:#fff;background:#1453a3;font-weight:800;text-decoration:none;text-align:center}
       .consumer-class-enrol{padding:48px 0 72px;background:#f2f6fb}.consumer-class-checkout{max-width:650px;margin:auto;padding:clamp(24px,5vw,42px);border:1px solid #dce5ef;border-radius:20px;background:#fff;box-shadow:0 18px 48px #07182f17}
       .consumer-class-intro{color:#5d6d82;line-height:1.7}.consumer-class-total{display:flex;justify-content:space-between;align-items:center;margin:22px 0;padding:16px 18px;border-radius:12px;color:#70490d;background:#fff8e9;font-weight:800}.consumer-class-total strong{font-size:2rem}
       .consumer-class-form{display:grid;gap:16px}.consumer-class-form label{display:grid;gap:7px;color:#20344e;font-weight:700}.consumer-class-form input{box-sizing:border-box;width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:9px;color:#10243e;background:#fff;font:inherit}
@@ -229,7 +235,7 @@ export default function ConsumerCaseDraftingClassPage() {
       .consumer-class-reference{display:grid;gap:10px;margin:22px 0;padding:18px;border:1px dashed #94a3b8;border-radius:12px;background:#f8fafc}.consumer-class-reference span{color:#64748b;font-size:.8rem;font-weight:800;text-transform:uppercase}
       .consumer-class-reference code{overflow-wrap:anywhere;color:#0f172a;font-size:.85rem}.consumer-class-reference button{justify-self:center;padding:9px 14px;border:0;border-radius:8px;color:#fff;background:#1453a3;font-weight:700;cursor:pointer}
       .consumer-class-disclaimer{padding:20px 0;background:#eaf0f7}.consumer-class-disclaimer p{margin:0;color:#52657b;font-size:.88rem;line-height:1.7}
-      @media(max-width:760px){.consumer-class-hero-grid{grid-template-columns:1fr}.consumer-class-thumbnail{max-width:620px}}
+      @media(max-width:760px){.consumer-class-act-resource{align-items:stretch;flex-direction:column}.consumer-class-hero-grid{grid-template-columns:1fr}.consumer-class-thumbnail{max-width:620px}}
       @media(max-width:600px){.consumer-class-hero{padding:42px 0 50px}.consumer-class-topic{grid-template-columns:42px 1fr;gap:12px;padding:17px}.consumer-class-number{width:38px;height:38px}.consumer-class-check{display:none}.consumer-class-trust{display:grid;gap:8px}}
     `}</style>
   </>;
