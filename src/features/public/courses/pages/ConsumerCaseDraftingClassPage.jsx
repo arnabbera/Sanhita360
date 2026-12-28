@@ -28,11 +28,13 @@ export default function ConsumerCaseDraftingClassPage() {
   const [copied, setCopied] = useState(false);
   const [alreadyEnrolled, setAlreadyEnrolled] = useState(false);
   const [checkingEnrollment, setCheckingEnrollment] = useState(true);
+  const [enrollmentCheckFailed, setEnrollmentCheckFailed] = useState(false);
 
   useEffect(() => {
     let active = true;
     const checkExistingEnrollment = async () => {
       setAlreadyEnrolled(false);
+    setEnrollmentCheckFailed(false);
     if (!firebaseUser?.uid) {
         if (active) setCheckingEnrollment(false);
         return;
@@ -48,6 +50,7 @@ export default function ConsumerCaseDraftingClassPage() {
         if (active) setAlreadyEnrolled(paid);
       } catch (lookupError) {
         console.error("Unable to check existing consumer class enrolment:", lookupError);
+        if (active) setEnrollmentCheckFailed(true);
       } finally {
         if (active) setCheckingEnrollment(false);
       }
@@ -173,7 +176,7 @@ export default function ConsumerCaseDraftingClassPage() {
                 <div><strong>{firebaseUser.displayName || profile?.displayName || "Google account"}</strong><span>{firebaseUser.email}</span></div>
                 <span className="consumer-class-signed-in"><FaCheckCircle /> Signed in</span>
               </div>
-              {checkingEnrollment ? <p className="consumer-class-intro">Checking your existing enrolment…</p> : alreadyEnrolled ? <div className="consumer-class-already-enrolled"><p><FaCheckCircle /> You have already paid and are enrolled in this class. No further payment is required.</p><Link className="consumer-class-student-link" to="/student">Go to Student Dashboard</Link></div> : <button type="button" className="consumer-class-pay-button" onClick={handlePayment} disabled={paying}>
+              {checkingEnrollment ? <p className="consumer-class-intro">Checking your existing enrolment…</p> : enrollmentCheckFailed ? <div className="consumer-class-already-enrolled"><p>We could not verify your previous payment right now. To prevent a duplicate charge, payment is temporarily disabled. Please refresh this page to check again.</p><button type="button" className="consumer-class-student-link" onClick={() => window.location.reload()}>Retry payment check</button></div> : alreadyEnrolled ? <div className="consumer-class-already-enrolled"><p><FaCheckCircle /> You have already paid and are enrolled in this class. No further payment is required.</p><Link className="consumer-class-student-link" to="/student">Go to Student Dashboard</Link></div> : <button type="button" className="consumer-class-pay-button" onClick={handlePayment} disabled={paying}>
                 {paying ? "Processing secure payment…" : "Pay ₹49 and Complete Enrolment"}
               </button>}
             </> : <button type="button" className="consumer-class-google-button" onClick={handleGoogleSignIn} disabled={signingIn}>
