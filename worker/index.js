@@ -11,7 +11,7 @@ import { PRAFULLA_CHAKI_POST } from "../src/features/public/posts/data/prafullaC
 
 const COURSE_FEE_PAISE = 4900;
 const CRIMINAL_LAW_I_COURSE_ID = "criminal-law-i-transitioning-from-ipc-to-bns";
-const CRIMINAL_LAW_I_FEE_PAISE = 4000;
+const CRIMINAL_LAW_I_FEE_PAISE = 4900;
 // Retained only to verify payments created before the sitewide fee update.
 const LEGACY_INTRO_COURSE_FEE_PAISE = 9900;
 const LEGACY_REGULAR_COURSE_FEE_PAISE = 29900;
@@ -1609,7 +1609,8 @@ const guestCheckout = async (request, env, url) => {
   });
   const isConsumerCaseClass = courseId === CONSUMER_CASE_CLASS_ID;
   const quote = isConsumerCaseClass ? null : await coursePricing(env);
-  const order = await makeOrder(isConsumerCaseClass ? CONSUMER_CASE_CLASS_FEE_PAISE : quote.amount);
+  const guestCourseFee = courseId === CRIMINAL_LAW_I_COURSE_ID ? CRIMINAL_LAW_I_FEE_PAISE : quote.amount;
+  const order = await makeOrder(isConsumerCaseClass ? CONSUMER_CASE_CLASS_FEE_PAISE : guestCourseFee);
   const response = await fetch(`${firestoreDocumentsUrl}/${guest.name}?currentDocument.exists=false`, {
     method: "PATCH",
     headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
