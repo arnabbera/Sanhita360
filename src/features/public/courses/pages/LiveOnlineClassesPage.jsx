@@ -195,6 +195,17 @@ export default function LiveOnlineClassesPage() {
                   </span>
                 </div>
               </article>
+              <article className="ns-live-course-card">
+                <div className="ns-live-moot-art"><span>MOOT COURT COMPETITION</span><strong>How to Argue</strong><span>Legal Research · Written Submissions · Oral Advocacy</span></div>
+                <div className="ns-live-course-body">
+                  <span className="ns-live-request-badge"><FaCheckCircle /> Online Class</span>
+                  <h3>How to Argue in a Moot Court Competition</h3>
+                  <p>A practical class for law students covering moot proposition analysis, legal research, written submissions, oral arguments and courtroom advocacy.</p>
+                  <div className="ns-live-course-meta"><span><FaBookOpen /> Moot preparation</span><span><FaLaptop /> Oral advocacy</span></div>
+                  <div className="ns-live-course-actions"><Link to="/online-classes/how-to-argue-in-moot-court" className="ns-live-course-details-toggle">View Course Details <FaArrowRight /></Link></div>
+                  <span className="ns-live-course-announcement">Session date, time and joining details will be announced by Sanhita360.</span>
+                </div>
+              </article>
             </div>
 
           </div>
@@ -274,7 +285,7 @@ export default function LiveOnlineClassesPage() {
         .ns-live-course-x-share { display: inline-flex; align-items: center; gap: 8px; padding: 11px 15px; border-radius: 9px; color: #fff; background: #17202a; font-size: .9rem; font-weight: 800; text-decoration: none; }
         .ns-live-course-x-share:hover { background: #000; transform: translateY(-1px); }
         .ns-live-course-announcement { display: block; margin-top: 15px; padding: 11px 12px; border-radius: 9px; color: #73500f; background: #fff6df; font-size: .82rem; line-height: 1.5; font-weight: 700; }
-        .ns-live-course-card { overflow: hidden; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgba(7, 24, 47, .07); }
+        .ns-live-moot-art{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:20px;color:#fff;text-align:center;background:radial-gradient(circle at 75% 20%,#28628a,transparent 35%),linear-gradient(135deg,#071a32,#174d70)}.ns-live-moot-art strong{font-size:2.1rem;line-height:1.1}.ns-live-moot-art span{color:#f4cb79;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.ns-live-course-card { overflow: hidden; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgba(7, 24, 47, .07); }
         .ns-live-course-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
         .ns-live-course-body { padding: 21px; }
         .ns-live-request-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; color: #1c6339; background: #e3f7ea; border-radius: 999px; font-size: .73rem; font-weight: 800; }
