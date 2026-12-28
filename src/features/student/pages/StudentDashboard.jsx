@@ -29,6 +29,7 @@ import {
 } from "react-router-dom";
 
 import { useAuth } from "../../../hooks/useAuth";
+import { claimGuestCoursePurchasesByEmail } from "../../../services/razorpayPaymentService";
 
 import {
   getCourseById,
@@ -281,6 +282,14 @@ const StudentDashboard = () => {
           setError(
             "",
           );
+
+          // Claim any earlier guest checkout paid with this verified Google email
+          // before loading enrolments, so paid classes appear on the first dashboard visit.
+          try {
+            await claimGuestCoursePurchasesByEmail();
+          } catch (claimError) {
+            console.error("Unable to recover previous paid course purchases:", claimError);
+          }
 
           const [
             enrollments,
