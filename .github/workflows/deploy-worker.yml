@@ -9,6 +9,7 @@ on:
       - "wrangler.jsonc"
       - "src/features/public/qa/**"
       - "src/features/public/posts/data/**"
+      - "src/features/public/courses/pages/**"
       - ".github/workflows/deploy-worker.yml"
   workflow_dispatch:
 
