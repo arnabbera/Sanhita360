@@ -345,11 +345,13 @@ export default function PublicCoursesPage() {
       pricing,
     );
 
-  const visibleCourses = courses.filter((course) =>
-    `${course.title || ""} ${course.description || ""} ${(course.previewChapters || []).join(" ")}`
+  const visibleCourses = courses.filter((course) => {
+    const slug = String(course.slug || course.id || "").toLowerCase();
+    if (slug === "constitutional-law") return false;
+    return `${course.title || ""} ${course.description || ""} ${(course.previewChapters || []).join(" ")}`
       .toLowerCase()
-      .includes(searchQuery.trim().toLowerCase()),
-  );
+      .includes(searchQuery.trim().toLowerCase());
+  });
 
   return (
     <>
