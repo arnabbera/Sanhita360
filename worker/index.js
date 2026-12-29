@@ -1819,6 +1819,12 @@ const handleApi = async (request, env, url) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/courses/constitutional-law") {
+      return new Response(
+        "<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Page unavailable | Sanhita360</title></head><body><main><h1>This course page is no longer available.</h1><p>Explore current courses on Sanhita360 Legal Study.</p><a href=\"/legal-study\">View Legal Study</a></main></body></html>",
+        { status: 410, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } },
+      );
+    }
     const courseSocialCards = {
       "/share/environmental-law-course-card-v1": {
         path: "/courses/environmental-law",
