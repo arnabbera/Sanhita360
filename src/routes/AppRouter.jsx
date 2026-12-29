@@ -315,6 +315,8 @@ export default function AppRouter() {
       <Route path="/law-courses" element={<Navigate to="/legal-study" replace />} />
       <Route path="/legal-study" element={<PublicCoursesPage />} />
 
+      <Route path="/courses/constitutional-law" element={<Navigate to="/legal-study" replace />} />
+
       <Route
         path="/courses/:courseSlug"
         element={
