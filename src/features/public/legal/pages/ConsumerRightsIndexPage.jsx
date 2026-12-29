@@ -60,7 +60,7 @@ const articles = [
 export default function ConsumerRightsIndexPage() {
   return <>
     <SEO
-      title="Consumer Rights Articles & Guides in the United States | Sanhita360"
+      title="Consumer Rights for U.S. Citizens | Sanhita360"
       description="Browse all Sanhita360 U.S. consumer rights articles, including FCRA credit-report disputes, FDCPA debt collection, defective products, state lemon laws, warranty rights, credit-card chargebacks and EFTA protections."
       canonical="https://www.sanhita360.com/consumer-rights"
       keywords={["U.S. consumer rights articles","FCRA credit report disputes","FDCPA debt collection","Magnuson-Moss warranty","state lemon laws","FCBA billing errors","EFTA unauthorized transfers"]}
@@ -70,14 +70,14 @@ export default function ConsumerRightsIndexPage() {
       <header className="consumer-hub-hero">
         <div className="consumer-hub-inner">
           <p className="consumer-hub-eyebrow">FREE RESOURCES · UNITED STATES</p>
-          <h1>Consumer Rights</h1>
+          <h1>Consumer Rights for U.S. Citizens</h1>
           <p>Explore practical, source-based guides explaining your rights as a consumer in the United States—from credit reporting and debt collection to defective products, warranties and payment disputes.</p>
           <div className="consumer-hub-stats"><span>Federal consumer laws</span><span>Practical dispute steps</span><span>Official legal references</span></div>
         </div>
       </header>
       <section className="consumer-hub-content">
         <div className="consumer-hub-heading">
-          <div><span>KNOW YOUR RIGHTS</span><h2>Consumer Rights Articles</h2><p>Browse all published guides. Each card opens a detailed article with applicable federal statutes, government references and practical steps for consumers.</p></div>
+          <div><span>KNOW YOUR RIGHTS</span><h2>U.S. Consumer Rights Articles</h2><p>Browse all published guides. Each card opens a detailed article with applicable federal statutes, government references and practical steps for consumers.</p></div>
           <strong>{articles.length} Guides</strong>
         </div>
         <div className="consumer-hub-grid">
