@@ -16,7 +16,7 @@ const menuItems = [
     { to: "/#latest-videos", label: "Learning Videos" },
     { to: "/indian-independence", label: "Indian Independence" },
     { to: "/case-studies", label: "Case Studies" },
-    { to: "/consumer-rights", label: "Consumer Rights" },
+    { to: "/consumer-rights", label: "Consumer Rights (U.S.)" },
   ] },
   { id: "services", label: "Legal Services", links: [
     { to: "/services/property-registration", label: "Property Registration" },
