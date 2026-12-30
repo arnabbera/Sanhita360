@@ -13,6 +13,7 @@ const articles = [
     path: "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa",
     icon: FaFileInvoiceDollar,
     theme: "credit",
+    image: "/images/US-consumer/Credit%20Reports%20%20Debt%20Collectors.jpeg",
     badge: "FCRA · FDCPA",
   },
   {
@@ -23,6 +24,7 @@ const articles = [
     path: "/consumer-rights/defective-products-lemon-laws-warranty-rights",
     icon: FaCar,
     theme: "warranty",
+    image: "/images/US-consumer/defective-products-lemon-laws-warranty-rights.jpg",
     badge: "MAGNUSON-MOSS · UCC",
   },
   {
@@ -33,6 +35,7 @@ const articles = [
     path: "/consumer-rights/robocalls-spam-texts-telemarketer-harassment",
     icon: FaPhoneAlt,
     theme: "calls",
+    image: "/images/US-consumer/robocalls-spam-texts-tcpa-tsr.jpg",
     badge: "TCPA · TSR",
   },
   {
@@ -53,6 +56,7 @@ const articles = [
     path: "/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks",
     icon: FaCreditCard,
     theme: "payments",
+    image: "/images/US-consumer/unauthorized-charges-billing-errors-chargebacks.jpg",
     badge: "FCBA · EFTA",
   },
 ];
@@ -85,9 +89,20 @@ export default function ConsumerRightsIndexPage() {
             const Icon = article.icon;
             return <article className="consumer-hub-card" key={article.path}>
               <div className={`consumer-hub-card-visual ${article.theme}`}>
-                <span className="consumer-hub-visual-label">SANHITA360 · U.S. CONSUMER RIGHTS</span>
-                <Icon aria-hidden="true" />
-                <b>{article.badge}</b>
+                {article.image ? (
+                  <img
+                    src={article.image}
+                    alt={article.title}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ) : (
+                  <>
+                    <span className="consumer-hub-visual-label">SANHITA360 · U.S. CONSUMER RIGHTS</span>
+                    <Icon aria-hidden="true" />
+                    <b>{article.badge}</b>
+                  </>
+                )}
               </div>
               <div className="consumer-hub-card-body">
                 <span className="consumer-hub-category">{article.category}</span>
@@ -122,6 +137,7 @@ export default function ConsumerRightsIndexPage() {
       .consumer-hub-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.07);border:1px solid #e2e8f0;display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}
       .consumer-hub-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,23,42,.12)}
       .consumer-hub-card-visual{height:190px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;overflow:hidden}
+      .consumer-hub-card-visual>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
       .consumer-hub-card-visual:before{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.2);border-radius:50%;right:-55px;top:-100px}
       .consumer-hub-card-visual:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.16);border-radius:50%;left:-70px;bottom:-100px}
       .consumer-hub-card-visual.credit{background:linear-gradient(135deg,#12365e,#2563a0)}
