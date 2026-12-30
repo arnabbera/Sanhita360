@@ -46,6 +46,7 @@ const articles = [
     path: "/consumer-rights/tenant-rights-security-deposits-eviction-protections",
     icon: FaBalanceScale,
     theme: "housing",
+    image: "/images/US-consumer/tenant-rights.jpeg",
     badge: "FHA · FCRA · STATE LAW",
   },
   {
