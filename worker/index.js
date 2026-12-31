@@ -115,6 +115,41 @@ const LEGAL_UPDATE_SOCIAL_META = {
     description: "Gwalior District Consumer Commission reportedly directs Consistent Infosystems to replace a defective 256GB memory card or refund ₹1,499, with ₹1,000 compensation and ₹1,000 litigation costs.",
   },
 
+  "/consumer-rights/credit-report-errors-debt-collection-fcra-fdcpa": {
+    title: "Credit Reports & Debt Collectors: FCRA and FDCPA Rights | Sanhita360",
+    description: "Learn how U.S. consumers can dispute credit-report errors under the FCRA and respond to unlawful debt-collection practices under the FDCPA.",
+    image: "/images/US-consumer/Credit%20Reports%20%20Debt%20Collectors.jpeg?v=20261231",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/consumer-rights/defective-products-lemon-laws-warranty-rights": {
+    title: "Defective Products, Lemon Laws & Warranty Rights | Sanhita360",
+    description: "Understand U.S. warranty protections under the Magnuson-Moss Warranty Act, UCC implied warranties and state lemon laws.",
+    image: "/images/US-consumer/defective-products-lemon-laws-warranty-rights.jpg?v=20261231",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/consumer-rights/robocalls-spam-texts-telemarketer-harassment": {
+    title: "Robocalls, Spam Texts & Telemarketer Harassment | Sanhita360",
+    description: "A U.S. consumer guide to TCPA protections, consent revocation, the National Do Not Call Registry and reporting unwanted calls and texts.",
+    image: "/images/US-consumer/robocalls-spam-texts-tcpa-tsr.jpg?v=20261231",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/consumer-rights/tenant-rights-security-deposits-eviction-protections": {
+    title: "Tenant Rights, Security Deposits & Eviction Protections | Sanhita360",
+    description: "A U.S. renter guide to fair housing, security-deposit returns, eviction procedures, illegal lockouts and tenant-screening report disputes.",
+    image: "/images/US-consumer/tenant-rights.jpeg?v=20261231",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
+  "/consumer-rights/unauthorized-charges-billing-errors-credit-card-chargebacks": {
+    title: "Unauthorized Charges, Billing Errors & Credit Card Chargebacks | Sanhita360",
+    description: "Learn how U.S. consumers can dispute credit-card billing errors and unauthorized debit-card or ACH transfers under the FCBA and EFTA.",
+    image: "/images/US-consumer/unauthorized-charges-billing-errors-chargebacks.jpg?v=20261231",
+    imageWidth: 1200,
+    imageHeight: 675,
+  },
   "/legal-remedies/bail-application-after-fir-bnss": {
     title: "Bail Application After an FIR: Relevant Sections and Procedure Under the BNSS, 2023 | Sanhita360",
     description: "Understand the statutory provisions on arrest and bail after an FIR under the Bharatiya Nagarik Suraksha Sanhita, 2023, including regular bail, anticipatory bail and default bail.",
@@ -2398,6 +2433,9 @@ export default {
         {
           title: `${routeTitle} | Sanhita360`,
           description: "Explore legal awareness, Indian law resources, case studies and structured LL.B learning on Sanhita360.",
+          image: `${url.origin}/sanhita360-og.jpg?v=20261231`,
+          imageWidth: 1200,
+          imageHeight: 675,
         },
         canonicalUrl,
         url.searchParams.has("share") ? `${canonicalUrl}?share=${encodeURIComponent(url.searchParams.get("share"))}` : canonicalUrl,
