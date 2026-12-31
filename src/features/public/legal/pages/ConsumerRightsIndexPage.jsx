@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FaArrowRight, FaCreditCard, FaCar, FaFileInvoiceDollar, FaBalanceScale, FaPhoneAlt } from "react-icons/fa";
+import { FaArrowRight, FaCreditCard, FaCar, FaFileInvoiceDollar, FaBalanceScale, FaPhoneAlt, FaTwitter } from "react-icons/fa";
 import Header from "../../../home/components/Header";
 import Footer from "../../../home/components/Footer";
 import SEO from "../../../../shared/seo/SEO";
@@ -46,6 +46,7 @@ const articles = [
     path: "/consumer-rights/tenant-rights-security-deposits-eviction-protections",
     icon: FaBalanceScale,
     theme: "housing",
+    image: "/images/US-consumer/tenant-rights.jpeg",
     badge: "FHA · FCRA · STATE LAW",
   },
   {
@@ -109,7 +110,16 @@ export default function ConsumerRightsIndexPage() {
                 <h3>{article.title}</h3>
                 <div className="consumer-hub-date"><FaBalanceScale aria-hidden="true" /> {article.date}</div>
                 <p>{article.description}</p>
-                <Link to={article.path}>Read Article <FaArrowRight aria-hidden="true" /></Link>
+                <div className="consumer-hub-card-actions">
+                  <Link to={article.path}>Read Article <FaArrowRight aria-hidden="true" /></Link>
+                  <a
+                    className="consumer-hub-share-x"
+                    href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(`https://www.sanhita360.com${article.path}`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Share ${article.title} on X`}
+                  ><FaTwitter aria-hidden="true" /> Share on X</a>
+                </div>
               </div>
             </article>;
           })}
@@ -153,8 +163,13 @@ export default function ConsumerRightsIndexPage() {
       .consumer-hub-card h3{font-size:21px;line-height:1.4;color:#10243d;margin:14px 0 10px}
       .consumer-hub-date{display:flex;align-items:center;gap:8px;color:#64748b;font-size:13px;margin-bottom:12px}
       .consumer-hub-card-body>p{color:#64748b;line-height:1.7;font-size:14px;flex:1;margin:0}
-      .consumer-hub-card-body>a{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;margin-top:20px;padding:11px 15px;background:#2563eb;color:white;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px}
-      .consumer-hub-card-body>a:hover{background:#1d4ed8}
+      .consumer-hub-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+      .consumer-hub-card-actions>a{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 15px;color:white;text-decoration:none;border-radius:8px;font-weight:700;font-size:14px}
+      .consumer-hub-card-actions>a:first-child{background:#2563eb}
+      .consumer-hub-card-actions>a:first-child:hover{background:#1d4ed8}
+      .consumer-hub-card-actions>.consumer-hub-share-x{background:#111827}
+      .consumer-hub-card-actions>.consumer-hub-share-x:hover{background:#374151}
+      .consumer-hub-share-x svg{font-size:16px}
       .consumer-hub-disclaimer{display:flex;align-items:flex-start;gap:13px;margin-top:32px;padding:17px 20px;background:#eff6ff;border-radius:10px;color:#1e3a5f}
       .consumer-hub-disclaimer svg{flex-shrink:0;margin-top:4px}.consumer-hub-disclaimer p{margin:0;line-height:1.65}
       @media(max-width:950px){.consumer-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
