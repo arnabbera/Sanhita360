@@ -71,7 +71,7 @@ export default function LiveOnlineClassesPage() {
   return (
     <>
       <SEO
-        title="Live Online Law Classes | Sanhita360"
+        title="Practical Legal Training | Sanhita360"
         description="Join Sanhita360 regular online law classes, generally organised almost every weekend, for guided learning and discussion of legal subjects."
         canonical="/live-online-classes"
         image="/live-online-classes-og.jpg"
@@ -91,9 +91,9 @@ export default function LiveOnlineClassesPage() {
           <div className="ns-live-container">
             <div className="ns-live-hero-copy">
               <span className="ns-live-eyebrow"><FaVideo /> Sanhita360 Legal Learning</span>
-              <h1>Regular Weekend Online Law Classes</h1>
+              <h1>Practical Legal Training</h1>
               <p>
-                Sanhita360 organises regular online legal classes, generally almost every weekend. These sessions are part of our ongoing learning routine and are designed to help learners study important legal subjects, understand legal concepts and participate in guided discussions.
+                Build practical legal skills through guided workshops in consumer case drafting, moot court advocacy and legal drafting.
               </p>
               <div className="ns-live-hero-points">
                 <span><FaCheckCircle /> Regular weekend sessions</span>
@@ -123,8 +123,8 @@ export default function LiveOnlineClassesPage() {
 
         <section className="ns-live-how">
           <div className="ns-live-container">
-            <span className="ns-live-label">Our Regular Class Schedule</span>
-            <h2>Learn Law With Us Almost Every Weekend</h2>
+            <span className="ns-live-label">Practical Skills Workshops</span>
+            <h2>Learn by Practising Real Legal Skills</h2>
             <p className="ns-live-lead">
               Online legal classes are a regular part of Sanhita360’s learning activities. We generally organise a class almost every weekend. The subject, session details and joining instructions are communicated to learners ahead of each class. The exact day and time may vary depending on the weekly schedule.
             </p>
@@ -153,7 +153,7 @@ export default function LiveOnlineClassesPage() {
         <section className="ns-live-courses">
           <div className="ns-live-container">
             <div className="ns-live-section-heading">
-              <div><span className="ns-live-label">Explore the Subjects</span><h2>Explore Law Courses</h2></div>
+              <div><span className="ns-live-label">Practical Legal Training Courses</span><h2>Choose a Practical Workshop</h2></div>
               {!loading && <span>{courses.length} courses</span>}
             </div>
 
@@ -166,7 +166,7 @@ export default function LiveOnlineClassesPage() {
                 />
                 <div className="ns-live-course-body">
                   <span className="ns-live-request-badge"><FaCheckCircle /> Online Class</span>
-                  <h3>How to Draft and File a Consumer Case</h3>
+                  <h3>Practical Consumer Case Drafting and Filing</h3>
                   <p>
                     A practical learning session covering the preparation of a consumer
                     complaint and the process of filing it before the appropriate Consumer
@@ -199,7 +199,7 @@ export default function LiveOnlineClassesPage() {
                 <div className="ns-live-moot-art"><span>MOOT COURT COMPETITION</span><strong>How to Argue</strong><span>Legal Research · Written Submissions · Oral Advocacy</span></div>
                 <div className="ns-live-course-body">
                   <span className="ns-live-request-badge"><FaCheckCircle /> Online Class</span>
-                  <h3>How to Argue in a Moot Court Competition</h3>
+                  <h3>Moot Court Advocacy: Research, Memorials and Oral Arguments</h3>
                   <p>A practical class for law students covering moot proposition analysis, legal research, written submissions, oral arguments and courtroom advocacy.</p>
                   <div className="ns-live-course-meta"><span><FaBookOpen /> Moot preparation</span><span><FaLaptop /> Oral advocacy</span></div>
                   <div className="ns-live-course-actions">
@@ -217,6 +217,7 @@ export default function LiveOnlineClassesPage() {
                   <span className="ns-live-course-announcement">Session date, time and joining details will be announced by Sanhita360.</span>
                 </div>
               </article>
+              <article className="ns-live-course-card"><div className="ns-live-moot-art"><span>PRACTICAL LEGAL DRAFTING</span><strong>Draft with Clarity</strong><span>Notices · Applications · Affidavits</span></div><div className="ns-live-course-body"><span className="ns-live-request-badge"><FaCheckCircle /> Practical Workshop</span><h3>Practical Legal Drafting: Notices, Applications and Affidavits</h3><p>Build drafting skills through guided exercises covering legal notices, applications, affidavits, annexures and document review.</p><div className="ns-live-course-meta"><span><FaBookOpen /> Drafting exercises</span><span><FaLaptop /> Document review</span></div><div className="ns-live-course-actions"><Link to="/online-classes/practical-legal-drafting" className="ns-live-course-details-toggle">View Course Details <FaArrowRight /></Link><a className="ns-live-course-x-share" href={`https://twitter.com/intent/tweet?url=${encodeURIComponent("https://www.sanhita360.com/online-classes/practical-legal-drafting")}&text=${encodeURIComponent("Practical Legal Drafting workshop by Sanhita360 — enrol for ₹49: ")}`} target="_blank" rel="noopener noreferrer" aria-label="Share Practical Legal Drafting on X"><FaTwitter /> Share on X</a></div><span className="ns-live-course-announcement">Course fee ₹49 · Batch date and joining details will be announced.</span></div></article>
             </div>
 
           </div>
