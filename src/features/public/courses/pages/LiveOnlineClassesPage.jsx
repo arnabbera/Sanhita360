@@ -202,7 +202,18 @@ export default function LiveOnlineClassesPage() {
                   <h3>How to Argue in a Moot Court Competition</h3>
                   <p>A practical class for law students covering moot proposition analysis, legal research, written submissions, oral arguments and courtroom advocacy.</p>
                   <div className="ns-live-course-meta"><span><FaBookOpen /> Moot preparation</span><span><FaLaptop /> Oral advocacy</span></div>
-                  <div className="ns-live-course-actions"><Link to="/online-classes/how-to-argue-in-moot-court" className="ns-live-course-details-toggle">View Course Details <FaArrowRight /></Link></div>
+                  <div className="ns-live-course-actions">
+                    <Link to="/online-classes/how-to-argue-in-moot-court" className="ns-live-course-details-toggle">View Course Details <FaArrowRight /></Link>
+                    <a
+                      className="ns-live-course-x-share"
+                      href={`https://twitter.com/intent/tweet?url=${encodeURIComponent("https://www.sanhita360.com/online-classes/how-to-argue-in-moot-court")}&text=${encodeURIComponent("Learn how to argue in a moot court competition with Sanhita360. Explore this practical online class: ")}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Share How to Argue in a Moot Court Competition on X"
+                    >
+                      <FaTwitter /> Share on X
+                    </a>
+                  </div>
                   <span className="ns-live-course-announcement">Session date, time and joining details will be announced by Sanhita360.</span>
                 </div>
               </article>
