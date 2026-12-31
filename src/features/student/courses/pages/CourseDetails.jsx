@@ -74,6 +74,17 @@ const LIVE_CLASS_COURSE_SLUGS = new Set([
 ]);
 
 const RECOMMENDED_BOOK_PREVIEW_COUNT = 3;
+const TORTS_CHAPTER_PDFS = [
+  "/documents/Tort/Torts_Chapter_1_Nature_Principles_Foundations.pdf",
+  "/documents/Tort/tort_chapter_2_Immunity_Spousal_Liability_General_Defences_Torts.pdf",
+  "/documents/Tort/tort__chapter_3_Assault_Battery_False_Imprisonment_Malicious_Prosecution_Defamation_Trespass.pdf",
+  "/documents/Tort/tort_chapter_4_Nuisance_and_Negligence.pdf",
+  "/documents/Tort/tort_chapter_5_Vicarious_Strict_Absolute_Liability.pdf",
+  "/documents/Tort/tort_chapter_6_Remedies_and_Damages_under_Law_of_Torts.pdf",
+  "/documents/Tort/tort_chapter_7_Consumer_Protection_Act_1986.pdf",
+  "/documents/Tort/tort_chapter_8_Motor_Vehicles_Act_1988_Selected_Sections.pdf",
+];
+
 
 export default function CourseDetails() {
   const { courseId: courseSlug } =
@@ -1508,6 +1519,19 @@ export default function CourseDetails() {
                             chapter.description ||
                             "Course chapter"}
                         </p>
+
+                        {isTortsCourse && TORTS_CHAPTER_PDFS[index] && (
+                          <a
+                            className="ns-chapter-study-pdf"
+                            href={TORTS_CHAPTER_PDFS[index]}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Open study PDF for chapter ${index + 1}`}
+                            style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 10, color: "#174ea6", fontWeight: 600 }}
+                          >
+                            <FaFilePdf /> Download Chapter {index + 1} PDF
+                          </a>
+                        )}
 
                         {chapterProgress && (
                           <div className="ns-chapter-progress">
