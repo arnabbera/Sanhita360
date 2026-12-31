@@ -287,7 +287,7 @@ export default function LiveOnlineClassesPage() {
         .ns-live-section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 28px; }
         .ns-live-section-heading > span { color: #65758b; font-weight: 700; }
         .ns-live-course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-        .ns-live-featured-course-grid { grid-template-columns: minmax(280px, 390px); margin-bottom: 26px; }
+        .ns-live-featured-course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; margin-bottom: 26px; }
         .ns-live-featured-course-art { min-height: 155px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; color: #fff; background: radial-gradient(circle at 75% 20%, #28628a, transparent 35%), linear-gradient(135deg, #071a32, #174d70); }
         .ns-live-featured-course-art svg { font-size: 2.5rem; color: #e7b45e; }
         .ns-live-featured-course-art span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
